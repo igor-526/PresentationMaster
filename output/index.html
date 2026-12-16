@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<title>Мои уроки · PresentationMaster</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6f9;color:#192640;font:16px/1.55 "Segoe UI",sans-serif}
+main{width:88%;max-width:1160px;min-width:890px;margin:55px auto}
+header,section,nav{display:flex;align-items:center;gap:12px}
+header{justify-content:space-between;margin-bottom:28px}
+h1{margin:0;font-size:38px;letter-spacing:-1px}
+small{display:block;color:#596681;font-size:14px}
+button,input,select{font:inherit;border:1px solid #cdd4e0;border-radius:9px;background:white;color:inherit;padding:10px 15px}
+button,select{cursor:pointer}
+button:hover,select:hover{border-color:#3154c7}
+#choose{background:#304dba;color:white;border-color:transparent;font-weight:600}
+#choose:hover{background:#223d9d}
+input{flex:1;min-width:280px}
+table{width:100%;border-spacing:0;background:white;border:1px solid #dfe4ed;border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:16px 20px;vertical-align:top}
+th{background:#ebeff6;font-size:14px;color:#455570}
+td{border-top:1px solid #e4e8ef}
+td:first-child{overflow-wrap:anywhere;white-space:pre-line}
+td+td{white-space:nowrap;width:160px}
+a{color:#2847ac;text-decoration:none}
+a:hover{text-decoration:underline}
+#note{padding:56px;text-align:center;color:#52617d}
+#status{margin:16px 0;font-size:14px;color:#52617d}
+#warning{color:#a23820;overflow-wrap:anywhere}
+</style>
+<main>
+<header><div><small>PresentationMaster</small><h1>Мои уроки</h1></div>
+<nav><button id="refresh" hidden>Обновить</button><button id="choose">Выбрать папку output</button></nav></header>
+<input id="files" type="file" webkitdirectory multiple hidden>
+<section>
+<input id="query" type="search" aria-label="Поиск" placeholder="Название, описание или имя файла" title="Можно использовать регулярные выражения">
+<select id="language" aria-label="Язык"><option value="">Все языки</option><option value="eng">Английский</option><option value="cn">Китайский</option></select>
+<select id="order" aria-label="По дате создания"><option value="-1">Сначала новые</option><option value="1">Сначала старые</option></select>
+</section>
+<p id="status" role="status">Выберите папку output, в которой находится этот файл. Все данные останутся на компьютере.</p>
+<p id="warning" role="alert"></p>
+<table><thead><tr><th>Проект</th><th>Язык</th><th>Создан</th></tr></thead>
+<tbody id="rows"></tbody></table>
+</main>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const [choose,refresh,files,query,language,order,rows,message,warning]=
+  'choose refresh files query language order rows status warning'.split(' ').map(byId);
+const labels={eng:'Английский',cn:'Китайский'};
+const dateFormat=new Intl.DateTimeFormat('ru-RU',{dateStyle:'medium',timeStyle:'short'});
+let projects=[],directory=null,loaded=false;
+
+function note(text){
+  const cell=rows.insertRow().insertCell();
+  cell.id='note';
+  cell.colSpan=3;
+  cell.textContent=text;
+}
+function render(){
+  rows.replaceChildren();
+  if(!loaded) return note('Здесь появятся ваши уроки');
+  let pattern;
+  try { pattern=new RegExp(query.value,'iu') }
+  catch {
+    message.textContent='Проверьте выражение в поле поиска.';
+    return note('Ошибка в поисковом запросе');
+  }
+  const visible=projects.filter(p=>(!language.value || p.lang===language.value)
+    && [p.name,p.description,p.folder,...p.names].some(s=>pattern.test(s)))
+    .sort((a,b)=>Number(order.value)*(a.date-b.date));
+  message.textContent='Найдено '+visible.length+' из '+projects.length;
+  if(!visible.length) return note(projects.length?'Подходящих уроков нет':'В папке пока нет доступных уроков');
+  for(const p of visible){
+    const row=rows.insertRow(), cell=row.insertCell(), link=document.createElement('a');
+    link.href='./'+encodeURIComponent(p.folder)+'/index.html';
+    link.target='_blank';
+    link.rel='noopener';
+    link.append(document.createElement('b'));
+    link.firstChild.textContent=p.name;
+    const folder=document.createElement('small');
+    folder.textContent=p.folder;
+    cell.append(link,' — '+p.description,folder);
+    row.insertCell().textContent=labels[p.lang];
+    row.insertCell().textContent=dateFormat.format(p.date);
+  }
+}
+async function load(entries){
+  const groups=new Map(),result=[],bad=[];
+  for(const file of entries){
+    const [root,folder,...parts]=file.webkitRelativePath.split('/');
+    if(root!=='output') throw Error('Выберите именно папку output рядом с этим каталогом.');
+    if(!parts.length || !/^(eng|cn)_/.test(folder)) continue;
+    if(!groups.has(folder)) groups.set(folder,new Map());
+    groups.get(folder).set(parts.join('/'),file);
+  }
+  for(const [folder,items] of groups){
+    try{
+      const {name,description,created_at}=JSON.parse(await items.get('meta.json').text());
+      const date=new Date(created_at);
+      if(!items.has('index.html') || typeof name!=='string' || !name.trim() ||
+        typeof description!=='string' || !created_at || isNaN(date)) throw Error();
+      result.push({folder,name,description,date,lang:folder.split('_')[0],
+        names:Array.from(items.keys(),path=>path.split('/').pop())});
+    }catch{bad.push(folder)}
+  }
+  projects=result;
+  loaded=true;
+  warning.textContent=bad.length?'Проверьте index.html и meta.json в папках '+bad.join(', '):'';
+  render();
+}
+async function scan(dir){
+  const entries=[];
+  async function walk(handle,path){
+    for await(const [name,item] of handle.entries()){
+      if(item.kind==='directory'){
+        if(path!=='output/' || /^(eng|cn)_/.test(name)) await walk(item,path+name+'/');
+      }else entries.push({webkitRelativePath:path+name,text:async()=> (await item.getFile()).text()});
+    }
+  }
+  if(dir.name!=='output') throw Error('Выберите папку output, в которой открыт каталог.');
+  await walk(dir,'output/');
+  await load(entries);
+  directory=dir;
+  refresh.hidden=false;
+}
+async function run(action){
+  choose.disabled=refresh.disabled=true;
+  try{await action()}
+  catch(e){
+    if(e.name==='SecurityError') files.click();
+    else if(e.name!=='AbortError') warning.textContent=e.name==='Error'?e.message:'Не удалось прочитать папку. Выберите её ещё раз.';
+  }finally{choose.disabled=refresh.disabled=false}
+}
+choose.onclick=()=>window.showDirectoryPicker?
+  run(async()=>scan(await window.showDirectoryPicker())):files.click();
+refresh.onclick=()=>run(()=>scan(directory));
+files.onchange=()=>run(async()=>{
+  const list=Array.from(files.files);
+  files.value='';
+  if(list.length){await load(list);refresh.hidden=true;directory=null}
+});
+query.oninput=language.onchange=order.onchange=render;
+render();
+</script>
+</html>
