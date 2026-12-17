@@ -1,0 +1,214 @@
+﻿{
+    "name":  "Beauty Advent — 25 бьюти-хитов TikTok к Новому году 2027",
+    "sources":  [
+                    {
+                        "material":  "assets/1.jpg — Rare Beauty Soft Pinch Liquid Blush Hope",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-DEWY-HOPE.jpg?v=1762200490"
+                    },
+                    {
+                        "material":  "assets/97.jpg — LANEIGE Lip Sleeping Mask Gummy Bear",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LSM_GummyBear_Infographic_2000x2000Product1.jpg?v=1785774420"
+                    },
+                    {
+                        "material":  "assets/extra8.jpg — Vanilla 28 ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/8fd32c35-bd90-4143-9bba-45933213d260_c3e8c32e-f75e-4427-864c-b174b603d6f2.jpg?v=1683135798"
+                    },
+                    {
+                        "material":  "assets/105.png — rhode pocket blush freckle",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-freckle.png?v=1717624461"
+                    },
+                    {
+                        "material":  "assets/127.jpg — COSRX Advanced Snail 96 Mucin Power Essence ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0513/3775/6828/files/james_800x1067_1_1_4e9750cc-2cd6-4817-ace5-be2305a85806.jpg?v=1763111577"
+                    },
+                    {
+                        "material":  "assets/115.jpg — Fenty Beauty Diamond Bomb All-Over Diamond Veil How Many Carats?!",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/products/FB40013_FB8003.jpg?v=1762198501"
+                    },
+                    {
+                        "material":  "assets/122.png — rhode peptide lip tint raspberry jelly",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/flatlay-square-rasp.png?v=1695255630"
+                    },
+                    {
+                        "material":  "assets/extra4.jpg — Delina ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/38808e06-8f42-4210-9362-7a6b8023efb8_38c65d81-3a5e-46bf-be9e-988d3cca6216.jpg?v=1683225853"
+                    },
+                    {
+                        "material":  "assets/126.jpg — Glow Recipe Watermelon Glow Niacinamide Dew Drops ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0543/8301/files/10_21_2410_21_24_WM_DEWDROPS-_1.jpg?v=1762197997"
+                    },
+                    {
+                        "material":  "assets/extra9.jpg — Bianco Latte ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/files/1362139.jpg?v=1764878453"
+                    },
+                    {
+                        "material":  "assets/301.png — rhode glazing milk ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/glazing-milk-sq.png?v=1746170157"
+                    },
+                    {
+                        "material":  "assets/141.jpg — LANEIGE Lip Glowy Balm Mango (Yellow tint)",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LGB_Mango_Infographic_2000x2000Product2.jpg?v=1785789116"
+                    },
+                    {
+                        "material":  "assets/extra3.jpg — Baccarat Rouge 540 ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/994da4c3-431f-4297-aae7-6ac1efc9bfbb_60f42704-6409-4247-a6dc-d787e9efa1a2.jpg?v=1683216558"
+                    },
+                    {
+                        "material":  "assets/101.jpg — Beauty of Joseon Glow Serum : Propolis + Niacinamide ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0558/4135/7989/files/glow-serum-propolis-niacinamide-1-front.webp?v=1770278801"
+                    },
+                    {
+                        "material":  "assets/25.jpg — Fenty Beauty Gloss Bomb Universal Lip Luminizer RiRi",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB_F23_T2PRODUCT_CONCRETE_GLOSSBOMB_RIRI_CLOSED_4x5_sRGB72.jpg?v=1762272780"
+                    },
+                    {
+                        "material":  "assets/extra1.jpg — Angels’ Share ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/0c98b391-bf8e-46d3-88ec-134d68d04b89_40a7d976-9a96-4ff1-be5b-bc36c1d07e5e.jpg?v=1683743435"
+                    },
+                    {
+                        "material":  "assets/20.png — rhode peptide lip treatment unscented",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/main-png-2000x2000_unscented.png?v=1705598678"
+                    },
+                    {
+                        "material":  "assets/316.jpg — SKIN1004 Centella Ampoule ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0590/4538/0253/files/skin1004-ampoule-serum-centella-ampoule-1253199402.jpg?v=1786012992"
+                    },
+                    {
+                        "material":  "assets/extra21.jpg — Good Girl ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/files/616666.jpg?v=1745608390"
+                    },
+                    {
+                        "material":  "assets/150.png — rhode peptide lip shape bend",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/BEND-pls-main-png-sq.png?v=1736479345"
+                    },
+                    {
+                        "material":  "assets/305.jpg — LANEIGE Cream Skin Milky Toner ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/1080x10800_Thumbnail_Product.jpg?v=1739393277"
+                    },
+                    {
+                        "material":  "assets/extra0.jpg — Lost Cherry ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/e769eaff-bb1d-4958-8705-56a9bde9f1f0_d496cbda-a8ab-4907-8e8f-47f42db69b82.jpg?v=1683235381"
+                    },
+                    {
+                        "material":  "Rare Beauty liquid blush",
+                        "source":  "https://www.essence.com/beauty/liquid-blush-trending-black-beauty-tiktok/"
+                    },
+                    {
+                        "material":  "Laneige Lip Sleeping Mask",
+                        "source":  "https://www.nbcnews.com/select/shopping/laneige-brand-review-rcna611336"
+                    },
+                    {
+                        "material":  "Kayali Vanilla 28",
+                        "source":  "https://www.yahoo.com/lifestyle/tried-9-tiktoks-favorite-most-060101379.html"
+                    },
+                    {
+                        "material":  "rhode pocket blush",
+                        "source":  "https://syncly.app/social-index/trends/blush-2026-09"
+                    },
+                    {
+                        "material":  "COSRX snail mucin essence",
+                        "source":  "https://www.aol.ca/articles/cosrxs-viral-snail-mucin-essence-170600000.html"
+                    },
+                    {
+                        "material":  "Fenty Diamond Bomb",
+                        "source":  "https://7news.com.au/7you/beauty/the-viral-glitter-hair-hack-is-just-66-from-fenty-beautys-diamond-bomb-and-the-secret-to-festive-hair-this-holiday-season--c-23266888.amp"
+                    },
+                    {
+                        "material":  "rhode peptide lip tint",
+                        "source":  "https://www.newbeauty.com/view/viral-tiktok-beauty-brands-and-products"
+                    },
+                    {
+                        "material":  "Delina perfume",
+                        "source":  "https://www.getthegloss.com/beauty/tiktok-best-perfumes-fragrances-perfumetok/"
+                    },
+                    {
+                        "material":  "Glow Recipe Dew Drops",
+                        "source":  "https://assets-global.website-files.com/62507780d12b4349c71f2a33/62fe721b6d2e0b7ef33ef87d_eyecue-tiktok-analysis.pdf#page=3"
+                    },
+                    {
+                        "material":  "Anastasia Brow Freeze",
+                        "source":  "https://www.essence.com/shopping/viral-tiktok-makeup-products/"
+                    },
+                    {
+                        "material":  "Rare Beauty tinted lip oil",
+                        "source":  "https://reflectbeauty.com/9929/i-tried-rare-beautys-viral-lip-oil-theres-a-reason-it-sold-out/"
+                    },
+                    {
+                        "material":  "Bianco Latte perfume",
+                        "source":  "https://opaui.com/top-viral-tiktok-perfumes-2026-saudi-arabia/"
+                    },
+                    {
+                        "material":  "rhode Glazing Milk",
+                        "source":  "https://www.inkl.com/news/tiktok-s-going-wild-over-this-aussie-skincare-dupe-for-rhode-s-famous-milky-toner"
+                    },
+                    {
+                        "material":  "Laneige Lip Glowy Balm",
+                        "source":  "https://www.mamamia.com.au/most-viral-beauty-products-2024/"
+                    },
+                    {
+                        "material":  "Rare Beauty silky touch highlighter",
+                        "source":  "https://www.thezoereport.com/beauty/rare-beauty-positive-light-silky-touch-highlighter-review"
+                    },
+                    {
+                        "material":  "Baccarat Rouge 540",
+                        "source":  "https://www.getthegloss.com/beauty/tiktok-best-perfumes-fragrances-perfumetok/"
+                    },
+                    {
+                        "material":  "Beauty of Joseon Glow Serum",
+                        "source":  "https://cyounginyou.com/blog/tiktok-viral-korean-skincare-review"
+                    },
+                    {
+                        "material":  "Fenty Gloss Bomb",
+                        "source":  "https://www.mamamia.com.au/tiktok-beauty-products/"
+                    },
+                    {
+                        "material":  "Kilian Angels Share",
+                        "source":  "https://scentsation.app/fragrances/by-kilian/angels-share"
+                    },
+                    {
+                        "material":  "rhode peptide lip treatment",
+                        "source":  "https://www.harpersbazaar.com/beauty/skin-care/g65789938/best-peptide-lip-balm/"
+                    },
+                    {
+                        "material":  "Skin1004 centella ampoule",
+                        "source":  "https://aisocialsignals.com/tiktok/centella-face-serum"
+                    },
+                    {
+                        "material":  "Carolina Herrera Good Girl perfume",
+                        "source":  "https://www.womansworld.com/beauty/skin/best-carolina-herrera-good-girl-perfume-dupes-3-affordable-scents"
+                    },
+                    {
+                        "material":  "rhode peptide lip shape",
+                        "source":  "https://www.vogue.com/article/tiktok-viral-beauty-products-2025"
+                    },
+                    {
+                        "material":  "Laneige Cream Skin toner",
+                        "source":  "https://fizzymag.com/articles/tiktok-trending-skincare-must-haves"
+                    },
+                    {
+                        "material":  "Tom Ford Lost Cherry",
+                        "source":  "https://www.getthegloss.com/beauty/tiktok-best-perfumes-fragrances-perfumetok/"
+                    },
+                    {
+                        "material":  "assets/278.jpg — Anastasia Beverly Hills Brow Freeze® ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/ABH_SP21_BROWFREEZE_STANDARD_OPEN02_FIN_optimized.jpg?v=1762270383"
+                    },
+                    {
+                        "material":  "assets/131.jpg — Rare Beauty Soft Pinch Tinted Lip Oil Joy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-joy-1440x1952.jpg?v=1679094393"
+                    },
+                    {
+                        "material":  "assets/162.jpg — Rare Beauty Positive Light Silky Touch Highlighter Enlighten",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/positive-light-silky-touch-highlighter-enlighten-1440x1952.jpg?v=1762283501"
+                    }
+                ],
+    "description":  "Адвент-календарь на декабрь 2026 года. Ученики открывают окошки, читают короткие описания косметики и ароматов на английском, сравнивают товары, предлагают идеи подарков и объясняют свой выбор с опорой на начало фразы.",
+    "created_at":  "2026-12-17T05:34:43Z",
+    "changes":  [
+                    {
+                        "dt":  "2026-12-17T05:34:43Z",
+                        "description":  "Создан календарь с 25 фотографиями и заданиями для устной речи."
+                    }
+                ],
+    "updated_at":  "2026-12-17T05:34:43Z"
+}

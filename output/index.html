@@ -6,15 +6,13 @@
 *{box-sizing:border-box}
 body{margin:0;background:#f5f6f9;color:#192640;font:16px/1.55 "Segoe UI",sans-serif}
 main{width:88%;max-width:1160px;min-width:890px;margin:55px auto}
-header,section,nav{display:flex;align-items:center;gap:12px}
+header,section{display:flex;align-items:center;gap:12px}
 header{justify-content:space-between;margin-bottom:28px}
 h1{margin:0;font-size:38px;letter-spacing:-1px}
 small{display:block;color:#596681;font-size:14px}
-button,input,select{font:inherit;border:1px solid #cdd4e0;border-radius:9px;background:white;color:inherit;padding:10px 15px}
-button,select{cursor:pointer}
-button:hover,select:hover{border-color:#3154c7}
-#choose{background:#304dba;color:white;border-color:transparent;font-weight:600}
-#choose:hover{background:#223d9d}
+input,select{font:inherit;border:1px solid #cdd4e0;border-radius:9px;background:white;color:inherit;padding:10px 15px}
+select{cursor:pointer}
+select:hover{border-color:#3154c7}
 input{flex:1;min-width:280px}
 table{width:100%;border-spacing:0;background:white;border:1px solid #dfe4ed;border-radius:12px;overflow:hidden}
 th,td{text-align:left;padding:16px 20px;vertical-align:top}
@@ -30,26 +28,26 @@ a:hover{text-decoration:underline}
 </style>
 <main>
 <header><div><small>PresentationMaster</small><h1>Мои уроки</h1></div>
-<nav><button id="refresh" hidden>Обновить</button><button id="choose">Выбрать папку output</button></nav></header>
-<input id="files" type="file" webkitdirectory multiple hidden>
+</header>
 <section>
 <input id="query" type="search" aria-label="Поиск" placeholder="Название, описание или имя файла" title="Можно использовать регулярные выражения">
 <select id="language" aria-label="Язык"><option value="">Все языки</option><option value="eng">Английский</option><option value="cn">Китайский</option></select>
 <select id="order" aria-label="По дате создания"><option value="-1">Сначала новые</option><option value="1">Сначала старые</option></select>
 </section>
-<p id="status" role="status">Выберите папку output, в которой находится этот файл. Все данные останутся на компьютере.</p>
+<p id="status" role="status"></p>
 <p id="warning" role="alert"></p>
 <table><thead><tr><th>Проект</th><th>Язык</th><th>Создан</th></tr></thead>
 <tbody id="rows"></tbody></table>
 </main>
+<script id="catalog" type="application/json">[{"folder":"cn_2026-12-16_new_year_kitchen","valid":true,"name":"新年厨房 · Новогодняя кухня","description":"Ученики знакомятся с названиями продуктов на китайском языке, находят ингредиенты в холодильнике, готовят блюда по рецептам, накрывают праздничный стол и беседуют с гостями. В свободном режиме можно выбрать отдельное занятие. Для повторения ученики восстанавливают порядок действий по китайским фразам.","created_at":"2026-12-16T18:11:58Z","names":["core.js","game.css","image-100.png","image-101.png","image-102.png","image-103.png","image-104.png","image-105.png","image-106.png","image-107.png","image-108.png","image-109.png","image-11.png","image-110.png","image-111.png","image-112.png","image-113.png","image-114.png","image-115.png","image-116.png","image-117.png","image-118.png","image-119.png","image-120.png","image-121.png","image-122.png","image-123.png","image-124.png","image-125.png","image-126.png","image-127.png","image-128.png","image-129.png","image-130.png","image-131.png","image-132.png","image-133.png","image-134.png","image-135.png","image-136.png","image-137.png","image-138.png","image-139.png","image-140.png","image-141.png","image-142.png","image-150.png","image-151.png","image-152.png","image-153.png","image-154.png","image-155.png","image-156.png","image-157.png","image-158.png","image-159.png","image-16.png","image-160.png","image-161.png","image-162.png","image-163.png","image-164.png","image-165.png","image-170.png","image-171.png","image-172.png","image-173.png","image-174.png","image-175.png","image-176.png","image-177.png","image-178.png","image-179.png","image-180.png","image-181.png","image-182.png","image-21.png","image-22.png","image-23.png","image-24.png","image-25.png","image-26.png","image-27.png","image-28.png","image-29.png","image-3.png","image-30.png","image-31.png","image-32.png","image-33.png","image-34.png","image-35.png","image-36.png","image-37.png","image-38.png","image-39.png","image-40.png","image-41.png","image-42.png","image-43.png","image-44.png","image-45.png","image-46.png","image-47.png","image-48.png","image-49.png","image-50.png","image-51.png","image-52.png","image-53.png","image-54.png","image-55.png","image-56.png","image-57.png","image-58.png","image-59.png","image-60.png","image-61.png","image-62.png","image-63.png","image-64.png","image-65.png","image-66.png","image-67.png","image-68.png","image-69.png","image-70.png","image-71.png","image-72.png","image-73.png","image-74.png","image-75.png","image-76.png","image-77.png","image-78.png","image-79.png","image-8.png","image-80.png","image-81.png","image-82.png","image-83.png","image-84.png","image-85.png","image-86.png","image-87.png","image-88.png","image-89.png","image-90.png","image-91.png","image-92.png","image-93.png","image-94.png","image-95.png","image-96.png","image-97.png","image-98.png","image-99.png","index.html","kitchen.js","meta.json","music.mp3","recipes.js"]},{"folder":"cn_2026-12-16_pink_party","valid":true,"name":"新年快乐！Розовая новогодняя вечеринка · YCT 3","description":"Интерактивный урок китайского для подростков на 60 минут. Восемь праздничных слов и выражений, игра на память, чтение переписки, выбор подарков, приглашение в парах и личная открытка к 1 января.","created_at":"2026-12-16T17:25:00Z","names":["app.js","chat1.wav","chat2.wav","chat3.wav","chat4.wav","chat5.wav","index.html","kuromi.png","labubu.png","meta.json","snowman.png","style.css"]},{"folder":"eng_2026-12-17_beauty_advent","valid":true,"name":"Beauty Advent — 25 бьюти-хитов TikTok к Новому году 2027","description":"Адвент-календарь на декабрь 2026 года. Ученики открывают окошки, читают короткие описания косметики и ароматов на английском, сравнивают товары, предлагают идеи подарков и объясняют свой выбор с опорой на начало фразы.","created_at":"2026-12-17T05:34:43Z","names":["1.jpg","101.jpg","105.png","115.jpg","122.png","126.jpg","127.jpg","131.jpg","141.jpg","150.png","162.jpg","20.png","25.jpg","278.jpg","301.png","305.jpg","316.jpg","97.jpg","calendar.js","extra0.jpg","extra1.jpg","extra21.jpg","extra3.jpg","extra4.jpg","extra8.jpg","extra9.jpg","index.html","meta.json","style.css"]},{"folder":"eng_2026-12-17_glow_studio","valid":true,"name":"Glow Club — магазин косметики и видеообзор | Финал GoGetter 3","description":"В магазине Glow Club собраны 93 линейки косметики, парфюмерии и подарочных наборов с фотографиями, настоящими названиями оттенков и ароматов, поиском и фильтром K-Beauty. Цены учебные. Ученица сравнивает косметику, выбирает оттенки и обсуждает покупки с продавцом на английском языке. После условной оплаты наличными или картой она получает чек, оценивает товары и выступает с устным обзором в стиле TikTok. В конце выбирает фаворита и рассказывает о своём прогрессе за курс. В карточках можно сравнить свотчи, обсудить ароматы и состав наборов, а на кассе выбрать выгодный промокод. В Review ученица может опираться на план, открыть тематический словарь и пример или выступить самостоятельно.","created_at":"2026-12-17T05:10:31Z","names":["1.jpg","10.jpg","100.jpg","101.jpg","102.png","103.png","104.png","105.png","106.png","107.png","108.png","109.png","11.jpg","110.png","111.png","112.png","113.png","114.png","115.jpg","116.jpg","117.jpg","118.jpg","119.jpg","12.jpg","120.png","121.png","122.png","123.png","124.png","125.png","126.jpg","127.jpg","128.jpg","129.jpg","13.jpg","130.jpg","131.jpg","132.jpg","133.jpg","134.jpg","135.jpg","136.jpg","137.jpg","138.jpg","139.jpg","14.jpg","140.jpg","141.jpg","142.jpg","143.jpg","144.jpg","145.jpg","146.jpg","147.jpg","148.png","149.png","15.jpg","150.png","151.png","152.png","153.png","154.png","155.png","156.png","157.png","158.png","159.png","16.jpg","160.png","161.png","162.jpg","163.jpg","164.jpg","165.jpg","166.jpg","167.jpg","168.jpg","169.jpg","17.png","170.jpg","171.jpg","172.jpg","173.jpg","174.jpg","175.jpg","176.jpg","177.jpg","178.jpg","179.jpg","18.png","180.jpg","181.jpg","182.jpg","183.jpg","184.jpg","185.jpg","186.jpg","187.jpg","188.jpg","189.jpg","19.png","190.jpg","191.jpg","192.jpg","193.jpg","194.jpg","195.jpg","196.jpg","197.jpg","198.jpg","199.jpg","2.jpg","20.png","200.jpg","201.jpg","202.jpg","203.jpg","204.jpg","205.jpg","206.jpg","207.jpg","208.jpg","209.jpg","21.png","210.jpg","211.jpg","212.jpg","213.jpg","215.jpg","216.jpg","217.jpg","218.jpg","219.jpg","22.jpg","220.jpg","221.jpg","222.jpg","223.jpg","224.jpg","225.jpg","226.jpg","227.jpg","228.jpg","229.jpg","23.jpg","230.jpg","231.jpg","232.jpg","233.jpg","234.jpg","235.jpg","236.jpg","237.jpg","238.jpg","239.jpg","24.jpg","240.jpg","241.jpg","242.jpg","243.jpg","244.jpg","245.jpg","246.jpg","247.jpg","248.jpg","249.jpg","25.jpg","250.jpg","251.jpg","252.jpg","253.jpg","254.jpg","255.jpg","256.jpg","257.jpg","258.jpg","259.jpg","26.jpg","260.jpg","261.jpg","262.jpg","264.jpg","265.jpg","266.jpg","267.jpg","268.jpg","269.jpg","27.jpg","270.jpg","271.jpg","272.jpg","273.jpg","274.jpg","275.jpg","276.jpg","277.jpg","278.jpg","279.jpg","28.jpg","280.png","281.png","282.png","283.png","284.png","285.png","286.png","287.png","288.png","289.png","29.jpg","290.png","291.png","292.png","293.png","294.png","295.png","296.png","297.png","298.png","299.png","3.jpg","30.jpg","300.png","301.png","302.png","303.png","304.jpg","305.jpg","306.jpg","307.jpg","308.jpg","309.jpg","31.jpg","310.jpg","311.png","312.jpg","313.jpg","314.jpg","315.jpg","316.jpg","317.png","318.png","319.png","32.jpg","320.jpg","321.jpg","322.jpg","323.jpg","33.jpg","34.jpg","35.jpg","36.jpg","37.jpg","38.jpg","39.jpg","4.jpg","40.jpg","41.jpg","42.jpg","43.jpg","44.jpg","45.jpg","46.jpg","47.jpg","48.jpg","49.jpg","5.jpg","50.jpg","51.jpg","52.jpg","53.jpg","54.jpg","55.jpg","56.jpg","57.jpg","58.jpg","59.jpg","6.jpg","60.jpg","61.jpg","62.jpg","63.jpg","64.jpg","65.jpg","66.jpg","67.jpg","68.jpg","69.jpg","7.jpg","70.jpg","71.jpg","72.jpg","73.jpg","74.jpg","75.jpg","76.jpg","77.jpg","78.jpg","79.jpg","8.jpg","80.jpg","81.jpg","82.jpg","83.jpg","84.jpg","85.jpg","86.jpg","87.jpg","88.jpg","89.jpg","9.jpg","90.jpg","91.jpg","92.jpg","93.jpg","94.jpg","95.jpg","96.jpg","97.jpg","98.jpg","99.jpg","extra0.jpg","extra1.jpg","extra10.jpg","extra100.png","extra101.png","extra102.png","extra103.png","extra104.png","extra105.png","extra106.png","extra107.png","extra108.png","extra109.png","extra11.jpg","extra110.png","extra111.png","extra112.png","extra113.png","extra114.png","extra115.png","extra116.png","extra117.png","extra118.jpg","extra119.png","extra12.jpg","extra120.jpg","extra121.jpg","extra122.jpg","extra13.jpg","extra14.jpg","extra15.jpg","extra16.jpg","extra17.jpg","extra18.jpg","extra19.jpg","extra2.jpg","extra20.jpg","extra21.jpg","extra22.jpg","extra23.jpg","extra24.jpg","extra25.png","extra26.jpg","extra27.jpg","extra28.jpg","extra29.jpg","extra3.jpg","extra30.jpg","extra31.jpg","extra32.jpg","extra33.png","extra34.png","extra35.png","extra36.png","extra37.png","extra38.png","extra39.png","extra4.jpg","extra40.png","extra41.png","extra42.png","extra43.png","extra44.png","extra45.png","extra46.png","extra47.png","extra48.png","extra49.jpg","extra5.jpg","extra50.jpg","extra51.jpg","extra52.jpg","extra53.jpg","extra54.jpg","extra55.jpg","extra56.jpg","extra57.jpg","extra58.png","extra59.png","extra6.jpg","extra60.png","extra61.png","extra62.png","extra63.png","extra64.png","extra65.png","extra66.png","extra67.png","extra68.png","extra69.png","extra7.jpg","extra70.png","extra71.png","extra72.jpg","extra73.jpg","extra74.jpg","extra75.jpg","extra76.jpg","extra77.jpg","extra78.jpg","extra79.jpg","extra8.jpg","extra80.jpg","extra81.jpg","extra82.jpg","extra83.png","extra84.png","extra85.png","extra86.png","extra87.png","extra88.png","extra89.png","extra9.jpg","extra90.png","extra91.png","extra92.png","extra93.png","extra94.png","extra95.png","extra96.png","extra97.png","extra98.png","extra99.png","extras.js","index.html","meta.json","products.js","shop.css","shop.js"]},{"folder":"eng_2026-12-17_new_year_kitchen","valid":true,"name":"New Year’s Eve Kitchen · Новогодняя кухня на английском","description":"Игра на английском языке с тремя уровнями сложности. Ученики знакомятся с продуктами и кухонными принадлежностями, готовят пять праздничных блюд, восстанавливают порядок действий, накрывают стол и беседуют с гостями. Слова и реплики можно прослушать без интернета.","created_at":"2026-12-17T05:28:01Z","names":["1.png","10.png","100.png","101.png","102.png","103.png","104.png","105.png","106.png","107.png","108.png","109.png","11.png","110.png","111.png","112.png","113.png","114.png","115.png","116.png","117.png","118.png","119.png","12.png","120.png","121.png","122.png","123.png","124.png","125.png","126.png","127.png","128.png","129.png","13.png","130.png","131.png","132.png","133.png","134.png","135.png","136.png","137.png","138.png","139.png","14.png","140.png","141.png","142.png","143.png","144.png","145.png","146.png","147.png","148.png","149.png","15.png","150.png","151.png","152.png","153.png","154.png","155.png","156.mp3","16.png","17.png","18.png","19.png","2.png","20.png","21.png","22.png","23.png","24.png","25.png","26.png","27.png","28.png","29.png","3.png","30.png","31.png","32.png","33.png","34.png","35.png","36.png","37.png","38.png","39.png","4.png","40.png","41.png","42.png","43.png","44.png","45.png","46.png","47.png","48.png","49.png","5.png","50.png","51.png","52.png","53.png","54.png","55.png","56.png","57.png","58.png","59.png","6.png","60.png","61.png","62.png","63.png","64.png","65.png","66.png","67.png","68.png","69.png","7.png","70.png","71.png","72.png","73.png","74.png","75.png","76.png","77.png","78.png","79.png","8.png","80.png","81.png","82.png","83.png","84.png","85.png","86.png","87.png","88.png","89.png","9.png","90.png","91.png","92.png","93.png","94.png","95.png","96.png","97.png","98.png","99.png","clips.js","game.css","game.js","index.html","meta.json","voice0.wav","voice1.wav","voice10.wav","voice100.wav","voice101.wav","voice102.wav","voice103.wav","voice104.wav","voice105.wav","voice106.wav","voice107.wav","voice108.wav","voice109.wav","voice11.wav","voice110.wav","voice111.wav","voice112.wav","voice113.wav","voice114.wav","voice115.wav","voice116.wav","voice117.wav","voice118.wav","voice119.wav","voice12.wav","voice120.wav","voice121.wav","voice122.wav","voice123.wav","voice124.wav","voice125.wav","voice126.wav","voice127.wav","voice128.wav","voice129.wav","voice13.wav","voice130.wav","voice131.wav","voice132.wav","voice133.wav","voice134.wav","voice135.wav","voice136.wav","voice137.wav","voice138.wav","voice139.wav","voice14.wav","voice140.wav","voice141.wav","voice142.wav","voice143.wav","voice144.wav","voice145.wav","voice146.wav","voice147.wav","voice148.wav","voice149.wav","voice15.wav","voice150.wav","voice151.wav","voice152.wav","voice153.wav","voice154.wav","voice155.wav","voice156.wav","voice157.wav","voice158.wav","voice159.wav","voice16.wav","voice160.wav","voice161.wav","voice162.wav","voice163.wav","voice164.wav","voice165.wav","voice166.wav","voice167.wav","voice168.wav","voice169.wav","voice17.wav","voice170.wav","voice171.wav","voice172.wav","voice173.wav","voice174.wav","voice175.wav","voice176.wav","voice177.wav","voice178.wav","voice179.wav","voice18.wav","voice180.wav","voice181.wav","voice182.wav","voice183.wav","voice184.wav","voice185.wav","voice186.wav","voice187.wav","voice188.wav","voice189.wav","voice19.wav","voice190.wav","voice191.wav","voice192.wav","voice193.wav","voice194.wav","voice195.wav","voice196.wav","voice197.wav","voice198.wav","voice199.wav","voice2.wav","voice20.wav","voice200.wav","voice201.wav","voice202.wav","voice203.wav","voice204.wav","voice205.wav","voice206.wav","voice207.wav","voice208.wav","voice209.wav","voice21.wav","voice210.wav","voice211.wav","voice212.wav","voice213.wav","voice214.wav","voice215.wav","voice216.wav","voice217.wav","voice218.wav","voice219.wav","voice22.wav","voice220.wav","voice221.wav","voice222.wav","voice223.wav","voice224.wav","voice225.wav","voice226.wav","voice227.wav","voice228.wav","voice229.wav","voice23.wav","voice230.wav","voice231.wav","voice232.wav","voice233.wav","voice234.wav","voice235.wav","voice236.wav","voice237.wav","voice238.wav","voice239.wav","voice24.wav","voice240.wav","voice241.wav","voice242.wav","voice243.wav","voice244.wav","voice245.wav","voice246.wav","voice247.wav","voice248.wav","voice249.wav","voice25.wav","voice250.wav","voice251.wav","voice252.wav","voice253.wav","voice254.wav","voice255.wav","voice256.wav","voice257.wav","voice258.wav","voice259.wav","voice26.wav","voice260.wav","voice261.wav","voice262.wav","voice263.wav","voice264.wav","voice265.wav","voice266.wav","voice267.wav","voice268.wav","voice269.wav","voice27.wav","voice270.wav","voice271.wav","voice272.wav","voice273.wav","voice274.wav","voice275.wav","voice276.wav","voice277.wav","voice278.wav","voice279.wav","voice28.wav","voice280.wav","voice281.wav","voice282.wav","voice283.wav","voice284.wav","voice285.wav","voice286.wav","voice287.wav","voice288.wav","voice289.wav","voice29.wav","voice290.wav","voice291.wav","voice292.wav","voice293.wav","voice294.wav","voice295.wav","voice296.wav","voice297.wav","voice298.wav","voice299.wav","voice3.wav","voice30.wav","voice300.wav","voice301.wav","voice302.wav","voice303.wav","voice304.wav","voice305.wav","voice306.wav","voice307.wav","voice308.wav","voice309.wav","voice31.wav","voice310.wav","voice311.wav","voice312.wav","voice313.wav","voice314.wav","voice315.wav","voice316.wav","voice317.wav","voice318.wav","voice319.wav","voice32.wav","voice320.wav","voice321.wav","voice322.wav","voice323.wav","voice324.wav","voice325.wav","voice326.wav","voice327.wav","voice328.wav","voice329.wav","voice33.wav","voice330.wav","voice331.wav","voice332.wav","voice333.wav","voice334.wav","voice335.wav","voice336.wav","voice337.wav","voice338.wav","voice339.wav","voice34.wav","voice340.wav","voice341.wav","voice342.wav","voice343.wav","voice344.wav","voice345.wav","voice346.wav","voice347.wav","voice348.wav","voice349.wav","voice35.wav","voice350.wav","voice351.wav","voice352.wav","voice353.wav","voice354.wav","voice355.wav","voice356.wav","voice357.wav","voice358.wav","voice359.wav","voice36.wav","voice360.wav","voice361.wav","voice362.wav","voice363.wav","voice364.wav","voice365.wav","voice366.wav","voice367.wav","voice368.wav","voice369.wav","voice37.wav","voice370.wav","voice371.wav","voice372.wav","voice373.wav","voice374.wav","voice375.wav","voice376.wav","voice377.wav","voice378.wav","voice379.wav","voice38.wav","voice380.wav","voice381.wav","voice382.wav","voice383.wav","voice384.wav","voice385.wav","voice386.wav","voice387.wav","voice388.wav","voice389.wav","voice39.wav","voice390.wav","voice391.wav","voice392.wav","voice393.wav","voice394.wav","voice395.wav","voice396.wav","voice397.wav","voice398.wav","voice399.wav","voice4.wav","voice40.wav","voice400.wav","voice41.wav","voice42.wav","voice43.wav","voice44.wav","voice45.wav","voice46.wav","voice47.wav","voice48.wav","voice49.wav","voice5.wav","voice50.wav","voice51.wav","voice52.wav","voice53.wav","voice54.wav","voice55.wav","voice56.wav","voice57.wav","voice58.wav","voice59.wav","voice6.wav","voice60.wav","voice61.wav","voice62.wav","voice63.wav","voice64.wav","voice65.wav","voice66.wav","voice67.wav","voice68.wav","voice69.wav","voice7.wav","voice70.wav","voice71.wav","voice72.wav","voice73.wav","voice74.wav","voice75.wav","voice76.wav","voice77.wav","voice78.wav","voice79.wav","voice8.wav","voice80.wav","voice81.wav","voice82.wav","voice83.wav","voice84.wav","voice85.wav","voice86.wav","voice87.wav","voice88.wav","voice89.wav","voice9.wav","voice90.wav","voice91.wav","voice92.wav","voice93.wav","voice94.wav","voice95.wav","voice96.wav","voice97.wav","voice98.wav","voice99.wav"]}]</script>
 <script>
 'use strict';
 const byId=id=>document.getElementById(id);
-const [choose,refresh,files,query,language,order,rows,message,warning]=
-  'choose refresh files query language order rows status warning'.split(' ').map(byId);
+const [query,language,order,rows,message,warning]=
+  'query language order rows status warning'.split(' ').map(byId);
 const labels={eng:'Английский',cn:'Китайский'};
 const dateFormat=new Intl.DateTimeFormat('ru-RU',{dateStyle:'medium',timeStyle:'short'});
-let projects=[],directory=null,loaded=false;
+const projects=[],bad=[];
 
 function note(text){
   const cell=rows.insertRow().insertCell();
@@ -59,7 +57,6 @@ function note(text){
 }
 function render(){
   rows.replaceChildren();
-  if(!loaded) return note('Здесь появятся ваши уроки');
   let pattern;
   try { pattern=new RegExp(query.value,'iu') }
   catch {
@@ -85,61 +82,16 @@ function render(){
     row.insertCell().textContent=dateFormat.format(p.date);
   }
 }
-async function load(entries){
-  const groups=new Map(),result=[],bad=[];
-  for(const file of entries){
-    const [root,folder,...parts]=file.webkitRelativePath.split('/');
-    if(root!=='output') throw Error('Выберите именно папку output рядом с этим каталогом.');
-    if(!parts.length || !/^(eng|cn)_/.test(folder)) continue;
-    if(!groups.has(folder)) groups.set(folder,new Map());
-    groups.get(folder).set(parts.join('/'),file);
+for(const {folder,valid,name,description,created_at,names} of JSON.parse(byId('catalog').textContent)){
+  const date=new Date(created_at);
+  if(!valid || typeof name!=='string' || !name.trim() ||
+     typeof description!=='string' || !created_at || isNaN(date)){
+    bad.push(folder);
+    continue;
   }
-  for(const [folder,items] of groups){
-    try{
-      const {name,description,created_at}=JSON.parse(await items.get('meta.json').text());
-      const date=new Date(created_at);
-      if(!items.has('index.html') || typeof name!=='string' || !name.trim() ||
-        typeof description!=='string' || !created_at || isNaN(date)) throw Error();
-      result.push({folder,name,description,date,lang:folder.split('_')[0],
-        names:Array.from(items.keys(),path=>path.split('/').pop())});
-    }catch{bad.push(folder)}
-  }
-  projects=result;
-  loaded=true;
-  warning.textContent=bad.length?'Проверьте index.html и meta.json в папках '+bad.join(', '):'';
-  render();
+  projects.push({folder,name,description,date,lang:folder.split('_')[0],names});
 }
-async function scan(dir){
-  const entries=[];
-  async function walk(handle,path){
-    for await(const [name,item] of handle.entries()){
-      if(item.kind==='directory'){
-        if(path!=='output/' || /^(eng|cn)_/.test(name)) await walk(item,path+name+'/');
-      }else entries.push({webkitRelativePath:path+name,text:async()=> (await item.getFile()).text()});
-    }
-  }
-  if(dir.name!=='output') throw Error('Выберите папку output, в которой открыт каталог.');
-  await walk(dir,'output/');
-  await load(entries);
-  directory=dir;
-  refresh.hidden=false;
-}
-async function run(action){
-  choose.disabled=refresh.disabled=true;
-  try{await action()}
-  catch(e){
-    if(e.name==='SecurityError') files.click();
-    else if(e.name!=='AbortError') warning.textContent=e.name==='Error'?e.message:'Не удалось прочитать папку. Выберите её ещё раз.';
-  }finally{choose.disabled=refresh.disabled=false}
-}
-choose.onclick=()=>window.showDirectoryPicker?
-  run(async()=>scan(await window.showDirectoryPicker())):files.click();
-refresh.onclick=()=>run(()=>scan(directory));
-files.onchange=()=>run(async()=>{
-  const list=Array.from(files.files);
-  files.value='';
-  if(list.length){await load(list);refresh.hidden=true;directory=null}
-});
+warning.textContent=bad.length?'Проверьте index.html и meta.json в папках '+bad.join(', '):'';
 query.oninput=language.onchange=order.onchange=render;
 render();
 </script>

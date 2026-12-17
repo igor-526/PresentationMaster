@@ -1,0 +1,2418 @@
+﻿{
+    "name":  "Glow Club — магазин косметики и видеообзор | Финал GoGetter 3",
+    "sources":  [
+                    {
+                        "material":  "assets/1.jpg — Rare Beauty Soft Pinch Liquid Blush Hope",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-DEWY-HOPE.jpg?v=1762200490"
+                    },
+                    {
+                        "material":  "assets/2.jpg — Rare Beauty Soft Pinch Liquid Blush Bliss",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-MATTE-BLISS.jpg?v=1727895258"
+                    },
+                    {
+                        "material":  "assets/3.jpg — Rare Beauty Soft Pinch Liquid Blush Adore",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-DEWY-ADORE.jpg?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/4.jpg — Rare Beauty Soft Pinch Liquid Blush Happy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-DEWY-HAPPY.jpg?v=1764122517"
+                    },
+                    {
+                        "material":  "assets/5.jpg — Rare Beauty Soft Pinch Liquid Blush Worth",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-DEWY-WORTH.jpg?v=1764122517"
+                    },
+                    {
+                        "material":  "assets/6.jpg — Rare Beauty Soft Pinch Liquid Blush Virtue",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-DEWY-VIRTUE.jpg?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/7.jpg — Rare Beauty Soft Pinch Liquid Blush Love",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-MATTE-LOVE.jpg?v=1764122517"
+                    },
+                    {
+                        "material":  "assets/8.jpg — Rare Beauty Soft Pinch Liquid Blush Resilience",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-DEWY-RESILIENCE.jpg?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/9.jpg — Rare Beauty Soft Pinch Liquid Blush Joy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-DEWY-JOY.jpg?v=1764122517"
+                    },
+                    {
+                        "material":  "assets/10.jpg — Rare Beauty Soft Pinch Liquid Blush Grateful",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-DEWY-GRATEFUL.jpg?v=1764122517"
+                    },
+                    {
+                        "material":  "assets/11.jpg — Rare Beauty Soft Pinch Liquid Blush Lucky",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-DEWY-LUCKY.jpg?v=1764122517"
+                    },
+                    {
+                        "material":  "assets/12.jpg — Rare Beauty Soft Pinch Liquid Blush Spirited",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-DEWY-SPIRITED.jpg?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/13.jpg — Rare Beauty Soft Pinch Liquid Blush Grace",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-MATTE-GRACE.jpg?v=1764122517"
+                    },
+                    {
+                        "material":  "assets/14.jpg — Rare Beauty Soft Pinch Liquid Blush Encourage",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-DEWY-ENCOURAGE.jpg?v=1764122517"
+                    },
+                    {
+                        "material":  "assets/15.jpg — Rare Beauty Soft Pinch Liquid Blush Believe",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-DEWY-BELIEVE.jpg?v=1764122517"
+                    },
+                    {
+                        "material":  "assets/16.jpg — Rare Beauty Soft Pinch Liquid Blush Faith",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-LIQUID-BLUSH-MATTE-FAITH.jpg?v=1764122517"
+                    },
+                    {
+                        "material":  "Rare Beauty Soft Pinch Liquid Blush",
+                        "source":  "https://www.rarebeauty.com/products/soft-pinch-liquid-blush"
+                    },
+                    {
+                        "material":  "assets/17.png — rhode peptide lip treatment rhode vanilla",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/vanilla-plt-main.png?v=1737672906"
+                    },
+                    {
+                        "material":  "assets/18.png — rhode peptide lip treatment watermelon slice",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/main-png-2000x2000_watermelon_cc3c028b-5e97-40c7-aa0e-e6b10a808fd3.png?v=1709759894"
+                    },
+                    {
+                        "material":  "assets/19.png — rhode peptide lip treatment salted caramel",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/main-png-2000x2000_saltedcaramel_5df90d2c-bf13-4be3-b218-f04a58421574.png?v=1705608073"
+                    },
+                    {
+                        "material":  "assets/20.png — rhode peptide lip treatment unscented",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/main-png-2000x2000_unscented.png?v=1705598678"
+                    },
+                    {
+                        "material":  "assets/21.png — rhode peptide lip treatment strawberry glaze",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/strawberry-main.png?v=1762331555"
+                    },
+                    {
+                        "material":  "rhode peptide lip treatment",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-treatment-rhode-vanilla"
+                    },
+                    {
+                        "material":  "rhode peptide lip treatment",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-treatment-watermelon-slice"
+                    },
+                    {
+                        "material":  "rhode peptide lip treatment",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-treatment-salted-caramel"
+                    },
+                    {
+                        "material":  "rhode peptide lip treatment",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-treatment"
+                    },
+                    {
+                        "material":  "rhode peptide lip treatment",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-treatment-strawberry-glaze"
+                    },
+                    {
+                        "material":  "assets/22.jpg — Fenty Beauty Gloss Bomb Universal Lip Luminizer Fenty Glow",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB3006_PROD_GLOSS_BOMB_FENTY_GLOW_CLOSED_72_1.jpg?v=1762198594"
+                    },
+                    {
+                        "material":  "assets/23.jpg — Fenty Beauty Gloss Bomb Universal Lip Luminizer Fu$$y",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB_HOLII18_PRODUCT_GLOSS_BOMB_FU_Y_CLOSED_FULLRES_1200X1500_72DPI.jpg?v=1762198482"
+                    },
+                    {
+                        "material":  "assets/24.jpg — Fenty Beauty Gloss Bomb Universal Lip Luminizer Hot Chocolit",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB_SPR20_II_T2PRODUCT_CONCRETE_GLOSS_BOMB_UNIV_LUMINIZER_CLOSED_HOTCHOCOLIT_CLOSED_1200x1500_2ccee84f-60bc-41b9-aedb-7542c79adecf.jpg?v=1762198235"
+                    },
+                    {
+                        "material":  "assets/25.jpg — Fenty Beauty Gloss Bomb Universal Lip Luminizer RiRi",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB_F23_T2PRODUCT_CONCRETE_GLOSSBOMB_RIRI_CLOSED_4x5_sRGB72.jpg?v=1762272780"
+                    },
+                    {
+                        "material":  "assets/26.jpg — Fenty Beauty Gloss Bomb Universal Lip Luminizer Diamond Milk",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB_FALL26_T2PRODUCT_ECOMM_LE_MIDNIGHT-DIAMONDS-COLLECTION_GLOSSBOMB_DIAMOND-MILK_1200X1500_72DPI.jpg?v=1784236782"
+                    },
+                    {
+                        "material":  "assets/27.jpg — Fenty Beauty Gloss Bomb Universal Lip Luminizer Glass Slipper",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB_SPR20_II_T2PRODUCT_CONCRETE_CLEAR_GLOSS_BOMB_CLOSED_1200x1500_14fd1a9f-9d29-4c29-bbf1-ba4a22343ab8.jpg?v=1762198209"
+                    },
+                    {
+                        "material":  "assets/28.jpg — Fenty Beauty Gloss Bomb Universal Lip Luminizer $weet Mouth",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB_SPR20_II_T2PRODUCT_CONCRETE_GLOSS_BOMB_UNIV_LUMINIZER_SWEET_MOUTH_CLOSED_1200x1500_53833880-a9f0-4616-836f-4e552c64546f.jpg?v=1762198235"
+                    },
+                    {
+                        "material":  "assets/29.jpg — Fenty Beauty Gloss Bomb Universal Lip Luminizer Fuchsia Flex",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB_SPR24_T2PRODUCT_ECOMM_ROBLOX_GB_UNIVERSAL_FUCHSIAFLEX_CLOSED_002_sRGB300.jpg?v=1762283281"
+                    },
+                    {
+                        "material":  "assets/30.jpg — Fenty Beauty Gloss Bomb Universal Lip Luminizer Cherry Amor",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB_POSTHOL25_T2PRODUCT_ECOMM_GLOSSBOMB_CHERRYAMOUR_1200X1500_72DPI.jpg?v=1783552212"
+                    },
+                    {
+                        "material":  "assets/31.jpg — Fenty Beauty Gloss Bomb Universal Lip Luminizer Wattabrat",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB_SPR26_T2PRODUCT_ECOMM_LE-WATTAMOMENT_GB-OG_WATTABRAT_1200x1500_72DPI_NOBOX.jpg?v=1774988171"
+                    },
+                    {
+                        "material":  "Fenty Beauty Gloss Bomb Universal Lip Luminizer",
+                        "source":  "https://fentybeauty.com/products/gloss-bomb-universal-lip-luminizer-fenty-glow"
+                    },
+                    {
+                        "material":  "Fenty Beauty Gloss Bomb Universal Lip Luminizer",
+                        "source":  "https://fentybeauty.com/products/gloss-bomb-universal-lip-luminizer-fuy"
+                    },
+                    {
+                        "material":  "Fenty Beauty Gloss Bomb Universal Lip Luminizer",
+                        "source":  "https://fentybeauty.com/products/gloss-bomb-universal-lip-luminizer-hot-chocolit"
+                    },
+                    {
+                        "material":  "Fenty Beauty Gloss Bomb Universal Lip Luminizer",
+                        "source":  "https://fentybeauty.com/products/gloss-bomb-universal-lip-luminizer-riri-1"
+                    },
+                    {
+                        "material":  "Fenty Beauty Gloss Bomb Universal Lip Luminizer",
+                        "source":  "https://fentybeauty.com/products/gloss-bomb-universal-lip-luminizer-diamond-milk"
+                    },
+                    {
+                        "material":  "Fenty Beauty Gloss Bomb Universal Lip Luminizer",
+                        "source":  "https://fentybeauty.com/products/gloss-bomb-universal-lip-luminizer-glass-slipper"
+                    },
+                    {
+                        "material":  "Fenty Beauty Gloss Bomb Universal Lip Luminizer",
+                        "source":  "https://fentybeauty.com/products/gloss-bomb-universal-lip-luminizer-weet-mouth"
+                    },
+                    {
+                        "material":  "Fenty Beauty Gloss Bomb Universal Lip Luminizer",
+                        "source":  "https://fentybeauty.com/products/gloss-bomb-universal-lip-luminizer-fuchsia-flex"
+                    },
+                    {
+                        "material":  "Fenty Beauty Gloss Bomb Universal Lip Luminizer",
+                        "source":  "https://fentybeauty.com/products/gloss-bomb-universal-lip-luminizer-cherry-amor"
+                    },
+                    {
+                        "material":  "Fenty Beauty Gloss Bomb Universal Lip Luminizer",
+                        "source":  "https://fentybeauty.com/products/gloss-bomb-universal-lip-luminizer-wattabrat"
+                    },
+                    {
+                        "material":  "assets/32.jpg — Victoria’s Secret Body Mist Bare Vanilla",
+                        "source":  "https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/H83951s.jpg"
+                    },
+                    {
+                        "material":  "assets/33.jpg — Victoria’s Secret Body Mist Love Spell",
+                        "source":  "https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/W90737s.jpg"
+                    },
+                    {
+                        "material":  "assets/34.jpg — Victoria’s Secret Body Mist Pure Seduction",
+                        "source":  "https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/H83941s.jpg"
+                    },
+                    {
+                        "material":  "assets/35.jpg — Victoria’s Secret Body Mist Velvet Petals",
+                        "source":  "https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/H84045s.jpg"
+                    },
+                    {
+                        "material":  "assets/36.jpg — Victoria’s Secret Body Mist Coconut Passion",
+                        "source":  "https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/H87062s.jpg"
+                    },
+                    {
+                        "material":  "assets/37.jpg — Victoria’s Secret Body Mist Aqua Kiss",
+                        "source":  "https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/W90861s.jpg"
+                    },
+                    {
+                        "material":  "Victoria’s Secret Body Mist",
+                        "source":  "https://www.victoriassecret.co.uk/style/su815317/h83951"
+                    },
+                    {
+                        "material":  "Victoria’s Secret Body Mist",
+                        "source":  "https://www.victoriassecret.co.uk/style/su815317/w90737"
+                    },
+                    {
+                        "material":  "Victoria’s Secret Body Mist",
+                        "source":  "https://www.victoriassecret.co.uk/style/su815317/h83941"
+                    },
+                    {
+                        "material":  "Victoria’s Secret Body Mist",
+                        "source":  "https://www.victoriassecret.co.uk/style/su815317/h84045"
+                    },
+                    {
+                        "material":  "Victoria’s Secret Body Mist",
+                        "source":  "https://www.victoriassecret.co.uk/style/su815317/h87062"
+                    },
+                    {
+                        "material":  "Victoria’s Secret Body Mist",
+                        "source":  "https://www.victoriassecret.co.uk/style/su815317/w90861"
+                    },
+                    {
+                        "material":  "assets/38.jpg — Kylie Cosmetics Matte Lip Kit bare",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte_lip_kit_bare.jpg?v=1741809265"
+                    },
+                    {
+                        "material":  "assets/39.jpg — Kylie Cosmetics Matte Lip Kit one wish",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/MatteLipKitOneWishMacroMedium.jpg?v=1790614771"
+                    },
+                    {
+                        "material":  "assets/40.jpg — Kylie Cosmetics Matte Lip Kit dolce k",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/Lip_Kit_DolceK_Marco_M.jpg?v=1729628540"
+                    },
+                    {
+                        "material":  "assets/41.jpg — Kylie Cosmetics Matte Lip Kit candy k",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/wpxbo88iaoz0ubso7h9f.jpg?v=1676341873"
+                    },
+                    {
+                        "material":  "assets/42.jpg — Kylie Cosmetics Matte Lip Kit exposed",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/bkafik7ojakajfzpwt8p.jpg?v=1676341873"
+                    },
+                    {
+                        "material":  "assets/43.jpg — Kylie Cosmetics Matte Lip Kit kylie",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte_lip_kit_kylie.jpg?v=1741811538"
+                    },
+                    {
+                        "material":  "assets/44.jpg — Kylie Cosmetics Matte Lip Kit snow way bae",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/mattelipkitsnowaybaemacro2.jpg?v=1747152493"
+                    },
+                    {
+                        "material":  "assets/45.jpg — Kylie Cosmetics Matte Lip Kit koko k",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/05-21-2021_20Kylie_20Cosmetics_20233koko_20k-_20medium-1_bd79861a-e7fb-474c-ad83-91153c4553f4.jpg?v=1676341873"
+                    },
+                    {
+                        "material":  "assets/46.jpg — Kylie Cosmetics Matte Lip Kit autumn",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/Matte-Lip-Kit-macro-autumn-medium.jpg?v=1745960504"
+                    },
+                    {
+                        "material":  "assets/47.jpg — Kylie Cosmetics Matte Lip Kit posie k",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/Lip_Kit_PosieK_Macro_M.jpg?v=1782946196"
+                    },
+                    {
+                        "material":  "assets/48.jpg — Kylie Cosmetics Matte Lip Kit angel",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/MatteLipMatteKit_Angel_Macro.jpg?v=1743704119"
+                    },
+                    {
+                        "material":  "assets/49.jpg — Kylie Cosmetics Matte Lip Kit sweater weather",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/05-21-2021_20Kylie_20Cosmetics4004sweater_20weather-_20medium_2012.57_cf11329e-95b8-4aa3-9951-65886240c3a0.jpg?v=1676341873"
+                    },
+                    {
+                        "material":  "assets/50.jpg — Kylie Cosmetics Matte Lip Kit kristen",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte-lip-kit-macro-kristen-medium.jpg?v=1745960605"
+                    },
+                    {
+                        "material":  "assets/51.jpg — Kylie Cosmetics Matte Lip Kit better not pout",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/MatteLipKit_BetterNotPout_MacroMedium.jpg?v=1768940709"
+                    },
+                    {
+                        "material":  "assets/52.jpg — Kylie Cosmetics Matte Lip Kit extraordinary",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/m0ml5trygbo1jkxifild.jpg?v=1676330018"
+                    },
+                    {
+                        "material":  "assets/53.jpg — Kylie Cosmetics Matte Lip Kit twenty",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/oyttodm651ptqk1vqerv.jpg?v=1676330018"
+                    },
+                    {
+                        "material":  "assets/54.jpg — Kylie Cosmetics Matte Lip Kit mary jo k",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/Lip_Kit_MaryJoK_Macro_M.jpg?v=1782946335"
+                    },
+                    {
+                        "material":  "assets/55.jpg — Kylie Cosmetics Matte Lip Kit boss",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/txssiiavofcgkqhwhvor.jpg?v=1676341873"
+                    },
+                    {
+                        "material":  "assets/56.jpg — Kylie Cosmetics Matte Lip Kit bite me",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/LipKitBiteMeMacroMedium.jpg?v=1744748533"
+                    },
+                    {
+                        "material":  "assets/57.jpg — Kylie Cosmetics Matte Lip Kit hollyberry",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/n36mxqgyvdfj7q1mtsla.jpg?v=1676341873"
+                    },
+                    {
+                        "material":  "assets/58.jpg — Kylie Cosmetics Matte Lip Kit queen",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/z0f81olhvc6lacnypw3j.jpg?v=1676341873"
+                    },
+                    {
+                        "material":  "assets/59.jpg — Kylie Cosmetics Matte Lip Kit bad lil thing",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/bre9zr65xjhzmcltp6yr.jpg?v=1676341873"
+                    },
+                    {
+                        "material":  "assets/60.jpg — Kylie Cosmetics Matte Lip Kit victoria",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/u5sbylahtwvo8j9za4wg.jpg?v=1676330018"
+                    },
+                    {
+                        "material":  "assets/61.jpg — Kylie Cosmetics Matte Lip Kit valentine",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/uczz3ovqpxvnqfla13vz.jpg?v=1748443977"
+                    },
+                    {
+                        "material":  "assets/62.jpg — Kylie Cosmetics Matte Lip Kit head over heels",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/wot1vkbsrqty8isivwkg.jpg?v=1676341873"
+                    },
+                    {
+                        "material":  "assets/63.jpg — Kylie Cosmetics Matte Lip Kit tipsy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/j8uwiq9pd4qz2go2wst8.jpg?v=1676341873"
+                    },
+                    {
+                        "material":  "assets/64.jpg — Kylie Cosmetics Matte Lip Kit show off",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte_lip_kit_show_off.jpg?v=1741809767"
+                    },
+                    {
+                        "material":  "assets/65.jpg — Kylie Cosmetics Matte Lip Kit no sleep",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/z0opcjejklwhdnqkwvtp.jpg?v=1676341873"
+                    },
+                    {
+                        "material":  "assets/66.jpg — Kylie Cosmetics Matte Lip Kit maliboo",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte_lip_kit_maliboo.jpg?v=1741809443"
+                    },
+                    {
+                        "material":  "assets/67.jpg — Kylie Cosmetics Matte Lip Kit 22",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/g9zdk3no9mpmzmiydlll.jpg?v=1676341873"
+                    },
+                    {
+                        "material":  "assets/68.jpg — Kylie Cosmetics Matte Lip Kit dirty peach",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte_lip_kit_dirty_peach.jpg?v=1741811914"
+                    },
+                    {
+                        "material":  "assets/69.jpg — Kylie Cosmetics Matte Lip Kit baddie",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/u2epip39wgpzozcxclpw.jpg?v=1676330018"
+                    },
+                    {
+                        "material":  "assets/70.jpg — Kylie Cosmetics Matte Lip Kit brown sugar",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte_lip_kit_brown_sugar.jpg?v=1741809511"
+                    },
+                    {
+                        "material":  "assets/71.jpg — Kylie Cosmetics Matte Lip Kit clove",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/yyoukyos3kbacwot3rqj.jpg?v=1676341873"
+                    },
+                    {
+                        "material":  "assets/72.jpg — Kylie Cosmetics Matte Lip Kit true brown k",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/exkchhkokqnxejqzlim9.jpg?v=1676330018"
+                    },
+                    {
+                        "material":  "assets/73.jpg — Kylie Cosmetics Matte Lip Kit leo",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/vdljknt4zksx17guoi83.jpg?v=1676330018"
+                    },
+                    {
+                        "material":  "assets/74.jpg — Kylie Cosmetics Matte Lip Kit Kylie Friday",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte_lip_kit_kylie_friday.jpg?v=1741811444"
+                    },
+                    {
+                        "material":  "assets/75.jpg — Kylie Cosmetics Matte Lip Kit ginger",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/s5e0mqzgl07yyw0n8xfg.jpg?v=1676341873"
+                    },
+                    {
+                        "material":  "Kylie Cosmetics Matte Lip Kit",
+                        "source":  "https://kyliecosmetics.com/products/matte-lip-kit"
+                    },
+                    {
+                        "material":  "assets/76.jpg — Anastasia Beverly Hills Brow Wiz® Blonde",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/products/abh_brow_wiz_Blonde_5e2a86ce-3fdd-4a82-bf01-4350ac7170c3.jpg?v=1744915732"
+                    },
+                    {
+                        "material":  "assets/77.jpg — Anastasia Beverly Hills Brow Wiz® Taupe",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/products/abh_brow_wiz_Taupe_1e523259-d597-4b27-ba3c-13f8ed901886.jpg?v=1744915732"
+                    },
+                    {
+                        "material":  "assets/78.jpg — Anastasia Beverly Hills Brow Wiz® Caramel",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/products/abh_brow_wiz_Caramel_8f9b182a-5c67-4752-91dc-1285a75a2731.jpg?v=1744915732"
+                    },
+                    {
+                        "material":  "assets/79.jpg — Anastasia Beverly Hills Brow Wiz® Auburn",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/products/abh_brow_wiz_Auburn_3db7512d-c32c-4901-a473-200ddcf8c094.jpg?v=1744915732"
+                    },
+                    {
+                        "material":  "assets/80.jpg — Anastasia Beverly Hills Brow Wiz® Chocolate",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/products/abh_brow_wiz_Chocolate_27661130-7283-427f-8b78-532b6b52d422.jpg?v=1744915732"
+                    },
+                    {
+                        "material":  "assets/81.jpg — Anastasia Beverly Hills Brow Wiz® Soft Brown",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/products/abh_brow_wiz_Soft-Brown_6adc0de1-f55d-4d4a-adca-72760c33676e.jpg?v=1744915732"
+                    },
+                    {
+                        "material":  "assets/82.jpg — Anastasia Beverly Hills Brow Wiz® Medium Brown",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/products/abh_brow_wiz_Medium-Brown_57e4a762-ea40-4878-9bb4-eeda7a56316f.jpg?v=1744915732"
+                    },
+                    {
+                        "material":  "assets/83.jpg — Anastasia Beverly Hills Brow Wiz® Ash Brown",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/ABH_Brow-Wiz_AshBrown-Standard_FULL_01_optimized.jpg?v=1744915732"
+                    },
+                    {
+                        "material":  "assets/84.jpg — Anastasia Beverly Hills Brow Wiz® Dark Brown",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/products/abh_brow_wiz_Dark-Brown_0e14ce72-89da-4e74-a73d-3164aa70d2cf.jpg?v=1744915732"
+                    },
+                    {
+                        "material":  "assets/85.jpg — Anastasia Beverly Hills Brow Wiz® Granite",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/products/abh_brow_wiz_Granite_32fc89da-469d-465f-9394-28a89f36dc12.jpg?v=1744915732"
+                    },
+                    {
+                        "material":  "assets/86.jpg — Anastasia Beverly Hills Brow Wiz® Ebony",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/products/abh_brow_wiz_Ebony_704f7f15-ebf6-4384-bac3-1146ee153263.jpg?v=1744915732"
+                    },
+                    {
+                        "material":  "Anastasia Beverly Hills Brow Wiz®",
+                        "source":  "https://www.anastasiabeverlyhills.com/products/brow-wiz"
+                    },
+                    {
+                        "material":  "assets/87.jpg — LANEIGE Lip Sleeping Mask Gingerbread",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LSM_Gingerbread_PDPCrops_2000x2000_02_1_1.jpg?v=1791253589"
+                    },
+                    {
+                        "material":  "assets/88.jpg — LANEIGE Lip Sleeping Mask Berry (Original)",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LSM_Berry_Infographic_2000x2000Product1_1.jpg?v=1785772326"
+                    },
+                    {
+                        "material":  "assets/89.jpg — LANEIGE Lip Sleeping Mask Lemon Sorbet",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/Inline_Content_Block.jpg?v=1785509248"
+                    },
+                    {
+                        "material":  "assets/90.jpg — LANEIGE Lip Sleeping Mask Acai Mango Smoothie",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LSM_AMS_Infographic_2000x2000_Product_1_1.jpg?v=1782825855"
+                    },
+                    {
+                        "material":  "assets/91.jpg — LANEIGE Lip Sleeping Mask Strawberry Shortcake",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/strawberryshortcake_productshot_1.jpg?v=1771426377"
+                    },
+                    {
+                        "material":  "assets/92.jpg — LANEIGE Lip Sleeping Mask Pink Lemonade",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LSM_Pink_Lemonade_Infographic_2000x2000_Product_1.jpg?v=1776770198"
+                    },
+                    {
+                        "material":  "assets/93.jpg — LANEIGE Lip Sleeping Mask Matcha Bubble Tea",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LSM_Matcha.jpg?v=1771426377"
+                    },
+                    {
+                        "material":  "assets/94.jpg — LANEIGE Lip Sleeping Mask Taro Bubble Tea",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LSM_Taro.jpg?v=1761305332"
+                    },
+                    {
+                        "material":  "assets/95.jpg — LANEIGE Lip Sleeping Mask Peach Iced Tea",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/MAIN_01f7ac59-841d-40e0-82d7-c7848131ad22.jpg?v=1771426377"
+                    },
+                    {
+                        "material":  "assets/96.jpg — LANEIGE Lip Sleeping Mask Grapefruit",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LSM_Grapefruit-Thumbnail.jpg?v=1761305332"
+                    },
+                    {
+                        "material":  "assets/97.jpg — LANEIGE Lip Sleeping Mask Gummy Bear",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LSM_GummyBear_Infographic_2000x2000Product1.jpg?v=1785774420"
+                    },
+                    {
+                        "material":  "assets/98.jpg — LANEIGE Lip Sleeping Mask Vanilla",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LSM_Vanilla_Infographic_2000x2000Product1_1.jpg?v=1785772775"
+                    },
+                    {
+                        "material":  "assets/99.jpg — LANEIGE Lip Sleeping Mask Sweet Candy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LSM_SweetCandy_Infographic_2000x2000Product1_1.jpg?v=1785773855"
+                    },
+                    {
+                        "material":  "assets/100.jpg — LANEIGE Lip Sleeping Mask Pumpkin Pie",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LSMPDP_1x1_PumpkinPie.jpg?v=1771426377"
+                    },
+                    {
+                        "material":  "LANEIGE Lip Sleeping Mask",
+                        "source":  "https://us.laneige.com/products/lip-sleeping-mask"
+                    },
+                    {
+                        "material":  "assets/101.jpg — Beauty of Joseon Glow Serum : Propolis + Niacinamide ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0558/4135/7989/files/glow-serum-propolis-niacinamide-1-front.webp?v=1770278801"
+                    },
+                    {
+                        "material":  "Beauty of Joseon Glow Serum : Propolis + Niacinamide",
+                        "source":  "https://beautyofjoseon.com/products/glow-serum-propolis-niacinamide"
+                    },
+                    {
+                        "material":  "assets/102.png — rhode pocket blush piggy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-piggy.png?v=1717624055"
+                    },
+                    {
+                        "material":  "assets/103.png — rhode pocket blush sleepy girl",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-sleepygirl.png?v=1717624419"
+                    },
+                    {
+                        "material":  "assets/104.png — rhode pocket blush juice box",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-juicebox.png?v=1717624473"
+                    },
+                    {
+                        "material":  "assets/105.png — rhode pocket blush freckle",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-freckle.png?v=1717624461"
+                    },
+                    {
+                        "material":  "assets/106.png — rhode pocket blush spicy marg",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-spicymarg.png?v=1717624428"
+                    },
+                    {
+                        "material":  "assets/107.png — rhode pocket blush toasted teddy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-toastedteddy.png?v=1717624446"
+                    },
+                    {
+                        "material":  "assets/108.png — rhode pocket blush plum",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/plum-main.png?v=1741891478"
+                    },
+                    {
+                        "material":  "assets/109.png — rhode pocket blush sprinkle",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-sprinkle.png?v=1717624436"
+                    },
+                    {
+                        "material":  "assets/110.png — rhode pocket blush date cake",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/datecake-main.png?v=1741891501"
+                    },
+                    {
+                        "material":  "assets/111.png — rhode pocket blush tan line",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/tanline-main_e79dd56e-2264-4542-8247-40e659c3825b.png?v=1765924635"
+                    },
+                    {
+                        "material":  "assets/112.png — rhode pocket blush sun soak",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/sunsoak-main_638a05cf-9dec-427c-a9b8-41d045843762.png?v=1786668170"
+                    },
+                    {
+                        "material":  "assets/113.png — rhode pocket blush teacup",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/teacup-main.png?v=1771969783"
+                    },
+                    {
+                        "material":  "assets/114.png — rhode pocket blush candy apple",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/candy-apple-main.png?v=1771969796"
+                    },
+                    {
+                        "material":  "rhode pocket blush",
+                        "source":  "https://www.rhodeskin.com/products/pocket-blush-piggy"
+                    },
+                    {
+                        "material":  "rhode pocket blush",
+                        "source":  "https://www.rhodeskin.com/products/pocket-blush-sleepy-girl"
+                    },
+                    {
+                        "material":  "rhode pocket blush",
+                        "source":  "https://www.rhodeskin.com/products/pocket-blush-juice-box"
+                    },
+                    {
+                        "material":  "rhode pocket blush",
+                        "source":  "https://www.rhodeskin.com/products/pocket-blush-freckle"
+                    },
+                    {
+                        "material":  "rhode pocket blush",
+                        "source":  "https://www.rhodeskin.com/products/pocket-blush-spicy-marg"
+                    },
+                    {
+                        "material":  "rhode pocket blush",
+                        "source":  "https://www.rhodeskin.com/products/pocket-blush-toasted-teddy"
+                    },
+                    {
+                        "material":  "rhode pocket blush",
+                        "source":  "https://www.rhodeskin.com/products/pocket-blush-plum"
+                    },
+                    {
+                        "material":  "rhode pocket blush",
+                        "source":  "https://www.rhodeskin.com/products/pocket-blush-sprinkle"
+                    },
+                    {
+                        "material":  "rhode pocket blush",
+                        "source":  "https://www.rhodeskin.com/products/pocket-blush-date-cake"
+                    },
+                    {
+                        "material":  "rhode pocket blush",
+                        "source":  "https://www.rhodeskin.com/products/pocket-blush-tan-line"
+                    },
+                    {
+                        "material":  "rhode pocket blush",
+                        "source":  "https://www.rhodeskin.com/products/pocket-blush-sun-soak"
+                    },
+                    {
+                        "material":  "rhode pocket blush",
+                        "source":  "https://www.rhodeskin.com/products/pocket-blush-teacup"
+                    },
+                    {
+                        "material":  "rhode pocket blush",
+                        "source":  "https://www.rhodeskin.com/products/pocket-blush-candy-apple"
+                    },
+                    {
+                        "material":  "assets/115.jpg — Fenty Beauty Diamond Bomb All-Over Diamond Veil How Many Carats?!",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/products/FB40013_FB8003.jpg?v=1762198501"
+                    },
+                    {
+                        "material":  "assets/116.jpg — Fenty Beauty Diamond Bomb All-Over Diamond Veil Rosé Rave",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/products/FB40013_FB8031.jpg?v=1762198018"
+                    },
+                    {
+                        "material":  "assets/117.jpg — Fenty Beauty Diamond Bomb All-Over Diamond Veil Lavender Luv\u0027r",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB_FALL25_T2PRODUCT_ECOMM_LE-DIAMOND-COLLECTION_DIAMOND-BOMB_LAVENDER-LUVR_1200X1500_72DPI.jpg?v=1753918003"
+                    },
+                    {
+                        "material":  "assets/118.jpg — Fenty Beauty Diamond Bomb All-Over Diamond Veil Trophy Wife",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB_FALL25_T2PRODUCT_ECOMM_LE-DIAMOND-COLLECTION_DIAMOND-BOMB_TROPHY-WIFE_1200X1500_72DPI.jpg?v=1753223753"
+                    },
+                    {
+                        "material":  "assets/119.jpg — Fenty Beauty Diamond Bomb All-Over Diamond Veil Pink Ice",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB_FALL25_T2PRODUCT_ECOMM_LE-DIAMOND-COLLECTION_DIAMOND-BOMB_PINK-ICE_1200X1500_72DPI.jpg?v=1753918000"
+                    },
+                    {
+                        "material":  "Fenty Beauty Diamond Bomb All-Over Diamond Veil",
+                        "source":  "https://fentybeauty.com/products/diamond-bomb-all-over-diamond-veil-how-many-carats"
+                    },
+                    {
+                        "material":  "Fenty Beauty Diamond Bomb All-Over Diamond Veil",
+                        "source":  "https://fentybeauty.com/products/diamond-bomb-all-over-diamond-veil-rose-rave-1"
+                    },
+                    {
+                        "material":  "Fenty Beauty Diamond Bomb All-Over Diamond Veil",
+                        "source":  "https://fentybeauty.com/products/diamond-bomb-all-over-diamond-veil-lavender-luvr"
+                    },
+                    {
+                        "material":  "Fenty Beauty Diamond Bomb All-Over Diamond Veil",
+                        "source":  "https://fentybeauty.com/products/diamond-bomb-all-over-diamond-veil-trophy-wife"
+                    },
+                    {
+                        "material":  "Fenty Beauty Diamond Bomb All-Over Diamond Veil",
+                        "source":  "https://fentybeauty.com/products/diamond-bomb-all-over-diamond-veil-pink-ice"
+                    },
+                    {
+                        "material":  "assets/120.png — rhode peptide lip tint ribbon",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/flatlay-square.png?v=1695258922"
+                    },
+                    {
+                        "material":  "assets/121.png — rhode peptide lip tint toast",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/toast-flatlay-square.png?v=1695253887"
+                    },
+                    {
+                        "material":  "assets/122.png — rhode peptide lip tint raspberry jelly",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/flatlay-square-rasp.png?v=1695255630"
+                    },
+                    {
+                        "material":  "assets/123.png — rhode peptide lip tint espresso",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/esp-flatlay-square.png?v=1695254066"
+                    },
+                    {
+                        "material":  "assets/124.png — rhode peptide lip tint salty tan",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-saltytan-SQ.png?v=1718258327"
+                    },
+                    {
+                        "material":  "assets/125.png — rhode peptide lip tint pbj",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/PBJ-main.png?v=1741891060"
+                    },
+                    {
+                        "material":  "rhode peptide lip tint",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-tint-ribbon-unscented"
+                    },
+                    {
+                        "material":  "rhode peptide lip tint",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-tint-toast-unscented"
+                    },
+                    {
+                        "material":  "rhode peptide lip tint",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-tint-raspberry-jelly-unscented"
+                    },
+                    {
+                        "material":  "rhode peptide lip tint",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-tint-espresso-unscented"
+                    },
+                    {
+                        "material":  "rhode peptide lip tint",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-tint-salty-tan-unscented"
+                    },
+                    {
+                        "material":  "rhode peptide lip tint",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-tint-pbj-unscented"
+                    },
+                    {
+                        "material":  "assets/126.jpg — Glow Recipe Watermelon Glow Niacinamide Dew Drops ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0543/8301/files/10_21_2410_21_24_WM_DEWDROPS-_1.jpg?v=1762197997"
+                    },
+                    {
+                        "material":  "Glow Recipe Watermelon Glow Niacinamide Dew Drops",
+                        "source":  "https://www.glowrecipe.com/products/watermelon-glow-niacinamide-dew-drops"
+                    },
+                    {
+                        "material":  "assets/127.jpg — COSRX Advanced Snail 96 Mucin Power Essence ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0513/3775/6828/files/james_800x1067_1_1_4e9750cc-2cd6-4817-ace5-be2305a85806.jpg?v=1763111577"
+                    },
+                    {
+                        "material":  "COSRX Advanced Snail 96 Mucin Power Essence",
+                        "source":  "https://www.cosrx.com/products/advanced-snail-96-mucin-power-essence"
+                    },
+                    {
+                        "material":  "assets/128.jpg — Anastasia Beverly Hills Soft Glam Eyeshadow Palette ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/SoftGlamEyeshadowPaletteEYES_PaletteRule_SoftGlam-open_OPTIMIZED.jpg?v=1762270155"
+                    },
+                    {
+                        "material":  "Anastasia Beverly Hills Soft Glam Eyeshadow Palette",
+                        "source":  "https://www.anastasiabeverlyhills.com/products/soft-glam-palette"
+                    },
+                    {
+                        "material":  "assets/129.jpg — Rare Beauty Soft Pinch Tinted Lip Oil Hope",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-hope-1440x1952.jpg?v=1679094432"
+                    },
+                    {
+                        "material":  "assets/130.jpg — Rare Beauty Soft Pinch Tinted Lip Oil Happy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-happy-1440x1952.jpg?v=1679094375"
+                    },
+                    {
+                        "material":  "assets/131.jpg — Rare Beauty Soft Pinch Tinted Lip Oil Joy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-joy-1440x1952.jpg?v=1679094393"
+                    },
+                    {
+                        "material":  "assets/132.jpg — Rare Beauty Soft Pinch Tinted Lip Oil Wonder",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-wonder-1440x1952.jpg?v=1679094452"
+                    },
+                    {
+                        "material":  "assets/133.jpg — Rare Beauty Soft Pinch Tinted Lip Oil Serenity",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-serenity-1440x1952.jpg?v=1762284990"
+                    },
+                    {
+                        "material":  "assets/134.jpg — Rare Beauty Soft Pinch Tinted Lip Oil Honesty",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-honesty-1440x1952.jpg?v=1679094472"
+                    },
+                    {
+                        "material":  "assets/135.jpg — Rare Beauty Soft Pinch Tinted Lip Oil Delight",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-delight-1440x1952.jpg?v=1679094409"
+                    },
+                    {
+                        "material":  "assets/136.jpg — Rare Beauty Soft Pinch Tinted Lip Oil Affection",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-affection-1440x1952.jpg?v=1679094351"
+                    },
+                    {
+                        "material":  "Rare Beauty Soft Pinch Tinted Lip Oil",
+                        "source":  "https://www.rarebeauty.com/products/soft-pinch-tinted-lip-oil"
+                    },
+                    {
+                        "material":  "assets/137.jpg — Kylie Cosmetics Kylash Volume Mascara true brown",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJC_KVMASC_23_12ml_0.4oz_Open_HR_V2_Stylized_08e88f51-c38b-4589-9bb0-3c555de04646.jpg?v=1753211415"
+                    },
+                    {
+                        "material":  "assets/138.jpg — Kylie Cosmetics Kylash Volume Mascara black",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/v1_Kylash-_SE_-Brown_black_710f4925-6346-422e-8947-d9fce25728f1.jpg?v=1753211420"
+                    },
+                    {
+                        "material":  "Kylie Cosmetics Kylash Volume Mascara",
+                        "source":  "https://kyliecosmetics.com/products/kylash-volume-mascara"
+                    },
+                    {
+                        "material":  "assets/139.jpg — LANEIGE Lip Glowy Balm Berry (Pink tint)",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LGB_Berry_Infographic_2000x2000Product2.jpg?v=1785781511"
+                    },
+                    {
+                        "material":  "assets/140.jpg — LANEIGE Lip Glowy Balm Blueberry (Blue tint)",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LGB_Blueberry_Infographic_2000x2000Product2.jpg?v=1785782269"
+                    },
+                    {
+                        "material":  "assets/141.jpg — LANEIGE Lip Glowy Balm Mango (Yellow tint)",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LGB_Mango_Infographic_2000x2000Product2.jpg?v=1785789116"
+                    },
+                    {
+                        "material":  "assets/142.jpg — LANEIGE Lip Glowy Balm Peach Iced Tea",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LGB_PeachIcedTea_Infographic_2000x2000Product2_1.jpg?v=1785790006"
+                    },
+                    {
+                        "material":  "assets/143.jpg — LANEIGE Lip Glowy Balm Grapefruit (Coral tint)",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LGB_Grapefruit_Infographic_2000x2000Product2_1.jpg?v=1785790368"
+                    },
+                    {
+                        "material":  "assets/144.jpg — LANEIGE Lip Glowy Balm Sweet Candy (Pink tint)",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LGB_SweetCandy_Infographic_2000x2000Product2.jpg?v=1785780910"
+                    },
+                    {
+                        "material":  "assets/145.jpg — LANEIGE Lip Glowy Balm Vanilla (Beige tint)",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LGB_Vanilla_Infographic_2000x2000Product2.jpg?v=1785777144"
+                    },
+                    {
+                        "material":  "assets/146.jpg — LANEIGE Lip Glowy Balm Gummy Bear (Lavender tint)",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LGB_GummyBear_Infographic_2000x2000Product2.jpg?v=1785781212"
+                    },
+                    {
+                        "material":  "assets/147.jpg — LANEIGE Lip Glowy Balm Taro Bubble Tea",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/LGB_Taro.jpg?v=1773238978"
+                    },
+                    {
+                        "material":  "LANEIGE Lip Glowy Balm",
+                        "source":  "https://us.laneige.com/products/lip-glowy-balm"
+                    },
+                    {
+                        "material":  "assets/148.png — rhode peptide lip shape lift",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/lift-pls-main-png-sq.png?v=1736479484"
+                    },
+                    {
+                        "material":  "assets/149.png — rhode peptide lip shape press",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/PRESS-pls-main-png-sq.png?v=1736479509"
+                    },
+                    {
+                        "material":  "assets/150.png — rhode peptide lip shape bend",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/BEND-pls-main-png-sq.png?v=1736479345"
+                    },
+                    {
+                        "material":  "assets/151.png — rhode peptide lip shape lunge",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/LUNGE-pls-main-png-sq.png?v=1736479492"
+                    },
+                    {
+                        "material":  "assets/152.png — rhode peptide lip shape twist",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/TWIST-pls-main-png-sq.png?v=1736479535"
+                    },
+                    {
+                        "material":  "assets/153.png — rhode peptide lip shape balance",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/BALANCE-pls-main-png-sq.png?v=1736479336"
+                    },
+                    {
+                        "material":  "assets/154.png — rhode peptide lip shape lean",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/LEAN-pls-main-png-sq.png?v=1736479475"
+                    },
+                    {
+                        "material":  "assets/155.png — rhode peptide lip shape stretch",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/STRETCH-pls-main-png-sq.png?v=1736479527"
+                    },
+                    {
+                        "material":  "assets/156.png — rhode peptide lip shape flex",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/FLEX-pls-main-png-sq.png?v=1736479352"
+                    },
+                    {
+                        "material":  "assets/157.png — rhode peptide lip shape spin",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spin-pls-main-png-sq.png?v=1736479519"
+                    },
+                    {
+                        "material":  "assets/158.png — rhode peptide lip shape move",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/MOVE-pls-main-png-sq.png?v=1736479500"
+                    },
+                    {
+                        "material":  "assets/159.png — rhode peptide lip shape jump",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/jump-main.png?v=1780002486"
+                    },
+                    {
+                        "material":  "assets/160.png — rhode peptide lip shape squeeze",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/squeeze-main.png?v=1780002487"
+                    },
+                    {
+                        "material":  "assets/161.png — rhode peptide lip shape push",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/push-main.png?v=1780002486"
+                    },
+                    {
+                        "material":  "rhode peptide lip shape",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-shape-lift"
+                    },
+                    {
+                        "material":  "rhode peptide lip shape",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-shape-press"
+                    },
+                    {
+                        "material":  "rhode peptide lip shape",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-shape-bend"
+                    },
+                    {
+                        "material":  "rhode peptide lip shape",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-shape-lunge"
+                    },
+                    {
+                        "material":  "rhode peptide lip shape",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-shape-twist"
+                    },
+                    {
+                        "material":  "rhode peptide lip shape",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-shape-balance"
+                    },
+                    {
+                        "material":  "rhode peptide lip shape",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-shape-lean"
+                    },
+                    {
+                        "material":  "rhode peptide lip shape",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-shape-stretch"
+                    },
+                    {
+                        "material":  "rhode peptide lip shape",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-shape-flex"
+                    },
+                    {
+                        "material":  "rhode peptide lip shape",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-shape-spin"
+                    },
+                    {
+                        "material":  "rhode peptide lip shape",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-shape-move"
+                    },
+                    {
+                        "material":  "rhode peptide lip shape",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-shape-jump"
+                    },
+                    {
+                        "material":  "rhode peptide lip shape",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-shape-squeeze"
+                    },
+                    {
+                        "material":  "rhode peptide lip shape",
+                        "source":  "https://www.rhodeskin.com/products/peptide-lip-shape-push"
+                    },
+                    {
+                        "material":  "assets/162.jpg — Rare Beauty Positive Light Silky Touch Highlighter Enlighten",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/positive-light-silky-touch-highlighter-enlighten-1440x1952.jpg?v=1762283501"
+                    },
+                    {
+                        "material":  "assets/163.jpg — Rare Beauty Positive Light Silky Touch Highlighter Exhilarate",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/positive-light-silky-touch-highlighter-exhilarate-1440x1952.jpg?v=1669148726"
+                    },
+                    {
+                        "material":  "assets/164.jpg — Rare Beauty Positive Light Silky Touch Highlighter Mesmerize",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/positive-light-silky-touch-highlighter-mesmerize-1440x1952.jpg?v=1669937692"
+                    },
+                    {
+                        "material":  "assets/165.jpg — Rare Beauty Positive Light Silky Touch Highlighter Flaunt",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/positive-light-silky-touch-highlighter-flaunt-1440x1952.jpg?v=1669937801"
+                    },
+                    {
+                        "material":  "assets/166.jpg — Rare Beauty Positive Light Silky Touch Highlighter Reveal",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/positive-light-silky-touch-highlighter-reveal-1440x1952.jpg?v=1709944792"
+                    },
+                    {
+                        "material":  "assets/167.jpg — Rare Beauty Positive Light Silky Touch Highlighter Reflect",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/positive-light-silky-touch-highlighter-reflect-1440x1952.jpg?v=1709944792"
+                    },
+                    {
+                        "material":  "Rare Beauty Positive Light Silky Touch Highlighter",
+                        "source":  "https://www.rarebeauty.com/products/positive-light-silky-touch-highlighter"
+                    },
+                    {
+                        "material":  "assets/168.jpg — Anastasia Beverly Hills DIPBROW® Pomade Blonde",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/abh_dipbrow_pomade_Blonde.jpg?v=1691440416"
+                    },
+                    {
+                        "material":  "assets/169.jpg — Anastasia Beverly Hills DIPBROW® Pomade Taupe",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/abh_dipbrow_pomade_Taupe.jpg?v=1691440417"
+                    },
+                    {
+                        "material":  "assets/170.jpg — Anastasia Beverly Hills DIPBROW® Pomade Soft Brown",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/abh_dipbrow_pomade_Soft-Brown.jpg?v=1691440417"
+                    },
+                    {
+                        "material":  "assets/171.jpg — Anastasia Beverly Hills DIPBROW® Pomade Caramel",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/abh_dipbrow_pomade_Caramel.jpg?v=1691440418"
+                    },
+                    {
+                        "material":  "assets/172.jpg — Anastasia Beverly Hills DIPBROW® Pomade Auburn",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/abh_dipbrow_pomade_Auburn.jpg?v=1691440415"
+                    },
+                    {
+                        "material":  "assets/173.jpg — Anastasia Beverly Hills DIPBROW® Pomade Chocolate",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/abh_dipbrow_pomade_Chocolate.jpg?v=1691440417"
+                    },
+                    {
+                        "material":  "assets/174.jpg — Anastasia Beverly Hills DIPBROW® Pomade Medium Brown",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/abh_dipbrow_pomade_Medium-Brown.jpg?v=1691440419"
+                    },
+                    {
+                        "material":  "assets/175.jpg — Anastasia Beverly Hills DIPBROW® Pomade Ash Brown",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/abh_dipbrow_pomade_Ash-Brown.jpg?v=1762270366"
+                    },
+                    {
+                        "material":  "assets/176.jpg — Anastasia Beverly Hills DIPBROW® Pomade Dark Brown",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/abh_dipbrow_pomade_Dark-Brown.jpg?v=1691440418"
+                    },
+                    {
+                        "material":  "assets/177.jpg — Anastasia Beverly Hills DIPBROW® Pomade Ebony",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/abh_dipbrow_pomade_Ebony.jpg?v=1691440418"
+                    },
+                    {
+                        "material":  "assets/178.jpg — Anastasia Beverly Hills DIPBROW® Pomade Granite",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/abh_dipbrow_pomade_Granite.jpg?v=1691440416"
+                    },
+                    {
+                        "material":  "Anastasia Beverly Hills DIPBROW® Pomade",
+                        "source":  "https://www.anastasiabeverlyhills.com/products/dipbrow-pomade"
+                    },
+                    {
+                        "material":  "assets/179.jpg — Fenty Beauty Hella Thicc Volumizing Mascara Cuz I\u0027m Black",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/products/54548.jpg?v=1788546930"
+                    },
+                    {
+                        "material":  "assets/180.jpg — Fenty Beauty Hella Thicc Volumizing Mascara Let\u0027z Be Blunt",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB_SMR24_T2PRODUCT_ECOMM_HELLA_THICC_MASCARA_LETZ-BE-BLUNT_OPEN_1200x1500_72DPI.jpg?v=1762289924"
+                    },
+                    {
+                        "material":  "assets/181.jpg — Fenty Beauty Hella Thicc Volumizing Mascara Elec\u0027Trip Blue",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/files/FB_FALL25_T2PRODUCT_ECOMM_HELLATHICC_ELECTRIP-BLUE_1200X1500_72DPI_1.jpg?v=1758752288"
+                    },
+                    {
+                        "material":  "Fenty Beauty Hella Thicc Volumizing Mascara",
+                        "source":  "https://fentybeauty.com/products/hella-thicc-volumizing-mascara-cuz-im-black"
+                    },
+                    {
+                        "material":  "Fenty Beauty Hella Thicc Volumizing Mascara",
+                        "source":  "https://fentybeauty.com/products/hella-thicc-volumizing-mascara-letz-be-blunt"
+                    },
+                    {
+                        "material":  "Fenty Beauty Hella Thicc Volumizing Mascara",
+                        "source":  "https://fentybeauty.com/products/hella-thicc-volumizing-mascara-electrip-blue"
+                    },
+                    {
+                        "material":  "assets/182.jpg — Fenty Beauty Killawatt Freestyle Highlighter Trophy Wife",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/products/FB30002_FB3002.jpg?v=1762198599"
+                    },
+                    {
+                        "material":  "assets/183.jpg — Fenty Beauty Killawatt Freestyle Highlighter Wattabrat",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/products/FB30002_FB3039.jpg?v=1762198398"
+                    },
+                    {
+                        "material":  "assets/184.jpg — Fenty Beauty Killawatt Freestyle Highlighter Lightning Dust/Fire Crystal",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/products/FB30002_FB3005_07f1614a-8bb3-406e-88b7-5cc0f507e91f.jpg?v=1762198598"
+                    },
+                    {
+                        "material":  "assets/185.jpg — Fenty Beauty Killawatt Freestyle Highlighter Girl Next Door/Chic Phreak",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/products/FB30002_FB3004_f88ead11-6e13-4fca-a1f0-2b3983910b15.jpg?v=1762198598"
+                    },
+                    {
+                        "material":  "assets/186.jpg — Fenty Beauty Killawatt Freestyle Highlighter Mean Money/Hu$tla Baby",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/products/FB30002_FB3006_226961d2-e449-4184-a3d8-72133918edd0.jpg?v=1762198596"
+                    },
+                    {
+                        "material":  "assets/187.jpg — Fenty Beauty Killawatt Freestyle Highlighter Ginger Binge/Moscow Mule",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/products/FB30002_FB3003.jpg?v=1762198596"
+                    },
+                    {
+                        "material":  "assets/188.jpg — Fenty Beauty Killawatt Freestyle Highlighter Afternoon Snack/Mo\u0027 Hunny",
+                        "source":  "https://cdn.shopify.com/s/files/1/0341/3458/9485/products/FB30002_FB3041.jpg?v=1762198396"
+                    },
+                    {
+                        "material":  "Fenty Beauty Killawatt Freestyle Highlighter",
+                        "source":  "https://fentybeauty.com/products/killawatt-freestyle-highlighter-trophy-wife"
+                    },
+                    {
+                        "material":  "Fenty Beauty Killawatt Freestyle Highlighter",
+                        "source":  "https://fentybeauty.com/products/killawatt-freestyle-highlighter-wattabrat"
+                    },
+                    {
+                        "material":  "Fenty Beauty Killawatt Freestyle Highlighter",
+                        "source":  "https://fentybeauty.com/products/killawatt-freestyle-highlighter-lightning-dustfire-crystal"
+                    },
+                    {
+                        "material":  "Fenty Beauty Killawatt Freestyle Highlighter",
+                        "source":  "https://fentybeauty.com/products/killawatt-freestyle-highlighter-girl-next-doorchic-phreak"
+                    },
+                    {
+                        "material":  "Fenty Beauty Killawatt Freestyle Highlighter",
+                        "source":  "https://fentybeauty.com/products/killawatt-freestyle-highlighter-mean-moneyhutla-baby"
+                    },
+                    {
+                        "material":  "Fenty Beauty Killawatt Freestyle Highlighter",
+                        "source":  "https://fentybeauty.com/products/killawatt-freestyle-highlighter-ginger-bingemoscow-mule"
+                    },
+                    {
+                        "material":  "Fenty Beauty Killawatt Freestyle Highlighter",
+                        "source":  "https://fentybeauty.com/products/killawatt-freestyle-highlighter-mo-hunnyafternoon-snack"
+                    },
+                    {
+                        "material":  "assets/189.jpg — Kylie Cosmetics Lip Oil coconut",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJS_LOIL_23_Coconut_6ml.jpg?v=1724363744"
+                    },
+                    {
+                        "material":  "assets/190.jpg — Kylie Cosmetics Lip Oil crème brûlée",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJS_LOIL_24_PP_CremeBrulee_Stylized.jpg?v=1724366558"
+                    },
+                    {
+                        "material":  "assets/191.jpg — Kylie Cosmetics Lip Oil watermelon",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJS_LOILW_23_6ml.jpg?v=1724363744"
+                    },
+                    {
+                        "material":  "assets/192.jpg — Kylie Cosmetics Lip Oil strawberry",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJS_LOIL_23_Strawberry_6ml.jpg?v=1724363744"
+                    },
+                    {
+                        "material":  "assets/193.jpg — Kylie Cosmetics Lip Oil hazelnut crème",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJS_LOIL_24_PP_HazelnutCreme_Stylized.jpg?v=1724366678"
+                    },
+                    {
+                        "material":  "assets/194.jpg — Kylie Cosmetics Lip Oil chocolate cookie",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJS_LOIL_24_PP_ChocolateCookie_Stylized.jpg?v=1724366768"
+                    },
+                    {
+                        "material":  "assets/195.jpg — Kylie Cosmetics Lip Oil passion fruit",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJS_LOIL_23_Passionfruit_6ml.jpg?v=1724363744"
+                    },
+                    {
+                        "material":  "assets/196.jpg — Kylie Cosmetics Lip Oil pomegranate",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJS_LOIL_23_Pomegranate_6ml.jpg?v=1724363744"
+                    },
+                    {
+                        "material":  "Kylie Cosmetics Lip Oil",
+                        "source":  "https://kyliecosmetics.com/products/lip-oil"
+                    },
+                    {
+                        "material":  "assets/197.jpg — Kylie Cosmetics Powder Blush Stick breakfast in bed",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJC_PBS_24_Breakfast_In_Bed_Stylized.jpg?v=1713303329"
+                    },
+                    {
+                        "material":  "assets/198.jpg — Kylie Cosmetics Powder Blush Stick meet there",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJC_PBS_24_Meet_Me_There_Stylized.jpg?v=1713303332"
+                    },
+                    {
+                        "material":  "assets/199.jpg — Kylie Cosmetics Powder Blush Stick hey sugar",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJC_PBS_24_Hey_Sugar_Stylized.jpg?v=1713303329"
+                    },
+                    {
+                        "material":  "assets/200.jpg — Kylie Cosmetics Powder Blush Stick play for keeps",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJC_PBS_24_Play_For_Keeps_Stylized.jpg?v=1713303333"
+                    },
+                    {
+                        "material":  "assets/201.jpg — Kylie Cosmetics Powder Blush Stick make him blush",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJC_PBS_24_Make_Him_Blush_Stylized.jpg?v=1713303329"
+                    },
+                    {
+                        "material":  "assets/202.jpg — Kylie Cosmetics Powder Blush Stick never too much",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJC_PBS_24_Never_Too_Much_Stylized.jpg?v=1713303329"
+                    },
+                    {
+                        "material":  "Kylie Cosmetics Powder Blush Stick",
+                        "source":  "https://kyliecosmetics.com/products/powder-blush-stick"
+                    },
+                    {
+                        "material":  "assets/203.jpg — Kylie Cosmetics High Gloss always shining",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/tli4tbawu0cqowlxmd78.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/204.jpg — Kylie Cosmetics High Gloss klear",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/k0yvxgie5ugmkmuxcvxx.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/205.jpg — Kylie Cosmetics High Gloss lost angel",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/i4msple72ffzcckxdw7h.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/206.jpg — Kylie Cosmetics High Gloss oh you fancy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/kgy9s0qusfrhqagvmpqq.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/207.jpg — Kylie Cosmetics High Gloss daddys girl",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/daddysgirlhighglossmedium.jpg?v=1753896565"
+                    },
+                    {
+                        "material":  "assets/208.jpg — Kylie Cosmetics High Gloss damn gina",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/hvaul4cempnivut7jyrc.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/209.jpg — Kylie Cosmetics High Gloss diva",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/jmq8qvyty8yeel620l0z.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/210.jpg — Kylie Cosmetics High Gloss kylie",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/KJC_HG_23_LipMacro_Kylie_02_WS.jpg?v=1749505778"
+                    },
+                    {
+                        "material":  "assets/211.jpg — Kylie Cosmetics High Gloss crystal",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/r740jm6vifmhy1mxho8x.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/212.jpg — Kylie Cosmetics High Gloss dolce k",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJC_HG_23_LipMacro_DolceK_02_WS_2.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/213.jpg — Kylie Cosmetics High Gloss koko k",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/rqwtomlzfjakqloqvsum.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/215.jpg — Kylie Cosmetics High Gloss candy k",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/biqsbxx2hgpgb7licuzz.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/216.jpg — Kylie Cosmetics High Gloss snatched",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/tc3vxi5pnhr9g2skx8px.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/217.jpg — Kylie Cosmetics High Gloss posie k",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/falmk6hcgsxagchlvrno.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/218.jpg — Kylie Cosmetics High Gloss mary jo k",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJC_HG_23_LipMacro_MaryJoK_02_WS.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/219.jpg — Kylie Cosmetics High Gloss so cute",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/dkbcvuioagixqmcvjo04.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/220.jpg — Kylie Cosmetics High Gloss mauve mode",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJC_HG_23_LipMacro_MauveMode_02_WS.jpg?v=1749505778"
+                    },
+                    {
+                        "material":  "assets/221.jpg — Kylie Cosmetics High Gloss gorgeous girls",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJC_HG_23_LipMacro_GorgeousGirls_02_WS.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/222.jpg — Kylie Cosmetics High Gloss one in a billion",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/ujnnycrx38mnrmeb9cxx.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/223.jpg — Kylie Cosmetics High Gloss partner in crime",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/vgknrmlbrecll40avdbn.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/224.jpg — Kylie Cosmetics High Gloss my moon and stars",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/zlvg5rueiys1twrxcqku.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/225.jpg — Kylie Cosmetics High Gloss cupid",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/zdstcvhl8qpunc7qjavq.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/226.jpg — Kylie Cosmetics High Gloss you are the sun",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/ozp8jhgm8fvh1ghxs84n.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/227.jpg — Kylie Cosmetics High Gloss been about u",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJC_HG_23_LipMacro_BeenAboutU_02_WS.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/228.jpg — Kylie Cosmetics High Gloss yesss girl",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/ocfrln1ugsncqjxudqp9.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/229.jpg — Kylie Cosmetics High Gloss glitz",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/q4bkottus3tp5fcblbct.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/230.jpg — Kylie Cosmetics High Gloss glamour",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/v7fhbsdr27gvupumw9qi.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/231.jpg — Kylie Cosmetics High Gloss like",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/vbluasiw3mv3pndbccgw.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/232.jpg — Kylie Cosmetics High Gloss literally",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/ya4hb4kkbty1uoosfn6p.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/233.jpg — Kylie Cosmetics High Gloss sugar plum",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/x3rj6rclt7swdoh5y4or.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/234.jpg — Kylie Cosmetics High Gloss i\u0027m the catch",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/nmcxeljqduylfhcu57eo.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/235.jpg — Kylie Cosmetics High Gloss poppin",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/bfzeomatmbbwbcr71ii7.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/236.jpg — Kylie Cosmetics High Gloss story of us",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/csvqszohrwugrihvb13a.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/237.jpg — Kylie Cosmetics High Gloss 23",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/rftm2lchqtruxxzv2n1v.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "assets/238.jpg — Kylie Cosmetics High Gloss sweet",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/icz4n4niixwn3ornker4.jpg?v=1690256428"
+                    },
+                    {
+                        "material":  "Kylie Cosmetics High Gloss",
+                        "source":  "https://kyliecosmetics.com/products/high-gloss"
+                    },
+                    {
+                        "material":  "assets/239.jpg — Rare Beauty Soft Pinch Matte Bouncy Blush Hope",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-MATTE-BOUNCY-BLUSH-HOPE.jpg?v=1762301246"
+                    },
+                    {
+                        "material":  "assets/240.jpg — Rare Beauty Soft Pinch Matte Bouncy Blush Happy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-MATTE-BOUNCY-BLUSH-HAPPY.jpg?v=1742429182"
+                    },
+                    {
+                        "material":  "assets/241.jpg — Rare Beauty Soft Pinch Matte Bouncy Blush Spirited",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-MATTE-BOUNCY-BLUSH-SPIRITED.jpg?v=1768000456"
+                    },
+                    {
+                        "material":  "assets/242.jpg — Rare Beauty Soft Pinch Matte Bouncy Blush Divine",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-MATTE-BOUNCY-BLUSH-DIVINE.jpg?v=1767911200"
+                    },
+                    {
+                        "material":  "assets/243.jpg — Rare Beauty Soft Pinch Matte Bouncy Blush Worth",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-MATTE-BOUNCY-BLUSH-WORTH.jpg?v=1742429382"
+                    },
+                    {
+                        "material":  "assets/244.jpg — Rare Beauty Soft Pinch Matte Bouncy Blush Alive",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-MATTE-BOUNCY-BLUSH-ALIVE.jpg?v=1742429382"
+                    },
+                    {
+                        "material":  "assets/245.jpg — Rare Beauty Soft Pinch Matte Bouncy Blush Grateful",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-MATTE-BOUNCY-BLUSH-GRATEFUL.jpg?v=1742429382"
+                    },
+                    {
+                        "material":  "assets/246.jpg — Rare Beauty Soft Pinch Matte Bouncy Blush Thriving",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-MATTE-BOUNCY-BLUSH-THRIVING.jpg?v=1742429382"
+                    },
+                    {
+                        "material":  "assets/247.jpg — Rare Beauty Soft Pinch Matte Bouncy Blush Truth",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-MATTE-BOUNCY-BLUSH-TRUTH.jpg?v=1742429382"
+                    },
+                    {
+                        "material":  "assets/248.jpg — Rare Beauty Soft Pinch Matte Bouncy Blush Soulful",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SP-MATTE-BOUNCY-BLUSH-SOULFUL.jpg?v=1768000456"
+                    },
+                    {
+                        "material":  "Rare Beauty Soft Pinch Matte Bouncy Blush",
+                        "source":  "https://www.rarebeauty.com/products/soft-pinch-matte-bouncy-blush"
+                    },
+                    {
+                        "material":  "assets/249.jpg — Rare Beauty Soft Pinch Liquid Contour Gentle",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SOFT-PINCH-LIQUID-CONTOUR-GENTLE.jpg?v=1762300534"
+                    },
+                    {
+                        "material":  "assets/250.jpg — Rare Beauty Soft Pinch Liquid Contour Mellow",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SOFT-PINCH-LIQUID-CONTOUR-MELLOW.jpg?v=1736878195"
+                    },
+                    {
+                        "material":  "assets/251.jpg — Rare Beauty Soft Pinch Liquid Contour Solace",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SOFT-PINCH-LIQUID-CONTOUR-SOLACE.jpg?v=1737609699"
+                    },
+                    {
+                        "material":  "assets/252.jpg — Rare Beauty Soft Pinch Liquid Contour Serene",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SOFT-PINCH-LIQUID-CONTOUR-SERENE.jpg?v=1737658942"
+                    },
+                    {
+                        "material":  "assets/253.jpg — Rare Beauty Soft Pinch Liquid Contour Tranquil",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SOFT-PINCH-LIQUID-CONTOUR-TRANQUIL.jpg?v=1737658942"
+                    },
+                    {
+                        "material":  "assets/254.jpg — Rare Beauty Soft Pinch Liquid Contour Peaceful",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SOFT-PINCH-LIQUID-CONTOUR-PEACEFUL.jpg?v=1737658942"
+                    },
+                    {
+                        "material":  "assets/255.jpg — Rare Beauty Soft Pinch Liquid Contour Sublime",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SOFT-PINCH-LIQUID-CONTOUR-SUBLIME.jpg?v=1737658942"
+                    },
+                    {
+                        "material":  "Rare Beauty Soft Pinch Liquid Contour",
+                        "source":  "https://www.rarebeauty.com/products/soft-pinch-liquid-contour"
+                    },
+                    {
+                        "material":  "assets/256.jpg — Rare Beauty Positive Light Liquid Luminizer Enlighten",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-PL-LIQUID-LUMINIZER-ENLIGHTEN-1440x1952.jpg?v=1762283296"
+                    },
+                    {
+                        "material":  "assets/257.jpg — Rare Beauty Positive Light Liquid Luminizer Enchant",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-PL-LIQUID-LUMINIZER-ENCHANT-1440x1952.jpg?v=1724695557"
+                    },
+                    {
+                        "material":  "assets/258.jpg — Rare Beauty Positive Light Liquid Luminizer Exhilarate",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-PL-LIQUID-LUMINIZER-EXHILARATE-1440x1952.jpg?v=1739911666"
+                    },
+                    {
+                        "material":  "assets/259.jpg — Rare Beauty Positive Light Liquid Luminizer Outshine",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-PL-LIQUID-LUMINIZER-OUTSHINE-1440x1952.jpg?v=1724695652"
+                    },
+                    {
+                        "material":  "assets/260.jpg — Rare Beauty Positive Light Liquid Luminizer Transcend",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-PL-LIQUID-LUMINIZER-TRANSCEND-1440x1952.jpg?v=1724695697"
+                    },
+                    {
+                        "material":  "assets/261.jpg — Rare Beauty Positive Light Liquid Luminizer Mesmerize",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-PL-LIQUID-LUMINIZER-MESMERIZE-1440x1952.jpg?v=1724695607"
+                    },
+                    {
+                        "material":  "assets/262.jpg — Rare Beauty Positive Light Liquid Luminizer Flaunt",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-PL-LIQUID-LUMINIZER-FLAUNT-1440x1952.jpg?v=1724695747"
+                    },
+                    {
+                        "material":  "assets/264.jpg — Rare Beauty Positive Light Liquid Luminizer Reveal",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-PL-LIQUID-LUMINIZER-REVEAL-1440x1952.jpg?v=1739911666"
+                    },
+                    {
+                        "material":  "assets/265.jpg — Rare Beauty Positive Light Liquid Luminizer Reflect",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-PL-LIQUID-LUMINIZER-REFLECT-1440x1952.jpg?v=1724695808"
+                    },
+                    {
+                        "material":  "Rare Beauty Positive Light Liquid Luminizer",
+                        "source":  "https://www.rarebeauty.com/products/positive-light-liquid-luminizer-1"
+                    },
+                    {
+                        "material":  "assets/266.jpg — Rare Beauty Soft Pinch Luminous Powder Blush Cheer",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SOFT-PINCH-LUMINOUS-POWDER-BLUSH-CHEER.jpg?v=1762292447"
+                    },
+                    {
+                        "material":  "assets/267.jpg — Rare Beauty Soft Pinch Luminous Powder Blush Hope",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SOFT-PINCH-LUMINOUS-POWDER-BLUSH-HOPE.jpg?v=1711393177"
+                    },
+                    {
+                        "material":  "assets/268.jpg — Rare Beauty Soft Pinch Luminous Powder Blush Happy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SOFT-PINCH-LUMINOUS-POWDER-BLUSH-HAPPY.jpg?v=1711393177"
+                    },
+                    {
+                        "material":  "assets/269.jpg — Rare Beauty Soft Pinch Luminous Powder Blush Joy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SOFT-PINCH-LUMINOUS-POWDER-BLUSH-JOY.jpg?v=1711393161"
+                    },
+                    {
+                        "material":  "assets/270.jpg — Rare Beauty Soft Pinch Luminous Powder Blush Love",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SOFT-PINCH-LUMINOUS-POWDER-BLUSH-LOVE.jpg?v=1711393161"
+                    },
+                    {
+                        "material":  "assets/271.jpg — Rare Beauty Soft Pinch Luminous Powder Blush Truth",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SOFT-PINCH-LUMINOUS-POWDER-BLUSH-TRUTH.jpg?v=1711393161"
+                    },
+                    {
+                        "material":  "Rare Beauty Soft Pinch Luminous Powder Blush",
+                        "source":  "https://www.rarebeauty.com/products/soft-pinch-luminous-powder-blush"
+                    },
+                    {
+                        "material":  "assets/272.jpg — Rare Beauty Perfect Strokes Longwear Gel Eyeliner True Black",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/perfect-strokes-gel-liner-true-black-1440x1952.jpg?v=1762287309"
+                    },
+                    {
+                        "material":  "assets/273.jpg — Rare Beauty Perfect Strokes Longwear Gel Eyeliner True Brown",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/perfect-strokes-gel-liner-true-brown-1440x1952.jpg?v=1687954620"
+                    },
+                    {
+                        "material":  "assets/274.jpg — Rare Beauty Perfect Strokes Longwear Gel Eyeliner Compassion",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/perfect-strokes-gel-liner-compassion-1440x1952.jpg?v=1687954620"
+                    },
+                    {
+                        "material":  "Rare Beauty Perfect Strokes Longwear Gel Eyeliner",
+                        "source":  "https://www.rarebeauty.com/products/perfect-strokes-longwear-gel-eyeliner"
+                    },
+                    {
+                        "material":  "assets/275.jpg — Rare Beauty Perfect Strokes Matte Liquid Liner - Black ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/LIQUID_LINER-SKU-1.jpg?v=1762200389"
+                    },
+                    {
+                        "material":  "Rare Beauty Perfect Strokes Matte Liquid Liner - Black",
+                        "source":  "https://www.rarebeauty.com/products/perfect-strokes-matte-liquid-liner-black"
+                    },
+                    {
+                        "material":  "assets/276.jpg — Rare Beauty Perfect Strokes Universal Volumizing Mascara ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/Full-Size-Mascara-Open-SKU.jpg?v=1762274172"
+                    },
+                    {
+                        "material":  "Rare Beauty Perfect Strokes Universal Volumizing Mascara",
+                        "source":  "https://www.rarebeauty.com/products/perfect-strokes-universal-volumizing-mascara"
+                    },
+                    {
+                        "material":  "assets/277.jpg — Anastasia Beverly Hills Clear Brow Gel ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/ABH_2023_CBG_HERO_00_FIN_optimized_a6e3b335-c619-4cc3-b99b-87f4630b4dd9.jpg?v=1762272521"
+                    },
+                    {
+                        "material":  "Anastasia Beverly Hills Clear Brow Gel",
+                        "source":  "https://www.anastasiabeverlyhills.com/products/clear-brow-gel"
+                    },
+                    {
+                        "material":  "assets/278.jpg — Anastasia Beverly Hills Brow Freeze® ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/ABH_SP21_BROWFREEZE_STANDARD_OPEN02_FIN_optimized.jpg?v=1762270383"
+                    },
+                    {
+                        "material":  "Anastasia Beverly Hills Brow Freeze®",
+                        "source":  "https://www.anastasiabeverlyhills.com/products/brow-freeze"
+                    },
+                    {
+                        "material":  "assets/279.jpg — Anastasia Beverly Hills Soft Glam II Mini Eyeshadow Palette ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/SoftGlam2EyeshadowPaletteArtboaABH_EYE_SoftGlamII_Standard_Half-Open_FIN_optimized.jpg?v=1762270057"
+                    },
+                    {
+                        "material":  "Anastasia Beverly Hills Soft Glam II Mini Eyeshadow Palette",
+                        "source":  "https://www.anastasiabeverlyhills.com/products/soft-glam-ii-mini-eyeshadow-palette"
+                    },
+                    {
+                        "material":  "assets/280.png — Tower 28 ShineOn Lip Oil Jelly Pistachio",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/ShineOn_Pistachio.webp?v=1765910237"
+                    },
+                    {
+                        "material":  "assets/281.png — Tower 28 ShineOn Lip Oil Jelly XOXO",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/ShineOn_20XoXo_06e537fb-b732-4cb4-945f-a1f7cd3b3684.webp?v=1765910237"
+                    },
+                    {
+                        "material":  "assets/282.png — Tower 28 ShineOn Lip Oil Jelly Chill",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/Tower_2028_20Beauty_20-_20ShineOn_20Lip_20Jelly_20-_20Chill_ba8a5caf-157e-4517-88c0-33c6595d8f8d.webp?v=1765910237"
+                    },
+                    {
+                        "material":  "assets/283.png — Tower 28 ShineOn Lip Oil Jelly Magic",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/SO-Magic-ProductShot-PDP_8ad8c2a3-8321-4dec-9643-4c5e4842de5b.webp?v=1765910237"
+                    },
+                    {
+                        "material":  "assets/284.png — Tower 28 ShineOn Lip Oil Jelly Sesame",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/ShineOn_Sesame.webp?v=1765910237"
+                    },
+                    {
+                        "material":  "assets/285.png — Tower 28 ShineOn Lip Oil Jelly Fire",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/ShineOn_20Fire_91f1d7eb-2bac-469c-9413-dd2176bbebb5.webp?v=1762197925"
+                    },
+                    {
+                        "material":  "assets/286.png — Tower 28 ShineOn Lip Oil Jelly Wild",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/ShineOn_20Wild_8196fae6-6cdf-40e5-b575-530dd92bcb71.webp?v=1765910237"
+                    },
+                    {
+                        "material":  "assets/287.png — Tower 28 ShineOn Lip Oil Jelly Coconut",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/ShineOn_Coconut.webp?v=1765910237"
+                    },
+                    {
+                        "material":  "assets/288.png — Tower 28 ShineOn Lip Oil Jelly Cashew",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/ShineOn_Cashew.webp?v=1765910237"
+                    },
+                    {
+                        "material":  "assets/289.png — Tower 28 ShineOn Lip Oil Jelly Oat",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/ShineOn_Oat.webp?v=1765910237"
+                    },
+                    {
+                        "material":  "assets/290.png — Tower 28 ShineOn Lip Oil Jelly Almond",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/ShineOn_Almond.webp?v=1765910237"
+                    },
+                    {
+                        "material":  "Tower 28 ShineOn Lip Oil Jelly",
+                        "source":  "https://www.tower28beauty.com/products/shine-on-lip-gloss-jelly"
+                    },
+                    {
+                        "material":  "assets/291.png — Tower 28 BeachPlease Cream Blush Magic Hour",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/BeachPlease_20Magic_20Hour_90ccf943-90c1-4d08-b927-64bf2dae2b60.webp?v=1745444273"
+                    },
+                    {
+                        "material":  "assets/292.png — Tower 28 BeachPlease Cream Blush Finest Hour",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/FINEST_HOUR-PDP_1.webp?v=1762197923"
+                    },
+                    {
+                        "material":  "assets/293.png — Tower 28 BeachPlease Cream Blush Dream Hour",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/BeachPlease_20Dream_20Hour.webp?v=1753295514"
+                    },
+                    {
+                        "material":  "assets/294.png — Tower 28 BeachPlease Cream Blush Happy Hour",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/BeachPlease_20Happy_20Hour.webp?v=1753295647"
+                    },
+                    {
+                        "material":  "assets/295.png — Tower 28 BeachPlease Cream Blush Party Hour",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/BeachPlease_20Party_20Hour.webp?v=1753295514"
+                    },
+                    {
+                        "material":  "assets/296.png — Tower 28 BeachPlease Cream Blush Power Hour",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/BeachPlease_20Power_20Hour.webp?v=1753295647"
+                    },
+                    {
+                        "material":  "assets/297.png — Tower 28 BeachPlease Cream Blush Golden Hour",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/webp.webp?v=1753295829"
+                    },
+                    {
+                        "material":  "assets/298.png — Tower 28 BeachPlease Cream Blush Office Hours",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/BeachPlease_20Office_20Hours.webp?v=1753295647"
+                    },
+                    {
+                        "material":  "assets/299.png — Tower 28 BeachPlease Cream Blush Rush Hour",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/BeachPlease_20Rush_20Hour.webp?v=1753295647"
+                    },
+                    {
+                        "material":  "assets/300.png — Tower 28 BeachPlease Cream Blush After Hours",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/BeachPlease_20After_20Hours_1.webp?v=1753295647"
+                    },
+                    {
+                        "material":  "Tower 28 BeachPlease Cream Blush",
+                        "source":  "https://www.tower28beauty.com/products/beachplease-luminous-tinted-balm-blush"
+                    },
+                    {
+                        "material":  "assets/301.png — rhode glazing milk ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/glazing-milk-sq.png?v=1746170157"
+                    },
+                    {
+                        "material":  "rhode glazing milk",
+                        "source":  "https://www.rhodeskin.com/products/glazing-milk"
+                    },
+                    {
+                        "material":  "assets/302.png — rhode pineapple refresh ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/cleanser-main-png-2000x2000-revision.png?v=1705696348"
+                    },
+                    {
+                        "material":  "rhode pineapple refresh",
+                        "source":  "https://www.rhodeskin.com/products/pineapple-refresh-cleanser"
+                    },
+                    {
+                        "material":  "assets/303.png — rhode barrier restore cream ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/products/brc-2000x2000_1.png?v=1677822162"
+                    },
+                    {
+                        "material":  "rhode barrier restore cream",
+                        "source":  "https://www.rhodeskin.com/products/barrier-restore-cream"
+                    },
+                    {
+                        "material":  "assets/304.jpg — LANEIGE Water Sleeping Mask ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/WSM_AD_PDP_2.jpg?v=1754046790"
+                    },
+                    {
+                        "material":  "LANEIGE Water Sleeping Mask",
+                        "source":  "https://us.laneige.com/products/water-sleeping-mask"
+                    },
+                    {
+                        "material":  "assets/305.jpg — LANEIGE Cream Skin Milky Toner ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/1080x10800_Thumbnail_Product.jpg?v=1739393277"
+                    },
+                    {
+                        "material":  "LANEIGE Cream Skin Milky Toner",
+                        "source":  "https://us.laneige.com/products/cream-skin-toner-moisturizer"
+                    },
+                    {
+                        "material":  "assets/306.jpg — LANEIGE Cream Skin Milky Hydration Sheet Mask ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/creamskinmask_1x1_f5eea8af-e201-458e-929e-cdb9db2e98c5.jpg?v=1784562645"
+                    },
+                    {
+                        "material":  "LANEIGE Cream Skin Milky Hydration Sheet Mask",
+                        "source":  "https://us.laneige.com/products/cream-skin-milky-hydration-sheet-mask"
+                    },
+                    {
+                        "material":  "assets/307.jpg — COSRX Advanced Snail 92 All in One Cream ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0513/3775/6828/files/snail_cream_thumbnail.png?v=1748420673"
+                    },
+                    {
+                        "material":  "COSRX Advanced Snail 92 All in One Cream",
+                        "source":  "https://www.cosrx.com/products/advanced-snail-92-all-in-one-cream"
+                    },
+                    {
+                        "material":  "assets/308.jpg — COSRX Low pH Good Morning Gel Cleanser ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0513/3775/6828/files/low-ph-good-morning-gel-cleanser-cosrx-official-1.jpg?v=1768785801"
+                    },
+                    {
+                        "material":  "COSRX Low pH Good Morning Gel Cleanser",
+                        "source":  "https://www.cosrx.com/products/low-ph-good-morning-gel-cleanser"
+                    },
+                    {
+                        "material":  "assets/309.jpg — COSRX Acne Pimple Master Patch ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0513/3775/6828/files/acne-pimple-master-patch-cosrx-official-1.jpg?v=1724835736"
+                    },
+                    {
+                        "material":  "COSRX Acne Pimple Master Patch",
+                        "source":  "https://www.cosrx.com/products/acne-pimple-master-patch"
+                    },
+                    {
+                        "material":  "assets/310.jpg — COSRX Full Fit Propolis Synergy Toner ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0513/3775/6828/files/full-fit-propolis-synergy-toner-cosrx-official-1.jpg?v=1724835425"
+                    },
+                    {
+                        "material":  "COSRX Full Fit Propolis Synergy Toner",
+                        "source":  "https://www.cosrx.com/products/full-fit-propolis-synergy-toner"
+                    },
+                    {
+                        "material":  "assets/311.png — COSRX Advanced Snail Mucin Gel Cleanser ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0513/3775/6828/files/advanced-snail-mucin-gel-cleanser-cosrx-official-1.png?v=1724835788"
+                    },
+                    {
+                        "material":  "COSRX Advanced Snail Mucin Gel Cleanser",
+                        "source":  "https://www.cosrx.com/products/advanced-snail-mucin-gel-cleanser"
+                    },
+                    {
+                        "material":  "assets/312.jpg — Beauty of Joseon Dynasty Cream ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0558/4135/7989/files/dynasty-cream-1-front.webp?v=1770618339"
+                    },
+                    {
+                        "material":  "Beauty of Joseon Dynasty Cream",
+                        "source":  "https://beautyofjoseon.com/products/dynasty-cream"
+                    },
+                    {
+                        "material":  "assets/313.jpg — Beauty of Joseon Green Plum Refreshing Cleanser ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0558/4135/7989/files/green-plum-refreshing-cleanser-1-front.webp?v=1770618132"
+                    },
+                    {
+                        "material":  "Beauty of Joseon Green Plum Refreshing Cleanser",
+                        "source":  "https://beautyofjoseon.com/products/green-plum-refreshing-cleanser"
+                    },
+                    {
+                        "material":  "assets/314.jpg — Beauty of Joseon Ginseng Essence Water ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0558/4135/7989/files/ginseng-essence-water-1-front.webp?v=1770618733"
+                    },
+                    {
+                        "material":  "Beauty of Joseon Ginseng Essence Water",
+                        "source":  "https://beautyofjoseon.com/products/ginseng-essence-water"
+                    },
+                    {
+                        "material":  "assets/315.jpg — Beauty of Joseon Relief Sun Aqua-Fresh : Rice + B5  (SPF50+ PA++++) ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0558/4135/7989/files/relief-sunscreen-aqua-fresh-1.webp?v=1770602802"
+                    },
+                    {
+                        "material":  "Beauty of Joseon Relief Sun Aqua-Fresh : Rice + B5  (SPF50+ PA++++)",
+                        "source":  "https://beautyofjoseon.com/products/relief-sun-aqua-fresh"
+                    },
+                    {
+                        "material":  "assets/316.jpg — SKIN1004 Centella Ampoule ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0590/4538/0253/files/skin1004-ampoule-serum-centella-ampoule-1253199402.jpg?v=1786012992"
+                    },
+                    {
+                        "material":  "SKIN1004 Centella Ampoule",
+                        "source":  "https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule"
+                    },
+                    {
+                        "material":  "assets/317.png — SKIN1004 Centella Toning Toner ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0590/4538/0253/products/skin1004-toner-centella-toning-toner-38642837750006.png?v=1766754925"
+                    },
+                    {
+                        "material":  "SKIN1004 Centella Toning Toner",
+                        "source":  "https://www.skin1004.com/products/skin1004-madagascar-centella-toning-toner"
+                    },
+                    {
+                        "material":  "assets/318.png — SKIN1004 Centella Ampoule Foam ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0590/4538/0253/files/skin1004-cleanser-centella-ampoule-foam-1259546239.png?v=1790066771"
+                    },
+                    {
+                        "material":  "SKIN1004 Centella Ampoule Foam",
+                        "source":  "https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule-foam"
+                    },
+                    {
+                        "material":  "assets/319.png — SKIN1004 Centella Light Cleansing Oil ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0590/4538/0253/files/skin1004-cleanser-centella-light-cleansing-oil-1259546240.png?v=1790066830"
+                    },
+                    {
+                        "material":  "SKIN1004 Centella Light Cleansing Oil",
+                        "source":  "https://www.skin1004.com/products/skin1004-madagascar-centella-light-cleansing-oil"
+                    },
+                    {
+                        "material":  "assets/320.jpg — Glow Recipe Watermelon Glow Jelly Sheet Mask ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0543/8301/files/2823938-av-03_1920x1920_6f7c0e6c-45e1-4e68-8e5b-c88cff25ecf0.jpg?v=1762198329"
+                    },
+                    {
+                        "material":  "Glow Recipe Watermelon Glow Jelly Sheet Mask",
+                        "source":  "https://www.glowrecipe.com/products/watermelon-jelly-sheet-mask"
+                    },
+                    {
+                        "material":  "assets/321.jpg — Glow Recipe Plum Plump Hyaluronic Cream ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0543/8301/files/NEW5_14_24_PDP_CLAIM_REFRESH_PLUM_CREAM-01.jpg?v=1762198051"
+                    },
+                    {
+                        "material":  "Glow Recipe Plum Plump Hyaluronic Cream",
+                        "source":  "https://www.glowrecipe.com/products/plum-plump-hyaluronic-cream"
+                    },
+                    {
+                        "material":  "assets/322.jpg — Glow Recipe Watermelon Glow Ultra-Fine Mist ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0543/8301/files/5_14_24_PDP_CLAIM_REFRESH_WM_MIST-02_1.jpg?v=1762197937"
+                    },
+                    {
+                        "material":  "Glow Recipe Watermelon Glow Ultra-Fine Mist",
+                        "source":  "https://www.glowrecipe.com/products/glow-recipe-watermelon-glow-ultra-fine-mist"
+                    },
+                    {
+                        "material":  "assets/323.jpg — Glow Recipe Watermelon Glow Pink Juice Oil-Free Refillable Moisturizer ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0543/8301/files/PDP_IMAGES_Watermelon-Glow-Pink-Juice-Oil-Free-Refillable-Moisturizer-2.jpg?v=1770919860"
+                    },
+                    {
+                        "material":  "Glow Recipe Watermelon Glow Pink Juice Oil-Free Refillable Moisturizer",
+                        "source":  "https://www.glowrecipe.com/products/watermelon-glow-pink-juice-oil-free-refillable-moisturizer"
+                    },
+                    {
+                        "material":  "js/shop.js — учебные диалоги и задания",
+                        "source":  "Создано для урока"
+                    },
+                    {
+                        "material":  "assets/extra0.jpg — Lost Cherry ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/e769eaff-bb1d-4958-8705-56a9bde9f1f0_d496cbda-a8ab-4907-8e8f-47f42db69b82.jpg?v=1683235381"
+                    },
+                    {
+                        "material":  "Tom Ford Lost Cherry",
+                        "source":  "https://www.decantx.com/products/tom-ford-lost-cherry-eau-de-parfum-unisex"
+                    },
+                    {
+                        "material":  "assets/extra1.jpg — Angels’ Share ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/0c98b391-bf8e-46d3-88ec-134d68d04b89_40a7d976-9a96-4ff1-be5b-bc36c1d07e5e.jpg?v=1683743435"
+                    },
+                    {
+                        "material":  "Kilian Paris Angels’ Share",
+                        "source":  "https://www.decantx.com/products/by-kilian-angels-share-eau-de-parfum-unisex"
+                    },
+                    {
+                        "material":  "assets/extra2.jpg — Intense Café ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/ca64b4d3-8b9f-4030-b3cd-69038141f37d_5aeae8aa-a125-4c7c-b341-77518fd3257e.jpg?v=1683219630"
+                    },
+                    {
+                        "material":  "Montale Intense Café",
+                        "source":  "https://www.decantx.com/products/montale-intense-cafe-eau-de-parfum-unisex"
+                    },
+                    {
+                        "material":  "assets/extra3.jpg — Baccarat Rouge 540 ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/994da4c3-431f-4297-aae7-6ac1efc9bfbb_60f42704-6409-4247-a6dc-d787e9efa1a2.jpg?v=1683216558"
+                    },
+                    {
+                        "material":  "Maison Francis Kurkdjian Baccarat Rouge 540",
+                        "source":  "https://www.decantx.com/products/maison-francis-kurkdjian-baccarat-rouge-540-eau-de-parfum-unisex"
+                    },
+                    {
+                        "material":  "assets/extra4.jpg — Delina ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/38808e06-8f42-4210-9362-7a6b8023efb8_38c65d81-3a5e-46bf-be9e-988d3cca6216.jpg?v=1683225853"
+                    },
+                    {
+                        "material":  "Parfums de Marly Delina",
+                        "source":  "https://www.decantx.com/products/parfums-de-marly-delina-eau-de-parfum-for-women"
+                    },
+                    {
+                        "material":  "assets/extra5.jpg — Love, Don’t Be Shy ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/files/1289377.jpg?v=1740432572"
+                    },
+                    {
+                        "material":  "Kilian Paris Love, Don’t Be Shy",
+                        "source":  "https://www.decantx.com/products/by-kilian-love-dont-be-shy-eau-de-parfum-for-women"
+                    },
+                    {
+                        "material":  "assets/extra6.jpg — Chocolate Greedy ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/5531b3a9-1e1f-4bba-9ee2-a98ec4a6823e_0d705d7f-7bdd-4b91-a315-7808b6a6b21e.jpg?v=1683219845"
+                    },
+                    {
+                        "material":  "Montale Chocolate Greedy",
+                        "source":  "https://www.decantx.com/products/montale-chocolate-greedy-eau-de-parfum-for-unisex"
+                    },
+                    {
+                        "material":  "assets/extra7.jpg — Black Orchid ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/0f0fd74e-4ac9-44d2-97e1-667d8f7de08c_d036cbb8-38a4-4402-8cec-6e77f33a77ed.jpg?v=1683233165"
+                    },
+                    {
+                        "material":  "Tom Ford Black Orchid",
+                        "source":  "https://www.decantx.com/products/tom-ford-black-orchid-eau-de-parfum-for-women"
+                    },
+                    {
+                        "material":  "assets/extra8.jpg — Vanilla 28 ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/8fd32c35-bd90-4143-9bba-45933213d260_c3e8c32e-f75e-4427-864c-b174b603d6f2.jpg?v=1683135798"
+                    },
+                    {
+                        "material":  "KAYALI Vanilla 28",
+                        "source":  "https://www.decantx.com/products/kayali-vanilla-28-eau-de-parfum-for-women"
+                    },
+                    {
+                        "material":  "assets/extra9.jpg — Bianco Latte ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/files/1362139.jpg?v=1764878453"
+                    },
+                    {
+                        "material":  "Giardini di Toscana Bianco Latte",
+                        "source":  "https://www.decantx.com/products/giardini-di-toscana-bianco-latte-eau-de-parfum-unisex"
+                    },
+                    {
+                        "material":  "assets/extra10.jpg — Good Girl Gone Bad ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/05a9d610-fb3e-4d8f-99c7-bc02498d6d92.jpg?v=1683214836"
+                    },
+                    {
+                        "material":  "Kilian Paris Good Girl Gone Bad",
+                        "source":  "https://www.decantx.com/products/by-kilian-good-girl-gone-bad-eau-de-parfum-for-women"
+                    },
+                    {
+                        "material":  "assets/extra11.jpg — Roses Musk ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/656faf50-b73e-45aa-bd03-106d1bdb84d2_dab60562-ff6a-46d7-bc76-11de455b9c7d.jpg?v=1683222303"
+                    },
+                    {
+                        "material":  "Montale Roses Musk",
+                        "source":  "https://www.decantx.com/products/montale-roses-musk-eau-de-parfum-for-women"
+                    },
+                    {
+                        "material":  "assets/extra12.jpg — Tobacco Vanille ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/dc9e956d-c325-4e6f-9f3f-9bc21527ba57_c90ff0cf-0db1-4b91-b7c3-6620a6f92428.jpg?v=1683235865"
+                    },
+                    {
+                        "material":  "Tom Ford Tobacco Vanille",
+                        "source":  "https://www.decantx.com/products/tom-ford-tobacco-vanille-eau-de-parfum-unisex"
+                    },
+                    {
+                        "material":  "assets/extra13.jpg — Bitter Peach ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/77ee2f49-a31e-40b2-91a4-3825532d18fd_daab3115-24c1-4b08-b604-4bb2bf034a34.jpg?v=1683233119"
+                    },
+                    {
+                        "material":  "Tom Ford Bitter Peach",
+                        "source":  "https://www.decantx.com/products/tom-ford-bitter-peach-eau-de-parfum-unisex"
+                    },
+                    {
+                        "material":  "assets/extra14.jpg — Neroli Portofino ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/c6e84e44-c5fe-4b79-8888-32ccab824705_b5ecef4d-3157-4237-9b36-7c1c794b79a1.jpg?v=1683235427"
+                    },
+                    {
+                        "material":  "Tom Ford Neroli Portofino",
+                        "source":  "https://www.decantx.com/products/tom-ford-neroli-portofino-eau-de-parfum-unisex"
+                    },
+                    {
+                        "material":  "assets/extra15.jpg — Arabians Tonka ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/028d9209-4260-4e7b-94f7-124979f7caeb_c7204893-5547-4a85-ae3a-442222f8f8b7.jpg?v=1683219242"
+                    },
+                    {
+                        "material":  "Montale Arabians Tonka",
+                        "source":  "https://www.decantx.com/products/montale-arabians-tonka-eau-de-parfum-unisex"
+                    },
+                    {
+                        "material":  "assets/extra16.jpg — Sweet Vanilla ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/e26b6341-da87-42d5-bd97-9e5d401dde54_2de5a17a-bb9e-4336-912a-6c7a785ab725.jpg?v=1683222890"
+                    },
+                    {
+                        "material":  "Montale Sweet Vanilla",
+                        "source":  "https://www.decantx.com/products/montale-sweet-vanilla-eau-de-parfum-unisex"
+                    },
+                    {
+                        "material":  "assets/extra17.jpg — Santal 33 ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/9abf51c9-45b4-4bd1-9ec9-83151d7a5510.jpg?v=1683217178"
+                    },
+                    {
+                        "material":  "Le Labo Santal 33",
+                        "source":  "https://www.decantx.com/products/le-labo-santal-33-eau-de-parfum-unisex"
+                    },
+                    {
+                        "material":  "assets/extra18.jpg — Miss Dior ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/7d948c55-14e6-4a5a-93fb-e7414d5713ac.jpg?v=1688060429"
+                    },
+                    {
+                        "material":  "Dior Miss Dior",
+                        "source":  "https://www.decantx.com/products/dior-miss-dior-eau-de-parfum-for-women"
+                    },
+                    {
+                        "material":  "assets/extra19.jpg — Paradoxe ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/456febc0-d44b-41fe-824c-4ca4e114e676.jpg?v=1693245282"
+                    },
+                    {
+                        "material":  "Prada Paradoxe",
+                        "source":  "https://www.decantx.com/products/prada-paradoxe-eau-de-parfum-for-women"
+                    },
+                    {
+                        "material":  "assets/extra20.jpg — Goddess ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/files/1376821.jpg?v=1782236358"
+                    },
+                    {
+                        "material":  "Burberry Goddess",
+                        "source":  "https://www.decantx.com/products/burberry-goddess-eau-de-parfum-for-women"
+                    },
+                    {
+                        "material":  "assets/extra21.jpg — Good Girl ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/files/616666.jpg?v=1745608390"
+                    },
+                    {
+                        "material":  "Carolina Herrera Good Girl",
+                        "source":  "https://www.decantx.com/products/carolina-herrera-good-girl-eau-de-parfum-for-women"
+                    },
+                    {
+                        "material":  "assets/extra22.jpg — Erba Pura ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0288/9875/4698/products/631e2f93-7f57-43bc-90c9-a222e34f136d.jpg?v=1710424552"
+                    },
+                    {
+                        "material":  "Xerjoff Erba Pura",
+                        "source":  "https://www.decantx.com/products/xerjoff-erba-pura-eau-de-parfum-unisex"
+                    },
+                    {
+                        "material":  "assets/extra23.jpg — Selena’s Lash \u0026 Brow Duo ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SELENAS-LASH-BROW-DUO-BOX-PRODUCT.jpg?v=1776795964"
+                    },
+                    {
+                        "material":  "Rare Beauty Selena’s Lash \u0026 Brow Duo",
+                        "source":  "https://www.rarebeauty.com/products/selena-s-lash-brow-duo"
+                    },
+                    {
+                        "material":  "assets/extra24.jpg — Glass Effect Lip Liner \u0026 Gloss Duo ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-HOL25-RI-KIT-BOX-PRODUCT.jpg?v=1759445251"
+                    },
+                    {
+                        "material":  "Rare Beauty Glass Effect Lip Liner \u0026 Gloss Duo",
+                        "source":  "https://www.rarebeauty.com/products/glass-effect-lip-liner-gloss-duo"
+                    },
+                    {
+                        "material":  "assets/extra25.png — the refresh set ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/refresh-set-main.png?v=1795073237"
+                    },
+                    {
+                        "material":  "rhode the refresh set",
+                        "source":  "https://www.rhodeskin.com/products/the-refresh-set"
+                    },
+                    {
+                        "material":  "assets/extra26.jpg — Cosmic Kylie Jenner Intense \u0026 Lip Butter Gift Set ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/KJC_HOLIDAY_FY26_COSMICINTENSE_LB_CLOSED_STRAIGHT_DTC_v1_CLNT_9012d125-8a8a-4ef4-ac89-1b68592193af.jpg?v=1788973245"
+                    },
+                    {
+                        "material":  "Kylie Cosmetics Cosmic Kylie Jenner Intense \u0026 Lip Butter Gift Set",
+                        "source":  "https://kyliecosmetics.com/products/cosmic-kylie-jenner-intense-lip-butter-gift-set"
+                    },
+                    {
+                        "material":  "assets/extra27.jpg — Cosmic Kylie Jenner 2.0 50ml \u0026 Pen Spray Duo Gift Set ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/files/v1_Gift-Sets_B-M_Cosmic-2.0_1x1_18134992-5855-4274-b545-1a3c09e98e09.jpg?v=1790027416"
+                    },
+                    {
+                        "material":  "Kylie Cosmetics Cosmic Kylie Jenner 2.0 50ml \u0026 Pen Spray Duo Gift Set",
+                        "source":  "https://kyliecosmetics.com/products/cosmic-kylie-jenner-2-0-50ml-pen-spray-duo-gift-set"
+                    },
+                    {
+                        "material":  "assets/extra28.jpg — Stocking Stuffer Set ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0255/0189/2660/files/InlineContentBlock_1x1_6.jpg?v=1796176491"
+                    },
+                    {
+                        "material":  "LANEIGE Stocking Stuffer Set",
+                        "source":  "https://us.laneige.com/products/stocking-stuffer-set"
+                    },
+                    {
+                        "material":  "assets/extra29.jpg — Watermelon Glow Jelly Sheet Mask 3-Piece Set ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0543/8301/files/2823938-av-03_1920x1920_6f7c0e6c-45e1-4e68-8e5b-c88cff25ecf0.jpg?v=1762198329"
+                    },
+                    {
+                        "material":  "Glow Recipe Watermelon Glow Jelly Sheet Mask 3-Piece Set",
+                        "source":  "https://www.glowrecipe.com/products/watermelon-glow-jelly-sheet-mask-3-piece-set"
+                    },
+                    {
+                        "material":  "assets/extra30.jpg — Plum Plump Hyaluronic Duo ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0543/8301/files/PDP_IMAGES_Plum-Plump-Hyaluronic-Duo-1_1.jpg?v=1762198060"
+                    },
+                    {
+                        "material":  "Glow Recipe Plum Plump Hyaluronic Duo",
+                        "source":  "https://www.glowrecipe.com/products/plum-plump-hyaluronic-duo"
+                    },
+                    {
+                        "material":  "assets/extra31.jpg — Watermelon Glow Best-Sellers Kit ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0543/8301/files/3_9_BEAUTY_BLENDER_KIT.jpg?v=1773033137"
+                    },
+                    {
+                        "material":  "Glow Recipe Watermelon Glow Best-Sellers Kit",
+                        "source":  "https://www.glowrecipe.com/products/watermelon-glow-best-sellers-kit"
+                    },
+                    {
+                        "material":  "assets/extra32.jpg — Soft Pinch Must-Haves Set ",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/ECOMM-SOFT-PINCH-MUST-HAVES-SET.jpg?v=1784327524"
+                    },
+                    {
+                        "material":  "Rare Beauty Soft Pinch Must-Haves Set",
+                        "source":  "https://www.rarebeauty.com/products/soft-pinch-must-haves-set-1"
+                    },
+                    {
+                        "material":  "assets/extra33.png — Soft Pinch Liquid Blush Hope",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-LIQUID-BLUSH-DEWY-HOPE.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra34.png — Soft Pinch Liquid Blush Bliss",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/swatch-bliss.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra35.png — Soft Pinch Liquid Blush Adore",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-LIQUID-BLUSH-DEWY-ADORE.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra36.png — Soft Pinch Liquid Blush Happy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-LIQUID-BLUSH-DEWY-HAPPY.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra37.png — Soft Pinch Liquid Blush Worth",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-LIQUID-BLUSH-DEWY-WORTH.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra38.png — Soft Pinch Liquid Blush Virtue",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-LIQUID-BLUSH-DEWY-VIRTUE.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra39.png — Soft Pinch Liquid Blush Love",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-LIQUID-BLUSH-MATTE-LOVE.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra40.png — Soft Pinch Liquid Blush Resilience",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-LIQUID-BLUSH-DEWY-RESILIENCE.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra41.png — Soft Pinch Liquid Blush Joy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-LIQUID-BLUSH-DEWY-JOY.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra42.png — Soft Pinch Liquid Blush Grateful",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-LIQUID-BLUSH-DEWY-GRATEFUL.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra43.png — Soft Pinch Liquid Blush Lucky",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-LIQUID-BLUSH-DEWY-LUCKY.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra44.png — Soft Pinch Liquid Blush Spirited",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-LIQUID-BLUSH-DEWY-SPIRITED_d76c89eb-30ac-4e83-8f90-315f3f69dc1e.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra45.png — Soft Pinch Liquid Blush Grace",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-LIQUID-BLUSH-MATTE-GRACE.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra46.png — Soft Pinch Liquid Blush Encourage",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-LIQUID-BLUSH-DEWY-ENCOURAGE.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra47.png — Soft Pinch Liquid Blush Believe",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-LIQUID-BLUSH-DEWY-BELIEVE.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra48.png — Soft Pinch Liquid Blush Faith",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-LIQUID-BLUSH-MATTE-FAITH.png?v=1764180906"
+                    },
+                    {
+                        "material":  "assets/extra49.jpg — Matte Lip Kit bare",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte_lip_kit_bare_product_swatch_bare.jpg?v=1741809320"
+                    },
+                    {
+                        "material":  "assets/extra50.jpg — Matte Lip Kit kylie",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte_lip_kit_kylie_product_swatch.jpg?v=1741811576"
+                    },
+                    {
+                        "material":  "assets/extra51.jpg — Matte Lip Kit better not pout",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte_lip_kit_better_not_Pout_product_swatch.jpg?v=1752617400"
+                    },
+                    {
+                        "material":  "assets/extra52.jpg — Matte Lip Kit show off",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte_lip_kit_show_off_product_swatch.jpg?v=1741809787"
+                    },
+                    {
+                        "material":  "assets/extra53.jpg — Matte Lip Kit maliboo",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte_lip_kit_maliboo_product_swatch.jpg?v=1741809457"
+                    },
+                    {
+                        "material":  "assets/extra54.jpg — Matte Lip Kit dirty peach",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte_lip_kit_dirty_peach_product_swatch.jpg?v=1741811933"
+                    },
+                    {
+                        "material":  "assets/extra55.jpg — Matte Lip Kit brown sugar",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte_lip_kit_brown_sugar_product_swatch.jpg?v=1741809526"
+                    },
+                    {
+                        "material":  "assets/extra56.jpg — Matte Lip Kit Kylie Friday",
+                        "source":  "https://cdn.shopify.com/s/files/1/0662/4598/4498/products/matte_lip_kit_kylie_friday_product_swatch.jpg?v=1741811467"
+                    },
+                    {
+                        "material":  "assets/extra57.jpg — Brow Wiz® *",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/032725_Brow_Wiz_Arm_Swatch.jpg?v=1776263795"
+                    },
+                    {
+                        "material":  "assets/extra58.png — Soft Pinch Tinted Lip Oil Hope",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-hope-swatch-1440x1952.png?v=1679510828"
+                    },
+                    {
+                        "material":  "assets/extra59.png — Soft Pinch Tinted Lip Oil Happy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-happy-swatch-1440x1952.png?v=1679510828"
+                    },
+                    {
+                        "material":  "assets/extra60.png — Soft Pinch Tinted Lip Oil Joy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-joy-swatch-1440x1952.png?v=1679510828"
+                    },
+                    {
+                        "material":  "assets/extra61.png — Soft Pinch Tinted Lip Oil Wonder",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-wonder-swatch-1440x1952.png?v=1679510828"
+                    },
+                    {
+                        "material":  "assets/extra62.png — Soft Pinch Tinted Lip Oil Serenity",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-serenity-swatch-1440x1952.png?v=1679510828"
+                    },
+                    {
+                        "material":  "assets/extra63.png — Soft Pinch Tinted Lip Oil Honesty",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-honesty-swatch-1440x1952.png?v=1679510828"
+                    },
+                    {
+                        "material":  "assets/extra64.png — Soft Pinch Tinted Lip Oil Delight",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-delight-swatch-1440x1952.png?v=1679510828"
+                    },
+                    {
+                        "material":  "assets/extra65.png — Soft Pinch Tinted Lip Oil Affection",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/soft-pinch-tinted-lip-oil-affection-swatch-1440x1952.png?v=1679510828"
+                    },
+                    {
+                        "material":  "assets/extra66.png — Positive Light Silky Touch Highlighter Enlighten",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/positive-light-silky-touch-highlighter-enlighten-swatch-1440x1952.png?v=1669148726"
+                    },
+                    {
+                        "material":  "assets/extra67.png — Positive Light Silky Touch Highlighter Exhilarate",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/positive-light-silky-touch-highlighter-exhilarate-swatch1440x1952.png?v=1669148726"
+                    },
+                    {
+                        "material":  "assets/extra68.png — Positive Light Silky Touch Highlighter Mesmerize",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/positive-light-silky-touch-highlighter-mesmerize-swatch-1440x1952.png?v=1670014694"
+                    },
+                    {
+                        "material":  "assets/extra69.png — Positive Light Silky Touch Highlighter Flaunt",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/positive-light-silky-touch-highlighter-flaunt-swatch-1440x1952.png?v=1669864438"
+                    },
+                    {
+                        "material":  "assets/extra70.png — Positive Light Silky Touch Highlighter Reveal",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/swatch-positive-light-silky-touch-highlighter-reveal-1440x1952.png?v=1709944792"
+                    },
+                    {
+                        "material":  "assets/extra71.png — Positive Light Silky Touch Highlighter Reflect",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/swatch-positive-light-silky-touch-highlighter-reflect-1440x1952.png?v=1709944792"
+                    },
+                    {
+                        "material":  "assets/extra72.jpg — DIPBROW® Pomade Blonde",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/abh-dipbrow-blonde-swatch.jpg?v=1691440416"
+                    },
+                    {
+                        "material":  "assets/extra73.jpg — DIPBROW® Pomade Taupe",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/abh-dipbrow-taupe-swatch.jpg?v=1691440418"
+                    },
+                    {
+                        "material":  "assets/extra74.jpg — DIPBROW® Pomade Soft Brown",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/dipbrow-soft-brown-swatch.jpg?v=1691440420"
+                    },
+                    {
+                        "material":  "assets/extra75.jpg — DIPBROW® Pomade Caramel",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/dipbrow-caramel-swatch.jpg?v=1691440420"
+                    },
+                    {
+                        "material":  "assets/extra76.jpg — DIPBROW® Pomade Auburn",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/dipbrow-auburn-swatch.jpg?v=1691440420"
+                    },
+                    {
+                        "material":  "assets/extra77.jpg — DIPBROW® Pomade Chocolate",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/abh-dipbrow-chocolate-swatch.jpg?v=1691440416"
+                    },
+                    {
+                        "material":  "assets/extra78.jpg — DIPBROW® Pomade Medium Brown",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/dipbrow-medium-brown-swatch.jpg?v=1691440420"
+                    },
+                    {
+                        "material":  "assets/extra79.jpg — DIPBROW® Pomade Ash Brown",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/dipbrow-ash-brown-swatch.jpg?v=1691440420"
+                    },
+                    {
+                        "material":  "assets/extra80.jpg — DIPBROW® Pomade Dark Brown",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/dipbrow-dark-brown-swatch.jpg?v=1691440420"
+                    },
+                    {
+                        "material":  "assets/extra81.jpg — DIPBROW® Pomade Ebony",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/dipbrow-ebony-swatch.jpg?v=1691440420"
+                    },
+                    {
+                        "material":  "assets/extra82.jpg — DIPBROW® Pomade Granite",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/dipbrow-granite-swatch.jpg?v=1691440420"
+                    },
+                    {
+                        "material":  "assets/extra83.png — Soft Pinch Matte Bouncy Blush Hope",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-MATTE-BOUNCY-BLUSH-HOPE.png?v=1738367184"
+                    },
+                    {
+                        "material":  "assets/extra84.png — Soft Pinch Matte Bouncy Blush Happy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-MATTE-BOUNCY-BLUSH-HAPPY.png?v=1742429382"
+                    },
+                    {
+                        "material":  "assets/extra85.png — Soft Pinch Matte Bouncy Blush Spirited",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-MATTE-BOUNCY-BLUSH-SPIRITED.png?v=1768000456"
+                    },
+                    {
+                        "material":  "assets/extra86.png — Soft Pinch Matte Bouncy Blush Divine",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-MATTE-BOUNCY-BLUSH-DIVINE.png?v=1768000456"
+                    },
+                    {
+                        "material":  "assets/extra87.png — Soft Pinch Matte Bouncy Blush Worth",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-MATTE-BOUNCY-BLUSH-WORTH.png?v=1742429382"
+                    },
+                    {
+                        "material":  "assets/extra88.png — Soft Pinch Matte Bouncy Blush Alive",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-MATTE-BOUNCY-BLUSH-ALIVE.png?v=1742429382"
+                    },
+                    {
+                        "material":  "assets/extra89.png — Soft Pinch Matte Bouncy Blush Grateful",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-MATTE-BOUNCY-BLUSH-GRATEFUL.png?v=1742429382"
+                    },
+                    {
+                        "material":  "assets/extra90.png — Soft Pinch Matte Bouncy Blush Thriving",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-MATTE-BOUNCY-BLUSH-THRIVING.png?v=1742429382"
+                    },
+                    {
+                        "material":  "assets/extra91.png — Soft Pinch Matte Bouncy Blush Truth",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-MATTE-BOUNCY-BLUSH-TRUTH.png?v=1738367184"
+                    },
+                    {
+                        "material":  "assets/extra92.png — Soft Pinch Matte Bouncy Blush Soulful",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SP-MATTE-BOUNCY-BLUSH-SOULFUL.png?v=1768000456"
+                    },
+                    {
+                        "material":  "assets/extra93.png — Soft Pinch Liquid Contour Gentle",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SOFT-PINCH-LIQUID-CONTOUR-GENTLE.png?v=1736878048"
+                    },
+                    {
+                        "material":  "assets/extra94.png — Soft Pinch Liquid Contour Mellow",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SOFT-PINCH-LIQUID-CONTOUR-MELLOW.png?v=1737609699"
+                    },
+                    {
+                        "material":  "assets/extra95.png — Soft Pinch Liquid Contour Solace",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SOFT-PINCH-LIQUID-CONTOUR-SOLACE.png?v=1737658942"
+                    },
+                    {
+                        "material":  "assets/extra96.png — Soft Pinch Liquid Contour Serene",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SOFT-PINCH-LIQUID-CONTOUR-SERENE.png?v=1737658942"
+                    },
+                    {
+                        "material":  "assets/extra97.png — Soft Pinch Liquid Contour Tranquil",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SOFT-PINCH-LIQUID-CONTOUR-TRANQUIL.png?v=1737658942"
+                    },
+                    {
+                        "material":  "assets/extra98.png — Soft Pinch Liquid Contour Peaceful",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SOFT-PINCH-LIQUID-CONTOUR-PEACEFUL.png?v=1737658942"
+                    },
+                    {
+                        "material":  "assets/extra99.png — Soft Pinch Liquid Contour Sublime",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SOFT-PINCH-LIQUID-CONTOUR-SUBLIME.png?v=1737658942"
+                    },
+                    {
+                        "material":  "assets/extra100.png — Positive Light Liquid Luminizer Enlighten",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCHES-PL-LIQUID-LUMINIZER-ENLIGHTEN-1440x1952.png?v=1739911666"
+                    },
+                    {
+                        "material":  "assets/extra101.png — Positive Light Liquid Luminizer Enchant",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCHES-PL-LIQUID-LUMINIZER-ENCHANT-1440x1952.png?v=1739911666"
+                    },
+                    {
+                        "material":  "assets/extra102.png — Positive Light Liquid Luminizer Exhilarate",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCHES-PL-LIQUID-LUMINIZER-EXHILARATE-1440x1952.png?v=1739911666"
+                    },
+                    {
+                        "material":  "assets/extra103.png — Positive Light Liquid Luminizer Outshine",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCHES-PL-LIQUID-LUMINIZER-OUTSHINE-1440x1952.png?v=1739911666"
+                    },
+                    {
+                        "material":  "assets/extra104.png — Positive Light Liquid Luminizer Transcend",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCHES-PL-LIQUID-LUMINIZER-TRANSCEND-1440x1952.png?v=1739911666"
+                    },
+                    {
+                        "material":  "assets/extra105.png — Positive Light Liquid Luminizer Mesmerize",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCHES-PL-LIQUID-LUMINIZER-MESMERIZE-1440x1952.png?v=1739911666"
+                    },
+                    {
+                        "material":  "assets/extra106.png — Positive Light Liquid Luminizer Flaunt",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCHES-PL-LIQUID-LUMINIZER-FLAUNT-1440x1952.png?v=1739911666"
+                    },
+                    {
+                        "material":  "assets/extra107.png — Positive Light Liquid Luminizer Reveal",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCHES-PL-LIQUID-LUMINIZER-REVEAL-1440x1952.png?v=1739911666"
+                    },
+                    {
+                        "material":  "assets/extra108.png — Positive Light Liquid Luminizer Reflect",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCHES-PL-LIQUID-LUMINIZER-REFLECT-1440x1952.png?v=1739911666"
+                    },
+                    {
+                        "material":  "assets/extra109.png — Soft Pinch Luminous Powder Blush Cheer",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SOFT-PINCH-LUMINOUS-POWDER-BLUSH-CHEER.png?v=1711393177"
+                    },
+                    {
+                        "material":  "assets/extra110.png — Soft Pinch Luminous Powder Blush Hope",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SOFT-PINCH-LUMINOUS-POWDER-BLUSH-HOPE.png?v=1711393177"
+                    },
+                    {
+                        "material":  "assets/extra111.png — Soft Pinch Luminous Powder Blush Happy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SOFT-PINCH-LUMINOUS-POWDER-BLUSH-HAPPY.png?v=1711393161"
+                    },
+                    {
+                        "material":  "assets/extra112.png — Soft Pinch Luminous Powder Blush Joy",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SOFT-PINCH-LUMINOUS-POWDER-BLUSH-JOY.png?v=1711393161"
+                    },
+                    {
+                        "material":  "assets/extra113.png — Soft Pinch Luminous Powder Blush Love",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SOFT-PINCH-LUMINOUS-POWDER-BLUSH-LOVE.png?v=1711393161"
+                    },
+                    {
+                        "material":  "assets/extra114.png — Soft Pinch Luminous Powder Blush Truth",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/SWATCH-SOFT-PINCH-LUMINOUS-POWDER-BLUSH-TRUTH.png?v=1711393161"
+                    },
+                    {
+                        "material":  "assets/extra115.png — Perfect Strokes Longwear Gel Eyeliner True Black",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/swatch-perfect-strokes-gel-liner-true-black-1440x1952.png?v=1687990546"
+                    },
+                    {
+                        "material":  "assets/extra116.png — Perfect Strokes Longwear Gel Eyeliner True Brown",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/swatch-perfect-strokes-gel-liner-true-brown-1440x1952.png?v=1687990546"
+                    },
+                    {
+                        "material":  "assets/extra117.png — Perfect Strokes Longwear Gel Eyeliner Compassion",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/swatch-perfect-strokes-gel-liner-compassion-1440x1952.png?v=1687990546"
+                    },
+                    {
+                        "material":  "assets/extra118.jpg — Perfect Strokes Longwear Gel Eyeliner *",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/files/arm-swatches-perfect-strokes-gel-liner-1440x1952.jpg?v=1687990546"
+                    },
+                    {
+                        "material":  "assets/extra119.png — Perfect Strokes Matte Liquid Liner - Black *",
+                        "source":  "https://cdn.shopify.com/s/files/1/0314/1143/7703/products/eyeliner-swatch-black_1440x1952_14775cf1-61f5-4b6e-b874-64dc10e16517.png?v=1685667236"
+                    },
+                    {
+                        "material":  "assets/extra120.jpg — Brow Freeze® *",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/BrowFreezeABH_SP21_BROWFREEZE_STANDARD_SWATCH_FIN_optimizedv.jpg?v=1691437824"
+                    },
+                    {
+                        "material":  "assets/extra121.jpg — Soft Glam II Mini Eyeshadow Palette *",
+                        "source":  "https://cdn.shopify.com/s/files/1/0751/0219/1907/files/SoftGlam2EyeshadowPaletteABH_EYE_SoftGlamII_Standard_Swatches_FIN_optimized.jpg?v=1756409473"
+                    },
+                    {
+                        "material":  "assets/extra122.jpg — BeachPlease Cream Blush *",
+                        "source":  "https://cdn.shopify.com/s/files/1/2926/6108/files/BEACHPLEASE-ARMSWATCHES.jpg?v=1755273251"
+                    }
+                ],
+    "description":  "В магазине Glow Club собраны 93 линейки косметики, парфюмерии и подарочных наборов с фотографиями, настоящими названиями оттенков и ароматов, поиском и фильтром K-Beauty. Цены учебные. Ученица сравнивает косметику, выбирает оттенки и обсуждает покупки с продавцом на английском языке. После условной оплаты наличными или картой она получает чек, оценивает товары и выступает с устным обзором в стиле TikTok. В конце выбирает фаворита и рассказывает о своём прогрессе за курс. В карточках можно сравнить свотчи, обсудить ароматы и состав наборов, а на кассе выбрать выгодный промокод. В Review ученица может опираться на план, открыть тематический словарь и пример или выступить самостоятельно.",
+    "created_at":  "2026-12-17T05:10:31Z",
+    "changes":  [
+                    {
+                        "dt":  "2026-12-17T05:10:31Z",
+                        "description":  "Создан интерактивный магазин с кассой и устным обзором покупок."
+                    },
+                    {
+                        "dt":  "2026-12-17T05:18:29Z",
+                        "description":  "Добавлены реальные товары и фотографии, выбор оттенков и ароматов, категории, поиск, фильтры брендов и K-Beauty."
+                    },
+                    {
+                        "dt":  "2026-12-17T05:27:42Z",
+                        "description":  "Расширены карточки, добавлены свотчи, 23 аромата, 10 бьюти-наборов и три учебных промокода с пересчётом чека."
+                    },
+                    {
+                        "dt":  "2026-12-17T05:31:32Z",
+                        "description":  "В Review добавлены план из шести шагов, словарь по типу покупки с переводом по нажатию, пример отзыва и самостоятельное выступление."
+                    }
+                ],
+    "updated_at":  "2026-12-17T05:31:32Z"
+}
