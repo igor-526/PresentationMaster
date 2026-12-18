@@ -1,0 +1,334 @@
+{
+  "name": "Интернет-магазин Xiaomi 小米商城 — HSK 3 (старая шкала)",
+  "description": "Магазин Xiaomi для HSK 3. В 12 категориях 41 товар, включая настольные компьютеры и ноутбуки. Доступны 202 заказа, свободные покупки, промокоды, доставка в 15 городов, учебная оплата и словарик с поиском и озвучкой.",
+  "created_at": "2026-12-17T18:49:50Z",
+  "updated_at": "2026-12-18T18:03:30Z",
+  "changes": [
+    {
+      "dt": "2026-12-17T18:49:50Z",
+      "description": "Создан учебный магазин с тремя заказами и словариком."
+    },
+    {
+      "dt": "2026-12-17T18:56:50Z",
+      "description": "Добавлены реальные модели и фотографии, подробные характеристики, наушники и браслет, корзина на несколько товаров, доставка и учебная оплата."
+    },
+    {
+      "dt": "2026-12-17T19:06:58Z",
+      "description": "Добавлены пять флагманских моделей, пять заказов и тематические слова в начале словарика."
+    },
+    {
+      "dt": "2026-12-17T19:11:23Z",
+      "description": "Добавлены китайская подборка, семь товарных позиций, шесть покупателей и тематическая лексика. Исправлена проверка комплектов."
+    },
+    {
+      "dt": "2026-12-18T03:52:55Z",
+      "description": "Расширены ассортимент и доставка, добавлены 183 заказа в отдельном списке, поиск при вводе и подробные карточки товаров. Добавлена подсказка браузеру не переводить страницу."
+    },
+    {
+      "dt": "2026-12-18T06:17:19Z",
+      "description": "Добавлены Mi NoteBook Pro и Ultra с 8 ГБ памяти для свободных покупок. Словарь и заказы сохранены."
+    },
+    {
+      "description": "Добавлена отдельная кнопка произношения для каждой из 132 словарных статей.",
+      "dt": "2026-12-18T07:32:15Z"
+    },
+    {
+      "dt": "2026-12-18T18:03:30Z",
+      "description": "Добавлены настольные Xiaomi Mini PC двух поколений, два задания и четыре слова с озвучкой."
+    }
+  ],
+  "sources": [
+    {
+      "material": "assets/0.png",
+      "source": "https://www.mi.com/global/product/redmi-note-14-5g/"
+    },
+    {
+      "material": "redmi-note-14-5g",
+      "source": "https://www.mi.com/global/product/redmi-note-14-5g/specs/"
+    },
+    {
+      "material": "assets/1.png",
+      "source": "https://www.mi.com/global/product/redmi-note-14-pro-5g/"
+    },
+    {
+      "material": "redmi-note-14-pro-5g",
+      "source": "https://www.mi.com/global/product/redmi-note-14-pro-5g/specs/"
+    },
+    {
+      "material": "assets/2.png",
+      "source": "https://www.mi.com/global/product/redmi-pad-se/"
+    },
+    {
+      "material": "redmi-pad-se",
+      "source": "https://www.mi.com/global/product/redmi-pad-se/specs/"
+    },
+    {
+      "material": "assets/3.png",
+      "source": "https://www.mi.com/global/product/xiaomi-pad-7/"
+    },
+    {
+      "material": "xiaomi-pad-7",
+      "source": "https://www.mi.com/global/product/xiaomi-pad-7/specs/"
+    },
+    {
+      "material": "assets/4.jpg",
+      "source": "https://www.mi.com/in/product/mi-notebook-pro/"
+    },
+    {
+      "material": "mi-notebook-pro",
+      "source": "https://www.mi.com/in/product/mi-notebook-pro/specs/"
+    },
+    {
+      "material": "assets/5.jpg",
+      "source": "https://www.mi.com/in/product/mi-notebook-ultra/"
+    },
+    {
+      "material": "mi-notebook-ultra",
+      "source": "https://www.mi.com/in/product/mi-notebook-ultra/specs/"
+    },
+    {
+      "material": "assets/6.png",
+      "source": "https://www.mi.com/uk/product/xiaomi-type-c-earphones/"
+    },
+    {
+      "material": "xiaomi-type-c-earphones",
+      "source": "https://www.mi.com/uk/product/xiaomi-type-c-earphones/specs/"
+    },
+    {
+      "material": "assets/7.png",
+      "source": "https://www.mi.com/global/product/redmi-buds-6-active/"
+    },
+    {
+      "material": "redmi-buds-6-active",
+      "source": "https://www.mi.com/global/product/redmi-buds-6-active/specs/"
+    },
+    {
+      "material": "assets/8.png",
+      "source": "https://www.mi.com/global/product/xiaomi-smart-band-9/"
+    },
+    {
+      "material": "xiaomi-smart-band-9",
+      "source": "https://www.mi.com/global/product/xiaomi-smart-band-9/specs/"
+    },
+    {
+      "material": "assets/9.png",
+      "source": "https://www.mi.com/global/product/xiaomi-15-ultra/"
+    },
+    {
+      "material": "Xiaomi 15 Ultra",
+      "source": "https://www.mi.com/global/product/xiaomi-15-ultra/specs/"
+    },
+    {
+      "material": "assets/10.png",
+      "source": "https://www.mi.com/global/product/xiaomi-pad-7-pro/"
+    },
+    {
+      "material": "Xiaomi Pad 7 Pro",
+      "source": "https://www.mi.com/global/product/xiaomi-pad-7-pro/specs/"
+    },
+    {
+      "material": "assets/11.png",
+      "source": "https://static.giztop.com/catalog/product/x/i/xiaomi_book_pro_16_2022.png"
+    },
+    {
+      "material": "Xiaomi Book Pro 16 OLED",
+      "source": "https://www.ithome.com/0/627/850.htm"
+    },
+    {
+      "material": "assets/12.png",
+      "source": "https://i02.appmifile.com/240_operatorx_operatorx_opx/02/03/2025/535cc294bdd08b430b3fe9f0c52d3875.png"
+    },
+    {
+      "material": "Xiaomi Buds 5 Pro",
+      "source": "https://www.mi.com/global/product/xiaomi-buds-5-pro/specs/"
+    },
+    {
+      "material": "assets/13.png",
+      "source": "https://www.mi.com/global/product/xiaomi-smart-band-9-pro/"
+    },
+    {
+      "material": "Xiaomi Smart Band 9 Pro",
+      "source": "https://www.mi.com/global/product/xiaomi-smart-band-9-pro/specs/"
+    },
+    {
+      "material": "Активное шумоподавление",
+      "source": "https://www.mi.com/global/product/xiaomi-buds-5-pro/"
+    },
+    {
+      "material": "assets/14.jpg",
+      "source": "https://www.giztop.com/xiaomi-mix-flip-2.html"
+    },
+    {
+      "material": "assets/15.png",
+      "source": "https://www.giztop.com/xiaomi-mix-fold-4.html"
+    },
+    {
+      "material": "assets/16.png",
+      "source": "https://www.giztop.com/xiaomi-17-pro-max.html"
+    },
+    {
+      "material": "assets/17.jpg",
+      "source": "https://www.giztop.com/xiaomi-pad-7-ultra.html"
+    },
+    {
+      "material": "assets/18.jpg",
+      "source": "https://www.giztop.com/redmi-g-pro-27u-mini-led-display.html"
+    },
+    {
+      "material": "assets/19.png",
+      "source": "https://img.ithome.com/newsuploadfiles/2024/3/3b66619c-daff-46bc-8e7d-c7cf5f606bc1.png"
+    },
+    {
+      "material": "assets/19.jpg",
+      "source": "https://img.ithome.com/newsuploadfiles/2024/7/88acca55-6d61-402d-98f5-be11df00e85c.jpg"
+    },
+    {
+      "material": "Redmi G Pro 2024",
+      "source": "https://www.mi.com/redmi-books/g-pro-game/specs"
+    },
+    {
+      "material": "Xiaomi Pad 7 Ultra",
+      "source": "https://www.mi.com/prod/xiaomi-pad-7-ultra/specs"
+    },
+    {
+      "material": "assets/21.png",
+      "source": "https://www.mi.com/global/product/xiaomi-14-ultra/"
+    },
+    {
+      "material": "Характеристики xiaomi-14-ultra",
+      "source": "https://www.mi.com/global/product/xiaomi-14-ultra/specs/"
+    },
+    {
+      "material": "assets/22.png",
+      "source": "https://www.mi.com/global/product/xiaomi-pad-6/"
+    },
+    {
+      "material": "Характеристики xiaomi-pad-6",
+      "source": "https://www.mi.com/global/product/xiaomi-pad-6/specs/"
+    },
+    {
+      "material": "assets/23.png",
+      "source": "https://www.mi.com/global/product/redmi-buds-6-play/"
+    },
+    {
+      "material": "Характеристики redmi-buds-6-play",
+      "source": "https://www.mi.com/global/product/redmi-buds-6-play/specs/"
+    },
+    {
+      "material": "assets/24.png",
+      "source": "https://www.mi.com/global/product/xiaomi-smart-band-8/"
+    },
+    {
+      "material": "Характеристики xiaomi-smart-band-8",
+      "source": "https://www.mi.com/global/product/xiaomi-smart-band-8/specs/"
+    },
+    {
+      "material": "assets/25.png",
+      "source": "https://www.mi.com/global/product/xiaomi-gaming-monitor-g27i/"
+    },
+    {
+      "material": "Характеристики xiaomi-gaming-monitor-g27i",
+      "source": "https://www.mi.com/global/product/xiaomi-gaming-monitor-g27i/specs/"
+    },
+    {
+      "material": "assets/26.png",
+      "source": "https://www.mi.com/global/product/xiaomi-watch-s3/"
+    },
+    {
+      "material": "Характеристики xiaomi-watch-s3",
+      "source": "https://www.mi.com/global/product/xiaomi-watch-s3/specs/"
+    },
+    {
+      "material": "assets/27.png",
+      "source": "https://www.mi.com/global/product/xiaomi-watch-2/"
+    },
+    {
+      "material": "Характеристики xiaomi-watch-2",
+      "source": "https://www.mi.com/global/product/xiaomi-watch-2/specs/"
+    },
+    {
+      "material": "assets/28.png",
+      "source": "https://www.mi.com/global/product/xiaomi-smart-camera-c200/"
+    },
+    {
+      "material": "Характеристики xiaomi-smart-camera-c200",
+      "source": "https://www.mi.com/global/product/xiaomi-smart-camera-c200/specs/"
+    },
+    {
+      "material": "assets/29.png",
+      "source": "https://www.mi.com/global/product/xiaomi-smart-camera-c300/"
+    },
+    {
+      "material": "Характеристики xiaomi-smart-camera-c300",
+      "source": "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/"
+    },
+    {
+      "material": "assets/30.png",
+      "source": "https://www.mi.com/global/product/xiaomi-robot-vacuum-s10/"
+    },
+    {
+      "material": "Характеристики xiaomi-robot-vacuum-s10",
+      "source": "https://www.mi.com/global/product/xiaomi-robot-vacuum-s10/specs/"
+    },
+    {
+      "material": "assets/31.png",
+      "source": "https://www.mi.com/global/product/xiaomi-robot-vacuum-s20/"
+    },
+    {
+      "material": "Характеристики xiaomi-robot-vacuum-s20",
+      "source": "https://www.mi.com/global/product/xiaomi-robot-vacuum-s20/specs/"
+    },
+    {
+      "material": "assets/32.png",
+      "source": "https://www.giztop.com/xiaomi-mix-flip.html"
+    },
+    {
+      "material": "Характеристики xiaomi-mix-flip.html",
+      "source": "https://www.giztop.com/xiaomi-mix-flip.html"
+    },
+    {
+      "material": "assets/33.jpg",
+      "source": "https://www.giztop.com/redmi-g-gaming-laptop-i7-10750h-gtx1650ti-16gb-512gb.html"
+    },
+    {
+      "material": "Характеристики redmi-g-gaming-laptop-i7-10750h-gtx1650ti-16gb-512gb.html",
+      "source": "https://www.giztop.com/redmi-g-gaming-laptop-i7-10750h-gtx1650ti-16gb-512gb.html"
+    },
+    {
+      "material": "assets/34.jpg",
+      "source": "https://www.giztop.com/xiaomi-book-pro-14-2022.html"
+    },
+    {
+      "material": "Характеристики xiaomi-book-pro-14-2022.html",
+      "source": "https://www.giztop.com/xiaomi-book-pro-14-2022.html"
+    },
+    {
+      "material": "C200",
+      "source": "https://www.mi.com/global/support/faq/details/KA-86481/"
+    },
+    {
+      "material": "Mi NoteBook Pro · 8 GB",
+      "source": "https://www.mi.com/in/product/mi-notebook-pro/specs/"
+    },
+    {
+      "material": "Mi NoteBook Ultra · 8 GB",
+      "source": "https://www.mi.com/in/product/mi-notebook-ultra/specs/"
+    },
+    {
+      "material": "assets/voice/*.wav",
+      "source": "Синтез речи Microsoft Huihui, китайский язык (путунхуа)."
+    },
+    {
+      "material": "assets/39.png",
+      "source": "https://www.ithome.com/0/726/147.htm"
+    },
+    {
+      "material": "assets/40.png",
+      "source": "https://www.ithome.com/0/660/347.htm"
+    },
+    {
+      "material": "Xiaomi Mini PC 2023",
+      "source": "https://www.mi.com/computer-mini-2023?product_id=1230801113"
+    }
+  ]
+}

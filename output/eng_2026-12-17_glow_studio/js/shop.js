@@ -27,43 +27,111 @@ function refreshBag(){head();$('.budget p').innerHTML=left();$('.deal').outerHTM
 function savingsLine(){return !code?'':`<p>Subtotal £${subtotal()}</p><b>${code} · ${saving()?'−£'+saving():'No eligible items'}</b>`}
 function detailsFor(p){
 let o=p.options[p.s],set=p.cat==='Beauty Sets',perf=p.cat==='Fragrance'
-let prompt=set?'Who would you give this set to? Which item would they use first?':perf?'Is it sweet, fresh or warm? When would you wear it?':p.kind==='Shade'?'Which shade would you wear to a party? Why?':'Would you buy this? Why or why not?'
-return `<div class="info"><small>${set?'What’s inside':perf?'Scent profile':'Tester notes'}</small><p>${p.feel}</p>
+let prompt=p.group==='Powders'?'Would you use a puff or a brush? What finish do you want?':p.group==='Setting sprays'?'Would you choose a matte or a dewy finish? Why?':p.cat==='Skincare'?'What are you looking for? Tell the assistant your skin type and the kind of product you need.':set?'Who would you give this set to? Which item would they use first?':perf?'Is it sweet, fresh or warm? When would you wear it?':p.kind==='Shade'?'Which shade would you wear to a party? Why?':'Would you buy this? Why or why not?'
+return `<div class="info"><small>${set?'What’s inside':perf?'Scent profile':'Tester notes'}</small><p>${p.feel}</p>${p.tags&&p.tags!=="-"?`<p><b>Skin type</b> · ${p.tags==="*"?"All skin types":[...p.tags].map(t=>profiles[t]).join(", ")}</p>`:""}
 ${o.swatch?'<b>Swatch · '+o.label+'</b><img class="swatch" src="'+o.swatch+'" alt="'+o.label+' swatch">':''}
 ${p.chart?'<details open><summary>Swatches</summary><img class="chart" src="'+p.chart+'" alt="Shade comparison"></details>':''}
-${p.kind?'<div class="samples">'+p.options.map((v,j)=>`<button title="${v.label}" class="${j===p.s?'picked':''}" onclick="choose(${p.i},${j})"><img src="${v.swatch||v.img}" alt="${v.label}"></button>`).join('')+'</div>':''}
+${p.kind?'<div class="samples">'+visibleOptions(p).map(({j,...v})=>`<button title="${v.label}" class="${j===p.s?'picked':''}" onclick="choose(${p.i},${j})"><img src="${v.swatch||v.img}" alt="${v.label}"></button>`).join('')+'</div>':''}
 <p>${prompt}</p></div>`
 }
+products.push(...arrivals)
+for(const p of products)if(p.cat==='Skincare'&&/mask/i.test(p.type))p.cat='Masks'
+let section='',skin='',luxury=false
+const profiles={n:'Normal',d:'Dry',o:'Oily',c:'Combination',s:'Sensitive',a:'Acne-prone'}
+const departments={
+Eyes:{'Eyeliners':/liner/i,'Eye pencils':/pencil|crayon/i,'Eyeshadows':/shadow|eye tint/i,'Mascaras':/mascara/i,'Lash primers':/primer/i},
+Skincare:{'Makeup removers':/micellar|cleansing (milk|oil|balm)|makeup remover|make-up remover|light cleansing oil/i,'Cleansers':/cleanser|cleansing foam|pineapple refresh/i,'Eye care':/eye cream|eye serum/i,'Spot care':/spot|patch/i,'Sun care':/sunscreen|relief sun/i,'Toners & mists':/toner|mist/i,'Moisturisers':/moisturi|face cream|barrier restore/i,'Serums & oils':/serum|essence|ampoule|oil|glazing milk/i},
+Body:{'Creams & butters':/body cream|body butter/i,'Lotions & milks':/body lotion|body milk|body fluid/i,'Deodorants':/deodorant/i,'Shower & scrubs':/wash|shower|scrub/i,'Oils & serums':/oil|serum/i,'Hand care':/hand cream/i},
+Face:{'Blushes':/blush/i,'Highlighters':/highlighter|luminizer/i,'Bronzers & contour':/bronzer|contour/i,'Concealers':/concealer/i,'Powders':/powder/i,'Primers':/primer/i,'Palettes':/palette/i},
+Lips:{'Lip liners':/pencil|liner|lip shape/i,'Lipsticks':/lipstick|lip kit/i,'Lip oils':/lip oil/i,'Glosses':/gloss|glaze/i,'Tints':/tint|stain/i,'Balms & masks':/balm|mask|treatment/i},
+Foundation:{'Cushions':/cushion/i,'Compacts':/compact/i,'Skin tints':/skin tint/i,'Liquid foundations':/foundation/i},
+Brows:{'Pencils':/pencil/i,'Gels & waxes':/gel|wax/i,'Pomades':/pomade/i},
+Fragrance:{'Body mists':/mist|spray/i,'Perfumes':/parfum|toilette/i},
+Masks:{'Eye masks':/eye mask/i,'Overnight masks':/overnight|sleeping/i,'Gel masks':/gel|jelly/i,'Sheet masks':/sheet/i},
+'Beauty Sets':{'Makeup':/lash|lip liner|soft pinch|red lip/i,'Fragrance':/cosmic/i,'Skincare & travel':/./}
+}
+const premium=new Set(['Chanel','Dior','Guerlain','Lancôme','Yves Saint Laurent','Giorgio Armani','Tom Ford','La Sultane de Saba','Ligne St Barth','La Mer','Shiseido','Estée Lauder','Clarins','Kilian Paris','Montale','Maison Francis Kurkdjian','Parfums de Marly','Le Labo','Burberry','Prada','Xerjoff','Carolina Herrera','Giardini di Toscana'])
+const notes={
+'Eyeshadows':'colour for the lids • compare the finish','Eyeliners':'define the lash line','Eye pencils':'a pencil tip for precise lines','Mascaras':'compare length, curl and volume','Lash primers':'a base for mascara','Lipsticks':'compare colour and comfort','Blushes':'a pop of colour on the cheeks','Makeup removers':'removes makeup • compare the texture','Cleansers':'a fresh start to a routine','Eye care':'care for the eye area','Spot care':'targeted care','Toners & mists':'a light layer after cleansing','Moisturisers':'compare how quickly it sinks in','Serums & oils':'compare the texture and finish','Creams & butters':'a rich texture for the body','Lotions & milks':'a spreadable texture','Shower & scrubs':'for your shower routine','Hand care':'for hands on the go','Oils & serums':'a soft sheen on the skin','Cushions':'a compact for touch-ups','Liquid foundations':'compare coverage and finish','Skin tints':'a light wash of colour','Body mists':'a light fragrance spray','Deodorants':'compare the scent and finish',
+'Chance Eau Tendre':'grapefruit, quince and soft flowers','Coco Mademoiselle':'orange, rose and patchouli','N°5':'a classic floral scent','La Vie Est Belle':'iris and sweet praline','Libre':'lavender and orange blossom','Black Opium Le Parfum':'coffee and vanilla','Sì Passione':'pear and rose','My Way':'orange blossom and tuberose','Bom Dia Bright Jet Set':'body cream, shower gel and fragrance mist','Beija Flor Jet Set':'body cream, body wash and fragrance mist','Red Lip Collector’s Gift Set':'a selection of red lip colours'}
+for(const p of care){if(p.name==='Total Cleansing Oil')p.tags='*';if(p.name==='Galatée Confort')p.tags='ds';if(p.name==='Bi-Facil')p.tags='s';p.cat='Skincare';p.kind=''}
+const forms={S:'Setting spray',PS:'Pressed setting powder',LS:'Loose setting powder',PF:'Pressed finishing powder',L:'Loose powder',P:'Pressed powder'}
+for(const p of finishing)Object.assign(p,{cat:'Face',type:forms[p.form],kind:p.form==='S'?'':'Shade'})
+products.push(...collection,...care,...finishing)
+for(const p of products){
+const label=p.type+' '+p.name
+p.group=Object.keys(departments[p.cat]||{}).find(g=>departments[p.cat][g].test(label))||'Other'
+if(p.cat==='Eyes'&&/pencil|crayon/i.test(label))p.group='Eye pencils'
+if(p.cat==='Skincare'&&/cleansing oil|cleansing balm|cleansing milk|micellar/i.test(label))p.group='Makeup removers'
+if(p.cat==='Skincare'&&p.brand==='SKIN1004'){
+if(/light cleansing oil/i.test(p.name))p.tags='ndc'
+if(/centella ampoule foam|centella toning toner/i.test(p.name))p.tags='ns'
+if(p.name==='Centella Ampoule')p.tags='*'
+}
+if(/Low pH Good Morning Gel Cleanser|Advanced Snail 92 All in One Cream/i.test(p.name))p.tags='*'
+if(p.name==='Hydrium Triple Hyaluronic Moisturizing Cleanser')p.tags='-'
+if(p.name==='Acne Pimple Master Patch')p.tags='a'
+if(p.form)p.group=p.form==='S'?'Setting sprays':'Powders'
+if(p.name==='Rio Deo')p.group='Deodorants'
+if(!p.feel)p.feel=notes[p.name]||notes[p.group]||'Compare the packaging and price.'
+}
+const inSkin=(p,k)=>!k||p.tags?.includes(k)||(p.tags==='*'&&'ndoc'.includes(k))
+const powderFilters=['Pressed powders','Loose powders','Setting powders','Finishing powders','Pink powders']
+function inSection(p,g){
+if(!g||p.group===g)return true
+if(p.group!=='Powders')return false
+if(g==='Pink powders')return p.options.some(o=>/pink/i.test(o.label))
+return powderFilters.includes(g)&&p.type.toLowerCase().includes(g.split(' ')[0].toLowerCase())
+}
+function visibleOptions(p){
+return p.options.map((o,j)=>({...o,j})).filter(o=>section!=='Pink powders'||/pink/i.test(o.label))
+}
+function categories(pool){
+const div=$('#shelves')
+if(filter==='All'){div.innerHTML='';return}
+const categories=[...new Set(products.filter(p=>p.cat===filter).map(p=>p.group))]
+const chip=(label,value,key,count)=>`<button class="${(key==='skin'?skin:section)===value?'dark':''}" onclick="${key}='${value}';display()">${label} <span>${count}</span></button>`
+let row='<div class="shelf"><b>Shop by type</b>'+['',...categories].map(g=>chip(g||'All',g,'section',pool.filter(p=>(!g||p.group===g)&&inSkin(p,skin)).length)).join('')+'</div>'
+if(filter==='Face')row+='<div class="shelf"><b>Powder edit</b>'+powderFilters.map(g=>chip(g,g,'section',pool.filter(p=>inSection(p,g)).length)).join('')+'</div>'
+if(filter==='Skincare')row+='<div class="shelf"><b>Skin type</b>'+['',...Object.keys(profiles)].map(k=>chip(profiles[k]||'All skin types',k,'skin',pool.filter(p=>(!section||p.group===section)&&inSkin(p,k)).length)).join('')+'</div>'
+div.innerHTML=row
+}
+const highlights=['Les Beiges Healthy Glow Natural Eyeshadow','Diorshow 5 Couleurs','Météorites Pearls','Brazilian Bum Bum Cream','Lash Idôle','Libre','Eye Tint','Shea Butter','Moisturizing Body Lotion','Soft Pinch Liquid Blush','Little Angel Cream Blush','peptide lip treatment']
+function priority(p){if(filter==='Face'&&p.form)return -1000+p.i;const n=highlights.indexOf(p.name);return n<0?100+(p.i%23):n}
+
 products.forEach((p,i)=>Object.assign(p,{i,s:0}))
 const $=q=>document.querySelector(q),main=$('main'),dlg=$('dialog')
-let cart=[],limit=50,filter='All',stage=0,pos=0,method='',timer,seconds=0,brand='',query='',korean=false
+let cart=[],limit=50,filter='All',stage=0,pos=0,method='',timer,seconds=0,brand='',query='',korean=false,chinese=false
 const total=()=>subtotal()-saving(),shade=p=>p.options[p.s].label
-const art=p=>`<img src="${p.options[p.s].img}" alt="${p.brand} ${p.name} ${shade(p)}">`
+const art=p=>`<img loading="lazy" src="${p.options[p.s].img}" alt="${p.brand} ${p.name} ${shade(p)}">`
 function head(){
 $('nav').innerHTML=['Shop','Checkout','Review'].map((x,i)=>i===stage?'<b>0'+(i+1)+' '+x+'</b>':x).join('　/　')
 $('#bag').textContent=stage===2?'Receipt · £'+total():'Bag ('+cart.length+') · £'+total()
 }
 function shop(){
 stage=0;head()
-main.innerHTML=`<section class="hero row"><div><small>GoGetter 3　 /　 Final lesson　 •　 Practice prices</small><h1>Build your beauty haul</h1><p>Compare two products. Which one is worth the money?</p></div><div class="budget"><small>My budget</small><br><select aria-label="Budget" onchange="limit=+this.value;shop()">${[30,50,75,100,150,200,300,500,0].map(x=>`<option value="${x}" ${x===limit?'selected':''}>${x?'£'+x:'Unlimited'}</option>`).join('')}</select><p>${left()}</p></div></section><div class="tabs">${['All','Lips','Face','Eyes','Brows','Skincare','Fragrance','Beauty Sets'].map(x=>`<button class="${x===filter?'dark':''}" onclick="filter='${x}';shop()">${x}</button>`).join('')}<button class="${korean?'pink':''}" onclick="korean=!korean;shop()">K-Beauty ${korean?'✓':''}</button><button onclick="talk()">✧ Shop dialogue</button></div><div class="row tools"><input type="search" placeholder="Search by product, brand or shade" oninput="query=this.value;display()"><select aria-label="Brand" onchange="brand=this.value;display()"><option value="">All brands</option>${[...new Set(products.map(p=>p.brand))].sort((a,b)=>a.localeCompare(b)).map(b=>`<option ${brand===b?'selected':''}>${b}</option>`).join('')}</select>${promoButton()}<b id="count"></b><button onclick="brand=query='';filter='All';korean=false;shop()">Clear filters</button></div><div class="grid"></div>`
+main.innerHTML=`<section class="hero row"><div><small>Beauty English　 /　 Shopping　 •　 Practice prices</small><h1>Build your beauty haul</h1><p>Compare two products. Which one is worth the money?</p></div><div class="budget"><small>My budget</small><br><select aria-label="Budget" onchange="limit=+this.value;shop()">${[30,50,75,100,150,200,300,500,0].map(x=>`<option value="${x}" ${x===limit?'selected':''}>${x?'£'+x:'Unlimited'}</option>`).join('')}</select><p>${left()}</p></div></section><div class="tabs">${['All','Lips','Face','Foundation','Eyes','Brows','Skincare','Masks','Body','Fragrance','Beauty Sets'].map(x=>`<button class="${x===filter?'dark':''}" onclick="filter='${x}';section=skin='';shop()">${x}</button>`).join('')}</div><div id="shelves"></div><div class="regions"><button class="${korean?'pink':''}" onclick="korean=!korean;luxury=chinese=false;shop()">K-Beauty ${korean?'✓':''}</button><button class="${chinese?'pink':'outline'}" onclick="chinese=!chinese;luxury=korean=false;shop()">C-Beauty ${chinese?'✓':''}</button><button class="${luxury?'dark':'outline'}" onclick="luxury=!luxury;korean=chinese=false;shop()">Luxury ${luxury?'✓':''}</button><button class="outline" onclick="wordBank()">Beauty English</button><button onclick="talk()">✧ Shop dialogue</button></div><div class="row tools"><input type="search" placeholder="Search by product, brand or shade" oninput="query=this.value;display()"><select aria-label="Brand" onchange="brand=this.value;display()"><option value="">All brands</option>${[...new Set(products.map(p=>p.brand))].sort((a,b)=>a.localeCompare(b)).map(b=>`<option ${brand===b?'selected':''}>${b}</option>`).join('')}</select>${promoButton()}<b id="count"></b><button onclick="section=skin=brand=query='';filter='All';luxury=korean=chinese=false;shop()">Clear filters</button></div><div class="grid"></div>`
 $('input').value=query;display()
 }
-const clean=x=>x.toLowerCase().replace(/['’®]/g,'')
+const clean=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’®]/g,'')
 function display(){
 const words=clean(query.trim()).split(/\s+/)
-const matches=products.filter(p=>{
-if((filter!=='All'&&p.cat!==filter)||(brand&&p.brand!==brand)||(korean&&!p.k))return false
-let common=clean([p.brand,p.name,p.type,p.cat,p.feel,p.type==="Eau de parfum"?"perfume":""].join(' '))
+const pool=products.filter(p=>{
+if((filter!=='All'&&p.cat!==filter)||(brand&&p.brand!==brand)||(luxury&&!premium.has(p.brand))||(korean&&!p.k)||(chinese&&!p.china))return false
+let common=clean([p.brand,p.name,p.type,p.cat,p.feel,p.group,p.brand==="Yves Saint Laurent"?"YSL":"",p.group==="Perfumes"?"perfume":""].join(' '))
 let idx=p.options.findIndex(o=>words.every(w=>(common+' '+clean(o.label)).includes(w)))
 if(idx>=0&&!words.every(w=>common.includes(w))&&!words.every(w=>(common+' '+clean(shade(p))).includes(w)))p.s=idx
 return idx>=0})
+categories(pool)
+const matches=pool.filter(p=>inSection(p,section)&&inSkin(p,skin))
+if(section==='Pink powders')for(const p of matches)if(!/pink/i.test(shade(p)))p.s=visibleOptions(p)[0].j
 $('#count').textContent=matches.length+' / '+products.length
-$('.grid').innerHTML=matches.map(card).join('')||'<p>No matches. Try clearing the filters.</p>'
+$('.grid').innerHTML=matches.sort((a,b)=>priority(a)-priority(b)).map(card).join('')||'<p>No matches. Choose another type or clear the filters.</p>'
 }
 function left(){return !limit?'£'+total()+' spent':limit>=total()?'£'+(limit-total())+' left':'<b class="warn">£'+(total()-limit)+' over budget</b>'}
 function card(p){
 let i=p.i,added=cart.some(x=>x.i===i&&x.s===p.s)
-return `<section id="p${i}"><button class="photo" onclick="preview(${i})">${art(p)}</button><div class="row title"><small>${p.brand}</small><span>£${p.price}</span></div><b class="name">${p.name}</b><div class="sub">${p.type} ${p.kind?' · '+p.options.length+' '+p.kind.toLowerCase()+'s':''}</div>${p.kind?`<select aria-label="${p.kind}" onchange="choose(${i},this.selectedIndex)">${p.options.map((o,j)=>`<option ${p.s===j?'selected':''}>${o.label}</option>`).join('')}</select>`:'<p class="feel">'+p.feel+'</p>'}<footer><button onclick="preview(${i})">${p.chart||p.options[p.s].swatch?"Swatches":"View"}</button><button class="${added?'pink':'dark'}" onclick="${added?'checkout()':'add('+i+')'}">${added?'In bag ✓':'+ Add to bag'}</button></footer></section>`
+return `<section id="p${i}"><button class="photo" onclick="preview(${i})">${art(p)}</button><div class="row title"><small>${p.brand}</small><span>£${p.price}</span></div><b class="name">${p.name}</b><div class="sub">${p.type} ${p.kind?' · '+visibleOptions(p).length+' '+p.kind.toLowerCase()+(visibleOptions(p).length>1?"s":""):''}</div>${p.kind?`<select aria-label="${p.kind}" onchange="choose(${i},Number(this.value))">${visibleOptions(p).map(({j,...o})=>`<option value="${j}" ${p.s===j?'selected':''}>${o.label}</option>`).join('')}</select>`:'<p class="feel">'+p.feel+'</p>'}<footer><button onclick="preview(${i})">${p.chart||p.options[p.s].swatch?"Swatches":"View"}</button><button class="${added?'pink':'dark'}" onclick="${added?'checkout()':'add('+i+')'}">${added?'In bag ✓':'+ Add to bag'}</button></footer></section>`
 }
 function choose(i,j){products[i].s=j;$('#p'+i).outerHTML=card(products[i]);if(dlg.open)preview(i)}
 function add(i){cart.push({...products[i]});dlg.close();refreshBag();choose(i,products[i].s)}
@@ -88,6 +156,7 @@ function pause(){clearInterval(timer);timer=null}
 function watch(){if(timer)pause();else timer=setInterval(()=>{seconds++;tick()},1000);review()}
 let helpMode=0
 function language(p){
+const specific=specificLanguage(p);if(specific)return specific
 const groups={
 Lips:['How does it feel on your lips?','It feels … on my lips. After a drink, …','glossy — глянцевый|sticky — липкий|smooth — гладкий|sheer — полупрозрачный|comes off easily — легко стирается','It feels smooth on my lips, but I have to put it on again after a drink.'],
 Face:['How does it look in daylight?','In daylight, it looks … I only need …','easy to blend — легко растушевать|a soft glow — лёгкое сияние|too bright — слишком яркий|a little goes a long way — хватает капельки|patchy — ложится пятнами','I only need a tiny bit. It’s easy to blend, but it looks brighter in daylight than I expected.'],
@@ -115,7 +184,7 @@ const rows=[
 ['Rate it','I’d give it '+(p.rating||'…')+' out of five because …','I’d recommend it to someone who … / I wouldn’t buy it again because …']]
 return `<aside class="coach"><small>Creator challenge · 60 seconds</small><h2>My honest review</h2><div class="modes">${['Plan','Words','Example','Solo'].map((s,i)=>`<button class="${i===helpMode?'dark':'outline'}" onclick="helpMode=${i};review()">${s}</button>`).join('')}</div>${[
 '<p>Imagine you’ve tried it. Tap a step for another idea.</p>'+rows.map(([title,line,extra],i)=>`<details><summary><b>${i+1} · ${title}</b><span>${line}</span></summary><p>${extra}</p></details>`).join(''),
-'<h3>'+question+'</h3>'+words.split('|').map(w=>`<details><summary>${w.split(' — ')[0]}</summary>${w.split(' — ')[1]}</details>`).join('')+'<p>Tap a word for the Russian meaning.</p><h3>Sound like a creator</h3><p>Honestly, … • Here’s the thing … • Guess what? • The only problem is … • So, would I buy it again?</p><p><b>Compare</b>　much better than … • not as … as … • a bit more expensive than …</p>',
+'<button class="pink wide" onclick="wordBank(bestTopic(cart[pos]))">Explore all topics →</button><h3>'+bestTopic(p)+'</h3>'+phraseRows(bestTopic(p))+'<h3>'+question+'</h3>'+words.split('|').map(w=>`<details><summary>${w.split(' — ')[0]}</summary>${w.split(' — ')[1]}</details>`).join('')+'<p>Tap a word for the Russian meaning.</p><h3>Sound like a creator</h3><p>Honestly, … • Here’s the thing … • Guess what? • The only problem is … • So, would I buy it again?</p><p><b>Compare</b>　much better than … • not as … as … • a bit more expensive than …</p>',
 `<h3>One possible review</h3><p>${intro} ${pos?'':'First up is '+item+'.'} ${shade(p)?'I went for '+shade(p)+'.':''}</p><p>${example}</p><p>At £${p.price}, I think it’s a little expensive. I’d give it four out of five. I’d buy it again on sale.</p><p><b>Your turn</b>　Change two details and give your own score.</p>`,
 '<h3>No script this time!</h3><p>Start the timer. Show your pick, describe it and give your honest opinion. Finish with a score and a reason.</p><p>Imagine a viewer asks, “Would you spend your own money on it?”</p>'
 ][helpMode]}</aside>`
@@ -130,11 +199,18 @@ tick()
 function finish(){pause();
 main.innerHTML=`<h1>My final verdict</h1><div class="split"><section class="panel"><small>Pick your favourite</small>${cart.map((p,j)=>`<article>${art(p)}<div>${p.brand} ${p.name} · ${shade(p)||p.type}<p>${p.rating||'–'}/5</p></div><button class="outline" onclick="fave(${j})">Choose</button></article>`).join('')}</section><aside id="end">Which product would you buy again? Why?</aside></div><button onclick="review()">← Review</button> <button class="dark" onclick="restart()">New haul</button>`
 }
-function fave(j){pause();let p=cart[j];$('#end').innerHTML=`<small>My top pick　 /　 ${seconds}s</small><h2>${p.brand} ${p.name} ${shade(p)?"— "+shade(p):""}</h2><p>My top pick is … because … I’d buy it again if …</p><p>${cart.length>1?'It’s better than … because …':'I’d also like to try …'}</p><p>What should I try next? Let me know in the comments!</p><hr><p><b>One last question</b>　What can you do in English now that you couldn’t do at the start of GoGetter 3?</p>`}
+function fave(j){pause();let p=cart[j];$('#end').innerHTML=`<small>My top pick　 /　 ${seconds}s</small><h2>${p.brand} ${p.name} ${shade(p)?"— "+shade(p):""}</h2><p>My top pick is … because … I’d buy it again if …</p><p>${cart.length>1?'It’s better than … because …':'I’d also like to try …'}</p><p>What should I try next? Let me know in the comments!</p><hr><p><b>One last question</b>　Which three new phrases could you use next time you go shopping?</p><details><summary>GoGetter 3 · Final lesson</summary>What can you do in English now that you could not do at the start of the course?</details>`}
 function restart(){modal('<h2>Clear your bag and ratings?</h2><button class="dark" onclick="location.reload()">Start again</button>')}
 $('#logo').onclick=()=>stage===2?restart():shop()
 $('#bag').onclick=()=>stage===2?receipt():checkout()
 shop()
+
+
+
+
+
+
+
 
 
 

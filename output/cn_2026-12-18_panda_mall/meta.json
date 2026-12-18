@@ -1,0 +1,26 @@
+{
+  "changes": [
+    {
+      "description": "Создан квест с индивидуальным и групповым режимами.",
+      "dt": "2026-12-18T06:32:58Z"
+    }
+  ],
+  "name": "Panda Mall — сравнение с 比 для YCT 2",
+  "created_at": "2026-12-18T06:32:58Z",
+  "description": "Квест на 60 минут для одного ученика или группы из 2–6 игроков. Знакомимся с конструкцией A 比 B + признак, сравниваем порции, фрукты, животных и содержимое рюкзаков, создаём монстров и ищем талисман по китайским подсказкам.",
+  "updated_at": "2026-12-18T06:32:58Z",
+  "sources": [
+    {
+      "material": "assets/mall.png",
+      "source": "Сгенерировано для урока"
+    },
+    {
+      "material": "Лексика YCT 1",
+      "source": "https://www.chinesetest.cn/userfiles/file/dagang/YCT1.pdf"
+    },
+    {
+      "material": "Лексика YCT 2",
+      "source": "https://www.chinesetest.cn/userfiles/file/dagang/YCT2.pdf"
+    }
+  ]
+}
