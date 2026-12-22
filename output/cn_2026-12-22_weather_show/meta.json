@@ -1,0 +1,42 @@
+{
+  "description": "Ученик знакомится с шестью городами Китая, тренирует слова о погоде и ведёт собственный выпуск прогноза. В игре один участник или группа до шести человек открывают 36 плиток, собирают кристаллы и защищаются факелами.",
+  "name": "Прогноз погоды с пандой и Тайны пустыни · YCT 2, урок 7",
+  "created_at": "2026-12-22T09:03:32Z",
+  "sources": [
+    {
+      "material": "assets/map.svg",
+      "source": "https://raw.githubusercontent.com/johan/world.geo.json/master/countries/CHN.geo.json"
+    },
+    {
+      "material": "Тема урока 7 YCT Standard Course 2",
+      "source": "https://myschool2u.com/products/pism-yct-standard-course-2-su-yingxia-9787040441673-higher-education-publishing-house"
+    },
+    {
+      "material": "assets/0.png",
+      "source": "Сгенерировано для урока"
+    },
+    {
+      "material": "assets/1.png",
+      "source": "Сгенерировано для урока"
+    },
+    {
+      "material": "assets/2.png",
+      "source": "Сгенерировано для урока"
+    },
+    {
+      "material": "assets/3.png",
+      "source": "Сгенерировано для урока"
+    }
+  ],
+  "changes": [
+    {
+      "description": "Создан урок с телестудией, интерактивной картой и игрой «Тайны пустыни».",
+      "dt": "2026-12-22T09:03:32Z"
+    },
+    {
+      "description": "Добавлена кнопка «Начать заново» на поле и в итогах игры с сохранением имён.",
+      "dt": "2026-12-22T09:13:29Z"
+    }
+  ],
+  "updated_at": "2026-12-22T09:13:29Z"
+}
